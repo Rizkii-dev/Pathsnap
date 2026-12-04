@@ -112,7 +112,7 @@ const FilterBar: React.FC<FilterBarProps> = ({ onFilterChange, destinations }) =
         <div className="p-4 border-b">
           <div className="grid grid-cols-1 gap-6">
             <div>
-              <h3 className="font-medium mb-2">Rentang harga (USD)</h3>
+              <h3 className="font-medium mb-2">Rentang harga (IDR)</h3>
               <div className="grid grid-cols-2 gap-3">
                 {(['minPrice', 'maxPrice'] as const).map((key) => (
                   <label key={key} className="text-sm text-gray-600">

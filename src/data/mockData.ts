@@ -17,6 +17,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013]
   },
   {
@@ -30,6 +31,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986]
   },
   {
@@ -43,6 +45,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898]
   },
   {
@@ -56,6 +59,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018]
   },
   {
@@ -69,6 +73,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9492258, 107.5940721]
   },
   {
@@ -82,6 +87,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9400217, 107.6450405]
   },
   {
@@ -95,6 +101,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279]
   },
   {
@@ -108,6 +115,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205]
   },
   {
@@ -121,6 +129,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081]
   },
   {
@@ -134,6 +143,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8892711, 107.603128]
   },
   {
@@ -147,6 +157,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9216966, 107.6242637]
   },
   {
@@ -160,6 +171,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8982253, 107.6128252]
   },
   {
@@ -173,6 +185,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563]
   },
   {
@@ -186,6 +199,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279]
   },
   {
@@ -199,6 +213,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9106346, 107.5692022]
   },
   {
@@ -212,6 +227,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8943292, 107.6839832]
   },
   {
@@ -225,6 +241,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648]
   },
   {
@@ -238,6 +255,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778]
   },
   {
@@ -251,6 +269,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886]
   },
   {
@@ -264,6 +283,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121]
   },
   {
@@ -277,6 +297,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.8893846, 107.6205837]
   },
   {
@@ -290,6 +311,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8922483, 107.6250383]
   },
   {
@@ -303,6 +325,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8927674, 107.6246856]
   },
   {
@@ -316,6 +339,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591]
   },
   {
@@ -329,6 +353,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267]
   },
   {
@@ -342,6 +367,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9354175, 107.7192431]
   },
   {
@@ -355,6 +381,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9349796, 107.7176635]
   },
   {
@@ -368,6 +395,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9474505, 107.5952938]
   },
   {
@@ -381,6 +409,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9155688, 107.6406431]
   },
   {
@@ -394,6 +423,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9165381, 107.6423465]
   },
   {
@@ -407,6 +437,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8857564, 107.5966206]
   },
   {
@@ -420,6 +451,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885]
   },
   {
@@ -433,6 +465,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021]
   },
   {
@@ -446,6 +479,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9405148, 107.6725146]
   },
   {
@@ -459,6 +493,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9217089, 107.5773807]
   },
   {
@@ -472,6 +507,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402]
   },
   {
@@ -485,6 +521,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175]
   },
   {
@@ -498,6 +535,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8887947, 107.6078554]
   },
   {
@@ -511,6 +549,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9010128, 107.612598]
   },
   {
@@ -524,6 +563,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663]
   },
   {
@@ -537,6 +577,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412]
   },
   {
@@ -550,6 +591,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9278999, 107.7236]
   },
   {
@@ -563,6 +605,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9270659, 107.7223742]
   },
   {
@@ -576,6 +619,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9038205, 107.7277225]
   },
   {
@@ -589,6 +633,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.912312, 107.647448]
   },
   {
@@ -602,6 +647,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304]
   },
   {
@@ -615,6 +661,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.908489, 107.6471141]
   },
   {
@@ -628,6 +675,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268]
   },
   {
@@ -641,6 +689,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9394376, 107.60453]
   },
   {
@@ -654,6 +703,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362]
   },
   {
@@ -667,6 +717,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937]
   },
   {
@@ -680,6 +731,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038]
   },
   {
@@ -693,6 +745,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915]
   },
   {
@@ -706,6 +759,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9229707, 107.5954306]
   },
   {
@@ -719,6 +773,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9372477, 107.599407]
   },
   {
@@ -732,6 +787,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9251754, 107.5989973]
   },
   {
@@ -745,6 +801,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9235272, 107.5952777]
   },
   {
@@ -758,6 +815,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9162981, 107.6162928]
   },
   {
@@ -771,6 +829,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8879289, 107.5824514]
   },
   {
@@ -784,6 +843,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9031762, 107.6329561]
   },
   {
@@ -797,6 +857,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814]
   },
   {
@@ -810,6 +871,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689]
   },
   {
@@ -823,6 +885,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688]
   },
   {
@@ -836,6 +899,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9011966, 107.6250958]
   },
   {
@@ -849,6 +913,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852]
   },
   {
@@ -862,6 +927,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9232638, 107.6134721]
   },
   {
@@ -875,6 +941,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9375474, 107.6094128]
   },
   {
@@ -888,6 +955,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9179729, 107.5976408]
   },
   {
@@ -901,6 +969,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935]
   },
   {
@@ -914,6 +983,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145]
   },
   {
@@ -927,6 +997,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9544364, 107.6982601]
   },
   {
@@ -940,6 +1011,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333]
   },
   {
@@ -953,6 +1025,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9068721, 107.6683225]
   },
   {
@@ -966,6 +1039,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9489111, 107.705261]
   },
   {
@@ -979,6 +1053,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9018405, 107.58486]
   },
   {
@@ -992,6 +1067,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041]
   },
   {
@@ -1005,6 +1081,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9234612, 107.6069163]
   },
   {
@@ -1018,6 +1095,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8877461, 107.5958408]
   },
   {
@@ -1031,6 +1109,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103]
   },
   {
@@ -1044,6 +1123,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9038284, 107.6359433]
   },
   {
@@ -1057,6 +1137,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578]
   },
   {
@@ -1070,6 +1151,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176]
   },
   {
@@ -1083,6 +1165,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358]
   },
   {
@@ -1096,6 +1179,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156]
   },
   {
@@ -1109,6 +1193,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.884874, 107.6107019]
   },
   {
@@ -1122,6 +1207,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8969243, 107.6376254]
   },
   {
@@ -1135,6 +1221,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885]
   },
   {
@@ -1148,6 +1235,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9545526, 107.6479533]
   },
   {
@@ -1161,6 +1249,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713]
   },
   {
@@ -1174,6 +1263,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678]
   },
   {
@@ -1187,6 +1277,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9129723, 107.6722955]
   },
   {
@@ -1200,6 +1291,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9218356, 107.6070471]
   },
   {
@@ -1213,6 +1305,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782]
   },
   {
@@ -1226,6 +1319,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9025114, 107.6112733]
   },
   {
@@ -1239,6 +1333,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745]
   },
   {
@@ -1252,6 +1347,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633]
   },
   {
@@ -1265,6 +1361,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9091794, 107.608402]
   },
   {
@@ -1278,6 +1375,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414]
   },
   {
@@ -1291,6 +1389,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.900453, 107.6214745]
   },
   {
@@ -1304,6 +1403,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659]
   },
   {
@@ -1317,6 +1417,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901]
   },
   {
@@ -1330,6 +1431,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9042277, 107.625098]
   },
   {
@@ -1343,6 +1445,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.878398, 107.5875461]
   },
   {
@@ -1356,6 +1459,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9112176, 107.6134405]
   },
   {
@@ -1369,6 +1473,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 3 as const,
+    category: "others",
     coordinates: [-6.9245691, 107.6365354]
   },
   {
@@ -1382,6 +1487,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807]
   },
   {
@@ -1395,6 +1501,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551]
   },
   {
@@ -1408,6 +1515,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8982333, 107.6552009]
   },
   {
@@ -1421,6 +1529,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064]
   },
   {
@@ -1434,6 +1543,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8979582, 107.6157027]
   },
   {
@@ -1447,6 +1557,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.91506, 107.6068595]
   },
   {
@@ -1460,6 +1571,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9146765, 107.606964]
   },
   {
@@ -1473,6 +1585,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893]
   },
   {
@@ -1486,6 +1599,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119]
   },
   {
@@ -1499,6 +1613,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683]
   },
   {
@@ -1512,6 +1627,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9106726, 107.626505]
   },
   {
@@ -1525,6 +1641,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373]
   },
   {
@@ -1538,6 +1655,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179]
   },
   {
@@ -1551,6 +1669,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9179395, 107.6125094]
   },
   {
@@ -1564,6 +1683,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8698659, 107.6176954]
   },
   {
@@ -1577,6 +1697,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.886102, 107.6101977]
   },
   {
@@ -1590,6 +1711,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9604761, 107.6518295]
   },
   {
@@ -1603,6 +1725,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9608414, 107.6584372]
   },
   {
@@ -1616,6 +1739,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931]
   },
   {
@@ -1629,6 +1753,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509]
   },
   {
@@ -1642,6 +1767,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721]
   },
   {
@@ -1655,6 +1781,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.894052, 107.6104448]
   },
   {
@@ -1668,6 +1795,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8927906, 107.6062052]
   },
   {
@@ -1681,6 +1809,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8892728, 107.6064057]
   },
   {
@@ -1694,6 +1823,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674]
   },
   {
@@ -1707,6 +1837,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628]
   },
   {
@@ -1720,6 +1851,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8926788, 107.6072722]
   },
   {
@@ -1733,6 +1865,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311]
   },
   {
@@ -1746,6 +1879,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8893409, 107.6067028]
   },
   {
@@ -1759,6 +1893,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175]
   },
   {
@@ -1772,6 +1907,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9140803, 107.6100658]
   },
   {
@@ -1785,6 +1921,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197]
   },
   {
@@ -1798,6 +1935,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9119872, 107.6160084]
   },
   {
@@ -1811,6 +1949,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999]
   },
   {
@@ -1824,6 +1963,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919]
   },
   {
@@ -1837,6 +1977,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.904562, 107.6241503]
   },
   {
@@ -1850,6 +1991,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9037546, 107.6150227]
   },
   {
@@ -1863,6 +2005,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705]
   },
   {
@@ -1876,6 +2019,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8721848, 107.6203336]
   },
   {
@@ -1889,6 +2033,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.868265, 107.6197275]
   },
   {
@@ -1902,6 +2047,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8919509, 107.6157726]
   },
   {
@@ -1915,6 +2061,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833]
   },
   {
@@ -1928,6 +2075,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9201958, 107.608748]
   },
   {
@@ -1941,6 +2089,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8842965, 107.606917]
   },
   {
@@ -1954,6 +2103,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9037705, 107.6012117]
   },
   {
@@ -1967,6 +2117,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188]
   },
   {
@@ -1980,6 +2131,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9199692, 107.610323]
   },
   {
@@ -1993,6 +2145,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798]
   },
   {
@@ -2006,6 +2159,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 3 as const,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988]
   },
   {
@@ -2019,6 +2173,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.919651, 107.6103097]
   },
   {
@@ -2032,6 +2187,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8671824, 107.6102068]
   },
   {
@@ -2045,6 +2201,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985]
   },
   {
@@ -2058,6 +2215,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781]
   },
   {
@@ -2071,6 +2229,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.90851, 107.6164262]
   },
   {
@@ -2084,6 +2243,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523]
   },
   {
@@ -2097,6 +2257,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736]
   },
   {
@@ -2110,6 +2271,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8903536, 107.61074]
   },
   {
@@ -2123,6 +2285,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8854379, 107.6245703]
   },
   {
@@ -2136,6 +2299,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8840439, 107.6237325]
   },
   {
@@ -2149,6 +2313,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8852061, 107.6156721]
   },
   {
@@ -2162,6 +2327,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8884506, 107.6139364]
   },
   {
@@ -2175,6 +2341,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8931503, 107.6136805]
   },
   {
@@ -2188,6 +2355,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673]
   },
   {
@@ -2201,6 +2369,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8846895, 107.6044583]
   },
   {
@@ -2214,6 +2383,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256]
   },
   {
@@ -2227,6 +2397,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272]
   },
   {
@@ -2240,6 +2411,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612]
   },
   {
@@ -2253,6 +2425,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9054022, 107.6245492]
   },
   {
@@ -2266,6 +2439,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9103676, 107.610184]
   },
   {
@@ -2279,6 +2453,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806]
   },
   {
@@ -2292,6 +2467,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026]
   },
   {
@@ -2305,6 +2481,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9001239, 107.6259415]
   },
   {
@@ -2318,6 +2495,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803]
   },
   {
@@ -2331,6 +2509,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336]
   },
   {
@@ -2344,6 +2523,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8908187, 107.60841]
   },
   {
@@ -2357,6 +2537,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8922593, 107.6084799]
   },
   {
@@ -2370,6 +2551,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308]
   },
   {
@@ -2383,6 +2565,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8903221, 107.6084866]
   },
   {
@@ -2396,6 +2579,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8898116, 107.6102936]
   },
   {
@@ -2409,6 +2593,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778]
   },
   {
@@ -2422,6 +2607,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556]
   },
   {
@@ -2435,6 +2621,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8886618, 107.6116284]
   },
   {
@@ -2448,6 +2635,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551]
   },
   {
@@ -2461,6 +2649,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8847336, 107.62496]
   },
   {
@@ -2474,6 +2663,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9548313, 107.6216668]
   },
   {
@@ -2487,6 +2677,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9556311, 107.6210756]
   },
   {
@@ -2500,6 +2691,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8887673, 107.625412]
   },
   {
@@ -2513,6 +2705,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198]
   },
   {
@@ -2526,6 +2719,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.877985, 107.6261169]
   },
   {
@@ -2539,6 +2733,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.8940553, 107.6048889]
   },
   {
@@ -2552,6 +2747,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8826903, 107.5997195]
   },
   {
@@ -2565,6 +2761,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419]
   },
   {
@@ -2578,6 +2775,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.909146, 107.6295702]
   },
   {
@@ -2591,6 +2789,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369]
   },
   {
@@ -2604,6 +2803,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8786236, 107.5948828]
   },
   {
@@ -2617,6 +2817,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523]
   },
   {
@@ -2630,6 +2831,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9140041, 107.6104267]
   },
   {
@@ -2643,6 +2845,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621]
   },
   {
@@ -2656,6 +2859,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522]
   },
   {
@@ -2669,6 +2873,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9073189, 107.592539]
   },
   {
@@ -2682,6 +2887,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9066179, 107.5992799]
   },
   {
@@ -2695,6 +2901,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839]
   },
   {
@@ -2708,6 +2915,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9091665, 107.5934]
   },
   {
@@ -2721,6 +2929,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9137329, 107.7015684]
   },
   {
@@ -2734,6 +2943,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8821557, 107.5757892]
   },
   {
@@ -2747,6 +2957,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8818323, 107.5755468]
   },
   {
@@ -2760,6 +2971,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576]
   },
   {
@@ -2773,6 +2985,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266]
   },
   {
@@ -2786,6 +2999,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154]
   },
   {
@@ -2799,6 +3013,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668]
   },
   {
@@ -2812,6 +3027,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263]
   },
   {
@@ -2825,6 +3041,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9358915, 107.666823]
   },
   {
@@ -2838,6 +3055,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8938399, 107.6329715]
   },
   {
@@ -2851,6 +3069,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9117722, 107.6234409]
   },
   {
@@ -2864,6 +3083,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759]
   },
   {
@@ -2877,6 +3097,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405]
   },
   {
@@ -2890,6 +3111,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8772526, 107.6030672]
   },
   {
@@ -2903,6 +3125,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8771601, 107.6038379]
   },
   {
@@ -2916,6 +3139,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014]
   },
   {
@@ -2929,6 +3153,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9099231, 107.6986021]
   },
   {
@@ -2942,6 +3167,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9011863, 107.706863]
   },
   {
@@ -2955,6 +3181,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633]
   },
   {
@@ -2968,6 +3195,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801]
   },
   {
@@ -2981,6 +3209,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9153461, 107.6296305]
   },
   {
@@ -2994,6 +3223,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9150956, 107.6297273]
   },
   {
@@ -3007,6 +3237,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9462444, 107.6125689]
   },
   {
@@ -3020,6 +3251,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097]
   },
   {
@@ -3033,6 +3265,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9381233, 107.616436]
   },
   {
@@ -3046,6 +3279,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9408071, 107.6284187]
   },
   {
@@ -3059,6 +3293,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9399002, 107.6671049]
   },
   {
@@ -3072,6 +3307,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.922926, 107.6201049]
   },
   {
@@ -3085,6 +3321,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8826947, 107.6015718]
   },
   {
@@ -3098,6 +3335,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521]
   },
   {
@@ -3111,6 +3349,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724]
   },
   {
@@ -3124,6 +3363,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9367387, 107.626813]
   },
   {
@@ -3137,6 +3377,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9342154, 107.6280194]
   },
   {
@@ -3150,6 +3391,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.907724, 107.6075148]
   },
   {
@@ -3163,6 +3405,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006]
   },
   {
@@ -3176,6 +3419,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9425707, 107.610618]
   },
   {
@@ -3189,6 +3433,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9480766, 107.644891]
   },
   {
@@ -3202,6 +3447,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833]
   },
   {
@@ -3215,6 +3461,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718]
   },
   {
@@ -3228,6 +3475,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.948248, 107.6467952]
   },
   {
@@ -3241,6 +3489,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9107603, 107.6836618]
   },
   {
@@ -3254,6 +3503,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116]
   },
   {
@@ -3267,6 +3517,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.916009, 107.6421899]
   },
   {
@@ -3280,6 +3531,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436]
   },
   {
@@ -3293,6 +3545,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668]
   },
   {
@@ -3306,6 +3559,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8605459, 107.591624]
   },
   {
@@ -3319,6 +3573,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8661605, 107.586224]
   },
   {
@@ -3332,6 +3587,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907]
   },
   {
@@ -3345,6 +3601,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8887307, 107.6016611]
   },
   {
@@ -3358,6 +3615,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784]
   },
   {
@@ -3371,6 +3629,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9012142, 107.6251016]
   },
   {
@@ -3384,6 +3643,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583]
   },
   {
@@ -3397,6 +3657,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164]
   },
   {
@@ -3410,6 +3671,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9295617, 107.587401]
   },
   {
@@ -3423,6 +3685,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9575645, 107.6323503]
   },
   {
@@ -3436,6 +3699,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9180275, 107.674267]
   },
   {
@@ -3449,6 +3713,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9266425, 107.6876573]
   },
   {
@@ -3462,6 +3727,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378]
   },
   {
@@ -3475,6 +3741,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9147713, 107.6856602]
   },
   {
@@ -3488,6 +3755,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474]
   },
   {
@@ -3501,6 +3769,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599]
   },
   {
@@ -3514,6 +3783,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636]
   },
   {
@@ -3527,6 +3797,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371]
   },
   {
@@ -3540,6 +3811,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852]
   },
   {
@@ -3553,6 +3825,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8940827, 107.6092971]
   },
   {
@@ -3566,6 +3839,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8940305, 107.6113169]
   },
   {
@@ -3579,6 +3853,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097]
   },
   {
@@ -3592,6 +3867,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.944462, 107.6488925]
   },
   {
@@ -3605,6 +3881,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8971455, 107.6229787]
   },
   {
@@ -3618,6 +3895,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672]
   },
   {
@@ -3631,6 +3909,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8734303, 107.6229861]
   },
   {
@@ -3644,6 +3923,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411]
   },
   {
@@ -3657,6 +3937,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.925135, 107.7027238]
   },
   {
@@ -3670,6 +3951,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367]
   },
   {
@@ -3683,6 +3965,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9244152, 107.702266]
   },
   {
@@ -3696,6 +3979,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007]
   },
   {
@@ -3709,6 +3993,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853]
   },
   {
@@ -3722,6 +4007,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.869062, 107.60864]
   },
   {
@@ -3735,6 +4021,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789]
   },
   {
@@ -3748,6 +4035,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017]
   },
   {
@@ -3761,6 +4049,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9199484, 107.6360877]
   },
   {
@@ -3774,6 +4063,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8991759, 107.6031586]
   },
   {
@@ -3787,6 +4077,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558]
   },
   {
@@ -3800,6 +4091,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9056022, 107.6214074]
   },
   {
@@ -3813,6 +4105,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471]
   },
   {
@@ -3826,6 +4119,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084]
   },
   {
@@ -3839,6 +4133,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529]
   },
   {
@@ -3852,6 +4147,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312]
   },
   {
@@ -3865,6 +4161,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.897057, 107.6170791]
   },
   {
@@ -3878,6 +4175,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232]
   },
   {
@@ -3891,6 +4189,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664]
   },
   {
@@ -3904,6 +4203,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8973397, 107.606486]
   },
   {
@@ -3917,6 +4217,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984]
   },
   {
@@ -3930,6 +4231,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095]
   },
   {
@@ -3943,6 +4245,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8970435, 107.611166]
   },
   {
@@ -3956,6 +4259,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857]
   },
   {
@@ -3969,6 +4273,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8947074, 107.622462]
   },
   {
@@ -3982,6 +4287,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8779661, 107.6198991]
   },
   {
@@ -3995,6 +4301,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8777114, 107.6225491]
   },
   {
@@ -4008,6 +4315,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8791601, 107.62098]
   },
   {
@@ -4021,6 +4329,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8708185, 107.621043]
   },
   {
@@ -4034,6 +4343,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8668493, 107.6181019]
   },
   {
@@ -4047,6 +4357,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527]
   },
   {
@@ -4060,6 +4371,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8686399, 107.619726]
   },
   {
@@ -4073,6 +4385,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.870723, 107.6186368]
   },
   {
@@ -4086,6 +4399,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9415714, 107.5888463]
   },
   {
@@ -4099,6 +4413,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9398616, 107.5878153]
   },
   {
@@ -4112,6 +4427,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515]
   },
   {
@@ -4125,6 +4441,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.917316, 107.6111022]
   },
   {
@@ -4138,6 +4455,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9653726, 107.6953705]
   },
   {
@@ -4151,6 +4469,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303]
   },
   {
@@ -4164,6 +4483,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535]
   },
   {
@@ -4177,6 +4497,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.919897, 107.7195133]
   },
   {
@@ -4190,6 +4511,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392]
   },
   {
@@ -4203,6 +4525,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816]
   },
   {
@@ -4216,6 +4539,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413]
   },
   {
@@ -4229,6 +4553,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9297678, 107.6551218]
   },
   {
@@ -4242,6 +4567,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.92434, 107.6544788]
   },
   {
@@ -4255,6 +4581,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069]
   },
   {
@@ -4268,6 +4595,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9176361, 107.6522901]
   },
   {
@@ -4281,6 +4609,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296]
   },
   {
@@ -4294,6 +4623,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883]
   },
   {
@@ -4307,6 +4637,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061]
   },
   {
@@ -4320,6 +4651,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583]
   },
   {
@@ -4333,6 +4665,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "park",
     coordinates: [-6.9159, 107.642083]
   },
   {
@@ -4346,6 +4679,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.910948, 107.6440282]
   },
   {
@@ -4359,6 +4693,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9048396, 107.6517007]
   },
   {
@@ -4372,6 +4707,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9435799, 107.6055707]
   },
   {
@@ -4385,6 +4721,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855]
   },
   {
@@ -4398,6 +4735,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706]
   },
   {
@@ -4411,6 +4749,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905]
   },
   {
@@ -4424,6 +4763,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9301714, 107.6007637]
   },
   {
@@ -4437,6 +4777,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188]
   },
   {
@@ -4450,6 +4791,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9179143, 107.6148055]
   },
   {
@@ -4463,6 +4805,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736]
   },
   {
@@ -4476,6 +4819,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9045262, 107.6202752]
   },
   {
@@ -4489,6 +4833,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992]
   },
   {
@@ -4502,6 +4847,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8962795, 107.632889]
   },
   {
@@ -4515,6 +4861,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241]
   },
   {
@@ -4528,6 +4875,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8738582, 107.599521]
   },
   {
@@ -4541,6 +4889,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.865855, 107.6060946]
   },
   {
@@ -4554,6 +4903,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718]
   },
   {
@@ -4567,6 +4917,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9171947, 107.5743753]
   },
   {
@@ -4580,6 +4931,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549]
   },
   {
@@ -4593,6 +4945,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9272214, 107.6132137]
   },
   {
@@ -4606,6 +4959,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076]
   },
   {
@@ -4619,6 +4973,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.910487, 107.6697666]
   },
   {
@@ -4632,6 +4987,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024]
   },
   {
@@ -4645,6 +5001,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8808468, 107.6129199]
   },
   {
@@ -4658,6 +5015,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797]
   },
   {
@@ -4671,6 +5029,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8671798, 107.604853]
   },
   {
@@ -4684,6 +5043,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193]
   },
   {
@@ -4697,6 +5057,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166]
   },
   {
@@ -4710,6 +5071,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906]
   },
   {
@@ -4723,6 +5085,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9467401, 107.6598125]
   },
   {
@@ -4736,6 +5099,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095]
   },
   {
@@ -4749,6 +5113,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682]
   },
   {
@@ -4762,6 +5127,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8732065, 107.603088]
   },
   {
@@ -4775,6 +5141,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9473087, 107.7018068]
   },
   {
@@ -4788,6 +5155,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9494343, 107.7056257]
   },
   {
@@ -4801,6 +5169,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455]
   },
   {
@@ -4814,6 +5183,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202]
   },
   {
@@ -4827,6 +5197,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717]
   },
   {
@@ -4840,6 +5211,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.949337, 107.7017436]
   },
   {
@@ -4853,6 +5225,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9485628, 107.7013507]
   },
   {
@@ -4866,6 +5239,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9464769, 107.7016828]
   },
   {
@@ -4879,6 +5253,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9344997, 107.6601597]
   },
   {
@@ -4892,6 +5267,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9218622, 107.714973]
   },
   {
@@ -4905,6 +5281,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.915081, 107.6091304]
   },
   {
@@ -4918,6 +5295,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9221177, 107.6576487]
   },
   {
@@ -4931,6 +5309,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9321721, 107.673489]
   },
   {
@@ -4944,6 +5323,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9459176, 107.7104343]
   },
   {
@@ -4957,6 +5337,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9329221, 107.5752375]
   },
   {
@@ -4970,6 +5351,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.914874, 107.6024538]
   },
   {
@@ -4983,6 +5365,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198]
   },
   {
@@ -4996,6 +5379,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9215253, 107.6110228]
   },
   {
@@ -5009,6 +5393,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.898894, 107.5920439]
   },
   {
@@ -5022,6 +5407,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9056738, 107.6107164]
   },
   {
@@ -5035,6 +5421,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261]
   },
   {
@@ -5048,6 +5435,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489]
   },
   {
@@ -5061,6 +5449,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9314629, 107.6024885]
   },
   {
@@ -5074,6 +5463,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.922361, 107.6177074]
   },
   {
@@ -5087,6 +5477,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103]
   },
   {
@@ -5100,6 +5491,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9191554, 107.6077252]
   },
   {
@@ -5113,6 +5505,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9150735, 107.606867]
   },
   {
@@ -5126,6 +5519,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197]
   },
   {
@@ -5139,6 +5533,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.921634, 107.605588]
   },
   {
@@ -5152,6 +5547,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9272101, 107.6132187]
   },
   {
@@ -5165,6 +5561,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9174718, 107.6062699]
   },
   {
@@ -5178,6 +5575,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.868279, 107.6204483]
   },
   {
@@ -5191,6 +5589,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873]
   },
   {
@@ -5204,6 +5603,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642]
   },
   {
@@ -5217,6 +5617,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9179393, 107.6093249]
   },
   {
@@ -5230,6 +5631,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9195986, 107.6069604]
   },
   {
@@ -5243,6 +5645,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8717203, 107.6050527]
   },
   {
@@ -5256,6 +5659,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246]
   },
   {
@@ -5269,6 +5673,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535]
   },
   {
@@ -5282,6 +5687,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022]
   },
   {
@@ -5295,6 +5701,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853]
   },
   {
@@ -5308,6 +5715,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9644576, 107.678711]
   },
   {
@@ -5321,6 +5729,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.893769, 107.5875069]
   },
   {
@@ -5334,6 +5743,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998]
   },
   {
@@ -5347,6 +5757,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716]
   },
   {
@@ -5360,6 +5771,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9672239, 107.7023281]
   },
   {
@@ -5373,6 +5785,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884]
   },
   {
@@ -5386,6 +5799,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9633866, 107.6262382]
   },
   {
@@ -5399,6 +5813,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9126809, 107.6025815]
   },
   {
@@ -5412,6 +5827,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "nature",
     coordinates: [-6.8672308, 107.5775872]
   },
   {
@@ -5425,6 +5841,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8516724, 107.5963601]
   },
   {
@@ -5438,6 +5855,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983]
   },
   {
@@ -5451,6 +5869,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955]
   },
   {
@@ -5464,6 +5883,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305]
   },
   {
@@ -5477,6 +5897,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001]
   },
   {
@@ -5490,6 +5911,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.8773023, 107.5947081]
   },
   {
@@ -5503,6 +5925,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 1 as const,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825]
   },
   {
@@ -5516,6 +5939,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9043663, 107.6043675]
   },
   {
@@ -5529,6 +5953,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8981293, 107.63612]
   },
   {
@@ -5542,6 +5967,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875]
   },
   {
@@ -5555,6 +5981,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955]
   },
   {
@@ -5568,6 +5995,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.8754024, 107.60497]
   },
   {
@@ -5581,6 +6009,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9666096, 107.7041586]
   },
   {
@@ -5594,6 +6023,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9667914, 107.7014494]
   },
   {
@@ -5607,6 +6037,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.874296, 107.6052122]
   },
   {
@@ -5620,6 +6051,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9006743, 107.6856471]
   },
   {
@@ -5633,6 +6065,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "others",
     coordinates: [-6.9617568, 107.6223174]
   },
   {
@@ -5646,6 +6079,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9451534, 107.7115654]
   },
   {
@@ -5659,6 +6093,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9299064, 107.55126]
   },
   {
@@ -5672,6 +6107,7 @@ export const destinations: Destination[] = [
     region: "Asia",
     climate: "Tropical",
     priceRange: 2 as const,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048]
   }
 ];
@@ -5687,6 +6123,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9213431, 107.611654],
     destinationId: "dest-347"
   },
@@ -5700,6 +6137,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 14200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8646342, 107.6090275],
     destinationId: "dest-388"
   },
@@ -5713,6 +6151,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9122725, 107.5976731],
     destinationId: "dest-21"
   },
@@ -5726,6 +6165,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9120915, 107.5984241],
     destinationId: "dest-21"
   },
@@ -5739,6 +6179,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8820821, 107.5967445],
     destinationId: "dest-62"
   },
@@ -5752,6 +6193,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8889817, 107.6138659],
     destinationId: "dest-196"
   },
@@ -5765,6 +6207,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.90074, 107.6126245],
     destinationId: "dest-69"
   },
@@ -5778,6 +6221,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9028896, 107.6116316],
     destinationId: "dest-124"
   },
@@ -5791,6 +6235,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.907181, 107.616129],
     destinationId: "dest-189"
   },
@@ -5804,6 +6249,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9078607, 107.6130004],
     destinationId: "dest-206"
   },
@@ -5817,6 +6263,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9111142, 107.6107756],
     destinationId: "dest-204"
   },
@@ -5830,6 +6277,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9201218, 107.6118937],
     destinationId: "dest-347"
   },
@@ -5843,6 +6291,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8743988, 107.6195436],
     destinationId: "dest-300"
   },
@@ -5856,6 +6305,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8830236, 107.5800241],
     destinationId: "dest-240"
   },
@@ -5869,6 +6319,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8807512, 107.6209847],
     destinationId: "dest-223"
   },
@@ -5882,6 +6333,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.883156, 107.581017],
     destinationId: "dest-287"
   },
@@ -5895,6 +6347,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9201876, 107.6014738],
     destinationId: "dest-14"
   },
@@ -5908,6 +6361,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8976004, 107.6337287],
     destinationId: "dest-19"
   },
@@ -5921,6 +6375,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9037861, 107.6053253],
     destinationId: "dest-25"
   },
@@ -5934,6 +6389,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9013335, 107.5990484],
     destinationId: "dest-180"
   },
@@ -5947,6 +6403,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9028932, 107.6007213],
     destinationId: "dest-180"
   },
@@ -5960,6 +6417,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8840321, 107.6256947],
     destinationId: "dest-219"
   },
@@ -5973,6 +6431,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8948421, 107.6049865],
     destinationId: "dest-225"
   },
@@ -5986,6 +6445,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8964744, 107.6036507],
     destinationId: "dest-225"
   },
@@ -5999,6 +6459,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8872528, 107.5839909],
     destinationId: "dest-89"
   },
@@ -6012,6 +6473,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8682763, 107.5852847],
     destinationId: "dest-286"
   },
@@ -6025,6 +6487,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9231465, 107.6237011],
     destinationId: "dest-41"
   },
@@ -6038,6 +6501,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9498041, 107.6280034],
     destinationId: "dest-270"
   },
@@ -6051,6 +6515,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9077241, 107.6129293],
     destinationId: "dest-106"
   },
@@ -6064,6 +6529,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9148648, 107.6178088],
     destinationId: "dest-88"
   },
@@ -6077,6 +6543,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.899096, 107.6415674],
     destinationId: "dest-116"
   },
@@ -6090,6 +6557,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8545699, 107.5950633],
     destinationId: "dest-23"
   },
@@ -6103,6 +6571,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8891571, 107.5821297],
     destinationId: "dest-89"
   },
@@ -6116,6 +6585,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.93168, 107.6178928],
     destinationId: "dest-266"
   },
@@ -6129,6 +6599,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8736729, 107.5956727],
     destinationId: "dest-28"
   },
@@ -6142,6 +6613,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8853338, 107.6163121],
     destinationId: "dest-195"
   },
@@ -6155,6 +6627,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8850077, 107.5833177],
     destinationId: "dest-89"
   },
@@ -6168,6 +6641,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9008276, 107.5980564],
     destinationId: "dest-180"
   },
@@ -6181,6 +6655,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8862096, 107.5970895],
     destinationId: "dest-61"
   },
@@ -6194,6 +6669,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9050087, 107.6009357],
     destinationId: "dest-180"
   },
@@ -6207,6 +6683,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8927539, 107.5841016],
     destinationId: "dest-416"
   },
@@ -6220,6 +6697,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9003506, 107.6175514],
     destinationId: "dest-202"
   },
@@ -6233,6 +6711,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9367875, 107.5934789],
     destinationId: "dest-325"
   },
@@ -6246,6 +6725,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8671861, 107.6062461],
     destinationId: "dest-380"
   },
@@ -6259,6 +6739,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9131037, 107.6042599],
     destinationId: "dest-21"
   },
@@ -6272,6 +6753,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8708571, 107.6198065],
     destinationId: "dest-302"
   },
@@ -6285,6 +6767,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 920,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9061025, 107.6109516],
     destinationId: "dest-5"
   },
@@ -6298,6 +6781,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9173595, 107.612419],
     destinationId: "dest-149"
   },
@@ -6311,6 +6795,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8852449, 107.6195556],
     destinationId: "dest-195"
   },
@@ -6324,6 +6809,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8620761, 107.584846],
     destinationId: "dest-286"
   },
@@ -6337,6 +6823,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8979998, 107.6325164],
     destinationId: "dest-376"
   },
@@ -6350,6 +6837,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.896059, 107.6036829],
     destinationId: "dest-225"
   },
@@ -6363,6 +6851,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8737345, 107.6195926],
     destinationId: "dest-300"
   },
@@ -6376,6 +6865,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8713763, 107.6203726],
     destinationId: "dest-302"
   },
@@ -6389,6 +6879,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8714219, 107.6197149],
     destinationId: "dest-302"
   },
@@ -6402,6 +6893,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8691116, 107.6201773],
     destinationId: "dest-343"
   },
@@ -6415,6 +6907,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9329864, 107.625909],
     destinationId: "dest-262"
   },
@@ -6428,6 +6921,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9319557, 107.6064828],
     destinationId: "dest-2"
   },
@@ -6441,6 +6935,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "apartment",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9375417, 107.6819337],
     destinationId: "dest-64"
   },
@@ -6454,6 +6949,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9407736, 107.6555103],
     destinationId: "dest-109"
   },
@@ -6467,6 +6963,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9231252, 107.6117327],
     destinationId: "dest-96"
   },
@@ -6480,6 +6977,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8493085, 107.5984922],
     destinationId: "dest-23"
   },
@@ -6493,6 +6991,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9160701, 107.6019399],
     destinationId: "dest-1"
   },
@@ -6506,6 +7005,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9145034, 107.6297365],
     destinationId: "dest-260"
   },
@@ -6519,6 +7019,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9123077, 107.5994831],
     destinationId: "dest-21"
   },
@@ -6532,6 +7033,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9118697, 107.6024868],
     destinationId: "dest-21"
   },
@@ -6545,6 +7047,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.912469, 107.602934],
     destinationId: "dest-21"
   },
@@ -6558,6 +7061,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8772867, 107.6039296],
     destinationId: "dest-253"
   },
@@ -6571,6 +7075,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "resort",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8724159, 107.6059173],
     destinationId: "dest-227"
   },
@@ -6584,6 +7089,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.911422, 107.601762],
     destinationId: "dest-21"
   },
@@ -6597,6 +7103,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8825827, 107.6005351],
     destinationId: "dest-226"
   },
@@ -6610,6 +7117,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9120462, 107.5966492],
     destinationId: "dest-238"
   },
@@ -6623,6 +7131,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.910208, 107.5979591],
     destinationId: "dest-236"
   },
@@ -6636,6 +7145,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9088775, 107.5978586],
     destinationId: "dest-236"
   },
@@ -6649,6 +7159,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5600,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9119051, 107.5980388],
     destinationId: "dest-21"
   },
@@ -6662,6 +7173,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9168351, 107.5981664],
     destinationId: "dest-98"
   },
@@ -6675,6 +7187,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9053468, 107.6005941],
     destinationId: "dest-180"
   },
@@ -6688,6 +7201,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9192675, 107.6150293],
     destinationId: "dest-373"
   },
@@ -6701,6 +7215,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9271196, 107.6232611],
     destinationId: "dest-267"
   },
@@ -6714,6 +7229,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8884875, 107.6038967],
     destinationId: "dest-40"
   },
@@ -6727,6 +7243,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8772184, 107.617342],
     destinationId: "dest-337"
   },
@@ -6740,6 +7257,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8988861, 107.6196592],
     destinationId: "dest-326"
   },
@@ -6753,6 +7271,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 12500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9013446, 107.6122508],
     destinationId: "dest-69"
   },
@@ -6766,6 +7285,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9172142, 107.6079722],
     destinationId: "dest-408"
   },
@@ -6779,6 +7299,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9199991, 107.6243107],
     destinationId: "dest-41"
   },
@@ -6792,6 +7313,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8933524, 107.5991752],
     destinationId: "dest-288"
   },
@@ -6805,6 +7327,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8792749, 107.5838438],
     destinationId: "dest-287"
   },
@@ -6818,6 +7341,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9130366, 107.6292594],
     destinationId: "dest-260"
   },
@@ -6831,6 +7355,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9303323, 107.6033774],
     destinationId: "dest-8"
   },
@@ -6844,6 +7369,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9223613, 107.621572],
     destinationId: "dest-267"
   },
@@ -6857,6 +7383,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9237412, 107.6165669],
     destinationId: "dest-9"
   },
@@ -6870,6 +7397,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9120282, 107.5980357],
     destinationId: "dest-21"
   },
@@ -6883,6 +7411,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9023262, 107.5984379],
     destinationId: "dest-180"
   },
@@ -6896,6 +7425,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9052505, 107.613954],
     destinationId: "dest-172"
   },
@@ -6909,6 +7439,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9244626, 107.6102761],
     destinationId: "dest-3"
   },
@@ -6922,6 +7453,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9142388, 107.6291362],
     destinationId: "dest-260"
   },
@@ -6935,6 +7467,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9297717, 107.6055701],
     destinationId: "dest-8"
   },
@@ -6948,6 +7481,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8900307, 107.6042626],
     destinationId: "dest-40"
   },
@@ -6961,6 +7495,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9142778, 107.5941443],
     destinationId: "dest-191"
   },
@@ -6974,6 +7509,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8953346, 107.5974404],
     destinationId: "dest-4"
   },
@@ -6987,6 +7523,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8889008, 107.6041305],
     destinationId: "dest-40"
   },
@@ -7000,6 +7537,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9226427, 107.6206005],
     destinationId: "dest-267"
   },
@@ -7013,6 +7551,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8949349, 107.6144867],
     destinationId: "dest-197"
   },
@@ -7026,6 +7565,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9422992, 107.6417377],
     destinationId: "dest-36"
   },
@@ -7039,6 +7579,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9025113, 107.6126153],
     destinationId: "dest-124"
   },
@@ -7052,6 +7593,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9187466, 107.5998169],
     destinationId: "dest-98"
   },
@@ -7065,6 +7607,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8955675, 107.6165128],
     destinationId: "dest-330"
   },
@@ -7078,6 +7621,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9370389, 107.687952],
     destinationId: "dest-296"
   },
@@ -7091,6 +7635,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8613442, 107.5954536],
     destinationId: "dest-258"
   },
@@ -7104,6 +7649,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9237306, 107.6169092],
     destinationId: "dest-9"
   },
@@ -7117,6 +7663,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8789881, 107.5936611],
     destinationId: "dest-283"
   },
@@ -7130,6 +7677,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "apartment",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9397303, 107.6589837],
     destinationId: "dest-430"
   },
@@ -7143,6 +7691,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8845803, 107.6116992],
     destinationId: "dest-115"
   },
@@ -7156,6 +7705,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8825448, 107.5809045],
     destinationId: "dest-287"
   },
@@ -7169,6 +7719,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8912551, 107.6160848],
     destinationId: "dest-176"
   },
@@ -7182,6 +7733,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9070748, 107.6192545],
     destinationId: "dest-323"
   },
@@ -7195,6 +7747,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8862417, 107.6043448],
     destinationId: "dest-199"
   },
@@ -7208,6 +7761,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.889021, 107.5833566],
     destinationId: "dest-89"
   },
@@ -7221,6 +7775,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9172253, 107.5980546],
     destinationId: "dest-98"
   },
@@ -7234,6 +7789,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8828975, 107.6213632],
     destinationId: "dest-208"
   },
@@ -7247,6 +7803,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.908747, 107.5681663],
     destinationId: "dest-45"
   },
@@ -7260,6 +7817,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8749468, 107.5966057],
     destinationId: "dest-28"
   },
@@ -7273,6 +7831,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.894442, 107.611878],
     destinationId: "dest-305"
   },
@@ -7286,6 +7845,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9048427, 107.6040474],
     destinationId: "dest-30"
   },
@@ -7299,6 +7859,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8855054, 107.5832957],
     destinationId: "dest-89"
   },
@@ -7312,6 +7873,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9279883, 107.6129377],
     destinationId: "dest-266"
   },
@@ -7325,6 +7887,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8909513, 107.5844269],
     destinationId: "dest-89"
   },
@@ -7338,6 +7901,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8978624, 107.633553],
     destinationId: "dest-19"
   },
@@ -7351,6 +7915,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8959957, 107.6197747],
     destinationId: "dest-311"
   },
@@ -7364,6 +7929,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8922096, 107.5991368],
     destinationId: "dest-288"
   },
@@ -7377,6 +7943,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9045086, 107.6283299],
     destinationId: "dest-132"
   },
@@ -7390,6 +7957,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8863872, 107.5844659],
     destinationId: "dest-89"
   },
@@ -7403,6 +7971,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9234092, 107.6099225],
     destinationId: "dest-3"
   },
@@ -7416,6 +7985,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8821468, 107.6001959],
     destinationId: "dest-226"
   },
@@ -7429,6 +7999,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9148979, 107.5987599],
     destinationId: "dest-98"
   },
@@ -7442,6 +8013,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9100918, 107.6494895],
     destinationId: "dest-77"
   },
@@ -7455,6 +8027,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.951638, 107.5858215],
     destinationId: "dest-35"
   },
@@ -7468,6 +8041,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8984858, 107.6041481],
     destinationId: "dest-321"
   },
@@ -7481,6 +8055,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9010747, 107.5995703],
     destinationId: "dest-180"
   },
@@ -7494,6 +8069,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9366158, 107.5953771],
     destinationId: "dest-85"
   },
@@ -7507,6 +8083,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9160743, 107.6009259],
     destinationId: "dest-1"
   },
@@ -7520,6 +8097,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.938056, 107.6151956],
     destinationId: "dest-263"
   },
@@ -7533,6 +8111,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9177986, 107.6121924],
     destinationId: "dest-149"
   },
@@ -7546,6 +8125,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8922074, 107.5821626],
     destinationId: "dest-89"
   },
@@ -7559,6 +8139,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8841687, 107.5831743],
     destinationId: "dest-89"
   },
@@ -7572,6 +8153,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9033913, 107.6053848],
     destinationId: "dest-25"
   },
@@ -7585,6 +8167,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8880057, 107.6012479],
     destinationId: "dest-288"
   },
@@ -7598,6 +8181,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9452455, 107.6267781],
     destinationId: "dest-270"
   },
@@ -7611,6 +8195,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9179939, 107.653156],
     destinationId: "dest-359"
   },
@@ -7624,6 +8209,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9125995, 107.605407],
     destinationId: "dest-48"
   },
@@ -7637,6 +8223,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8703099, 107.5930342],
     destinationId: "dest-28"
   },
@@ -7650,6 +8237,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9116572, 107.6193761],
     destinationId: "dest-168"
   },
@@ -7663,6 +8251,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9294983, 107.6261956],
     destinationId: "dest-262"
   },
@@ -7676,6 +8265,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.919194, 107.6265725],
     destinationId: "dest-41"
   },
@@ -7689,6 +8279,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9172119, 107.59872],
     destinationId: "dest-98"
   },
@@ -7702,6 +8293,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9281394, 107.6201129],
     destinationId: "dest-267"
   },
@@ -7715,6 +8307,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8894684, 107.6141432],
     destinationId: "dest-196"
   },
@@ -7728,6 +8321,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9303091, 107.6395774],
     destinationId: "dest-184"
   },
@@ -7741,6 +8335,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8500004, 107.5982953],
     destinationId: "dest-23"
   },
@@ -7754,6 +8349,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9285726, 107.6636102],
     destinationId: "dest-245"
   },
@@ -7767,6 +8363,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9434523, 107.6234262],
     destinationId: "dest-270"
   },
@@ -7780,6 +8377,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9124293, 107.6054923],
     destinationId: "dest-48"
   },
@@ -7793,6 +8391,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9161539, 107.5942195],
     destinationId: "dest-191"
   },
@@ -7806,6 +8405,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9172152, 107.5990058],
     destinationId: "dest-98"
   },
@@ -7819,6 +8419,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8870845, 107.5879782],
     destinationId: "dest-89"
   },
@@ -7832,6 +8433,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9147927, 107.6298813],
     destinationId: "dest-260"
   },
@@ -7845,6 +8447,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.884368, 107.5963463],
     destinationId: "dest-61"
   },
@@ -7858,6 +8461,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1200,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.91865, 107.6095986],
     destinationId: "dest-408"
   },
@@ -7871,6 +8475,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9139162, 107.604332],
     destinationId: "dest-1"
   },
@@ -7884,6 +8489,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9256193, 107.6185057],
     destinationId: "dest-10"
   },
@@ -7897,6 +8503,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8934438, 107.5872882],
     destinationId: "dest-416"
   },
@@ -7910,6 +8517,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8669072, 107.6034675],
     destinationId: "dest-389"
   },
@@ -7923,6 +8531,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9103665, 107.5979685],
     destinationId: "dest-236"
   },
@@ -7936,6 +8545,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8806352, 107.6040432],
     destinationId: "dest-268"
   },
@@ -7949,6 +8559,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "apartment",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9117485, 107.6245674],
     destinationId: "dest-249"
   },
@@ -7962,6 +8573,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9098781, 107.5980272],
     destinationId: "dest-236"
   },
@@ -7975,6 +8587,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9232784, 107.6098741],
     destinationId: "dest-3"
   },
@@ -7988,6 +8601,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8858561, 107.6057267],
     destinationId: "dest-199"
   },
@@ -8001,6 +8615,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8957688, 107.567658],
     destinationId: "dest-45"
   },
@@ -8014,6 +8629,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9071595, 107.5958223],
     destinationId: "dest-238"
   },
@@ -8027,6 +8643,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9065098, 107.6091],
     destinationId: "dest-93"
   },
@@ -8040,6 +8657,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9037995, 107.5982038],
     destinationId: "dest-180"
   },
@@ -8053,6 +8671,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8919497, 107.5695634],
     destinationId: "dest-240"
   },
@@ -8066,6 +8685,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9042201, 107.6104174],
     destinationId: "dest-5"
   },
@@ -8079,6 +8699,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5600,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9003149, 107.612072],
     destinationId: "dest-69"
   },
@@ -8092,6 +8713,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9013094, 107.5991223],
     destinationId: "dest-180"
   },
@@ -8105,6 +8727,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8557726, 107.6214015],
     destinationId: "dest-341"
   },
@@ -8118,6 +8741,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9328758, 107.5905365],
     destinationId: "dest-324"
   },
@@ -8131,6 +8755,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9114101, 107.597972],
     destinationId: "dest-21"
   },
@@ -8144,6 +8769,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8897003, 107.5781911],
     destinationId: "dest-89"
   },
@@ -8157,6 +8783,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9138883, 107.6338258],
     destinationId: "dest-260"
   },
@@ -8170,6 +8797,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8807048, 107.599154],
     destinationId: "dest-62"
   },
@@ -8183,6 +8811,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8700507, 107.6076831],
     destinationId: "dest-317"
   },
@@ -8196,6 +8825,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9311501, 107.6126483],
     destinationId: "dest-266"
   },
@@ -8209,6 +8839,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8725627, 107.5889075],
     destinationId: "dest-133"
   },
@@ -8222,6 +8853,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9124558, 107.603268],
     destinationId: "dest-21"
   },
@@ -8235,6 +8867,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8990997, 107.6042331],
     destinationId: "dest-321"
   },
@@ -8248,6 +8881,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9173347, 107.6068068],
     destinationId: "dest-16"
   },
@@ -8261,6 +8895,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9114999, 107.6002599],
     destinationId: "dest-21"
   },
@@ -8274,6 +8909,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9343535, 107.6203907],
     destinationId: "dest-262"
   },
@@ -8287,6 +8923,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8818003, 107.5812672],
     destinationId: "dest-287"
   },
@@ -8300,6 +8937,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9054342, 107.5989769],
     destinationId: "dest-236"
   },
@@ -8313,6 +8951,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9250651, 107.6191501],
     destinationId: "dest-267"
   },
@@ -8326,6 +8965,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9547965, 107.5834362],
     destinationId: "dest-35"
   },
@@ -8339,6 +8979,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8923149, 107.6317452],
     destinationId: "dest-248"
   },
@@ -8352,6 +8993,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9203601, 107.6100633],
     destinationId: "dest-422"
   },
@@ -8365,6 +9007,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.943745, 107.621098],
     destinationId: "dest-270"
   },
@@ -8378,6 +9021,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9207546, 107.6217651],
     destinationId: "dest-41"
   },
@@ -8391,6 +9035,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9105986, 107.5688325],
     destinationId: "dest-45"
   },
@@ -8404,6 +9049,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8887597, 107.6042216],
     destinationId: "dest-40"
   },
@@ -8417,6 +9063,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9146486, 107.6129062],
     destinationId: "dest-183"
   },
@@ -8430,6 +9077,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9095807, 107.6114617],
     destinationId: "dest-91"
   },
@@ -8443,6 +9091,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9006929, 107.6045328],
     destinationId: "dest-321"
   },
@@ -8456,6 +9105,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9052842, 107.6287133],
     destinationId: "dest-123"
   },
@@ -8469,6 +9119,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9065906, 107.6132795],
     destinationId: "dest-106"
   },
@@ -8482,6 +9133,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9007876, 107.6175076],
     destinationId: "dest-202"
   },
@@ -8495,6 +9147,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 18500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9238563, 107.6112694],
     destinationId: "dest-96"
   },
@@ -8508,6 +9161,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "apartment",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.885727, 107.6189392],
     destinationId: "dest-195"
   },
@@ -8521,6 +9175,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8736512, 107.6080358],
     destinationId: "dest-227"
   },
@@ -8534,6 +9189,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9164956, 107.5988392],
     destinationId: "dest-98"
   },
@@ -8547,6 +9203,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8828173, 107.5794872],
     destinationId: "dest-240"
   },
@@ -8560,6 +9217,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9111293, 107.6059106],
     destinationId: "dest-381"
   },
@@ -8573,6 +9231,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9126182, 107.5974812],
     destinationId: "dest-21"
   },
@@ -8586,6 +9245,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "apartment",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9094845, 107.609759],
     destinationId: "dest-188"
   },
@@ -8599,6 +9259,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8940622, 107.6039465],
     destinationId: "dest-225"
   },
@@ -8612,6 +9273,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9133823, 107.6043728],
     destinationId: "dest-21"
   },
@@ -8625,6 +9287,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9091331, 107.62471],
     destinationId: "dest-146"
   },
@@ -8638,6 +9301,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9292634, 107.5857903],
     destinationId: "dest-293"
   },
@@ -8651,6 +9315,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9085286, 107.6948095],
     destinationId: "dest-255"
   },
@@ -8664,6 +9329,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8900964, 107.615191],
     destinationId: "dest-176"
   },
@@ -8677,6 +9343,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8927843, 107.5989409],
     destinationId: "dest-288"
   },
@@ -8690,6 +9357,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8925507, 107.6140648],
     destinationId: "dest-197"
   },
@@ -8703,6 +9371,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8946224, 107.6038409],
     destinationId: "dest-225"
   },
@@ -8716,6 +9385,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8994435, 107.6039069],
     destinationId: "dest-321"
   },
@@ -8729,6 +9399,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9088213, 107.6242604],
     destinationId: "dest-237"
   },
@@ -8742,6 +9413,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8762768, 107.6168981],
     destinationId: "dest-337"
   },
@@ -8755,6 +9427,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9181825, 107.6462471],
     destinationId: "dest-360"
   },
@@ -8768,6 +9441,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9109944, 107.6000419],
     destinationId: "dest-21"
   },
@@ -8781,6 +9455,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8698425, 107.6132904],
     destinationId: "dest-186"
   },
@@ -8794,6 +9469,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9013413, 107.6144853],
     destinationId: "dest-69"
   },
@@ -8807,6 +9483,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8852565, 107.6121068],
     destinationId: "dest-201"
   },
@@ -8820,6 +9497,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8962781, 107.6133185],
     destinationId: "dest-42"
   },
@@ -8833,6 +9511,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9093756, 107.6118246],
     destinationId: "dest-91"
   },
@@ -8846,6 +9525,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9063726, 107.6102339],
     destinationId: "dest-5"
   },
@@ -8859,6 +9539,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9075937, 107.6120231],
     destinationId: "dest-106"
   },
@@ -8872,6 +9553,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8982098, 107.6384929],
     destinationId: "dest-116"
   },
@@ -8885,6 +9567,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8880782, 107.613961],
     destinationId: "dest-196"
   },
@@ -8898,6 +9581,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8902546, 107.603809],
     destinationId: "dest-40"
   },
@@ -8911,6 +9595,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8623979, 107.5897381],
     destinationId: "dest-285"
   },
@@ -8924,6 +9609,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "resort",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8496448, 107.5907805],
     destinationId: "dest-23"
   },
@@ -8937,6 +9623,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8505181, 107.598007],
     destinationId: "dest-23"
   },
@@ -8950,6 +9637,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8669129, 107.5930743],
     destinationId: "dest-258"
   },
@@ -8963,6 +9651,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8829107, 107.5955647],
     destinationId: "dest-61"
   },
@@ -8976,6 +9665,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8825427, 107.6026103],
     destinationId: "dest-268"
   },
@@ -8989,6 +9679,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9159231, 107.6009332],
     destinationId: "dest-1"
   },
@@ -9002,6 +9693,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8949313, 107.5873115],
     destinationId: "dest-416"
   },
@@ -9015,6 +9707,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9384114, 107.6632349],
     destinationId: "dest-39"
   },
@@ -9028,6 +9721,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8803495, 107.5882717],
     destinationId: "dest-133"
   },
@@ -9041,6 +9735,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.861819, 107.5963787],
     destinationId: "dest-258"
   },
@@ -9054,6 +9749,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8603174, 107.5952227],
     destinationId: "dest-284"
   },
@@ -9067,6 +9763,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8613703, 107.5958651],
     destinationId: "dest-258"
   },
@@ -9080,6 +9777,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8735779, 107.5950977],
     destinationId: "dest-28"
   },
@@ -9093,6 +9791,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8853573, 107.6040187],
     destinationId: "dest-199"
   },
@@ -9106,6 +9805,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9044332, 107.623114],
     destinationId: "dest-111"
   },
@@ -9119,6 +9819,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8709116, 107.6193567],
     destinationId: "dest-143"
   },
@@ -9132,6 +9833,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8745329, 107.620065],
     destinationId: "dest-300"
   },
@@ -9145,6 +9847,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9443095, 107.6470632],
     destinationId: "dest-307"
   },
@@ -9158,6 +9861,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9383289, 107.6276487],
     destinationId: "dest-271"
   },
@@ -9171,6 +9875,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.892691, 107.6411098],
     destinationId: "dest-116"
   },
@@ -9184,6 +9889,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8807157, 107.5808554],
     destinationId: "dest-287"
   },
@@ -9197,6 +9903,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9204882, 107.604801],
     destinationId: "dest-14"
   },
@@ -9210,6 +9917,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8857376, 107.6123845],
     destinationId: "dest-201"
   },
@@ -9223,6 +9931,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9177729, 107.6165329],
     destinationId: "dest-88"
   },
@@ -9236,6 +9945,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9008395, 107.6092761],
     destinationId: "dest-333"
   },
@@ -9249,6 +9959,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.898026, 107.6107628],
     destinationId: "dest-289"
   },
@@ -9262,6 +9973,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9098226, 107.597969],
     destinationId: "dest-236"
   },
@@ -9275,6 +9987,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9499631, 107.6238004],
     destinationId: "dest-220"
   },
@@ -9288,6 +10001,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.880483, 107.5888447],
     destinationId: "dest-133"
   },
@@ -9301,6 +10015,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.917979, 107.6037863],
     destinationId: "dest-16"
   },
@@ -9314,6 +10029,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9207728, 107.6104182],
     destinationId: "dest-182"
   },
@@ -9327,6 +10043,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.917868, 107.6089891],
     destinationId: "dest-408"
   },
@@ -9340,6 +10057,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9130408, 107.6051334],
     destinationId: "dest-48"
   },
@@ -9353,6 +10071,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9221986, 107.6103144],
     destinationId: "dest-3"
   },
@@ -9366,6 +10085,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9223776, 107.6139727],
     destinationId: "dest-96"
   },
@@ -9379,6 +10099,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9222618, 107.6132759],
     destinationId: "dest-96"
   },
@@ -9392,6 +10113,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 14200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.866601, 107.6062993],
     destinationId: "dest-380"
   },
@@ -9405,6 +10127,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 28500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9272422, 107.6365505],
     destinationId: "dest-184"
   },
@@ -9418,6 +10141,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9271024, 107.636219],
     destinationId: "dest-184"
   },
@@ -9431,6 +10155,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9069293, 107.5979504],
     destinationId: "dest-236"
   },
@@ -9444,6 +10169,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9005946, 107.5979326],
     destinationId: "dest-180"
   },
@@ -9457,6 +10183,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.903776, 107.5986125],
     destinationId: "dest-180"
   },
@@ -9470,6 +10197,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9042999, 107.6016617],
     destinationId: "dest-180"
   },
@@ -9483,6 +10211,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9037378, 107.6113318],
     destinationId: "dest-124"
   },
@@ -9496,6 +10225,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9033172, 107.6131155],
     destinationId: "dest-172"
   },
@@ -9509,6 +10239,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9062605, 107.6205281],
     destinationId: "dest-323"
   },
@@ -9522,6 +10253,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9062632, 107.6199144],
     destinationId: "dest-323"
   },
@@ -9535,6 +10267,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8694282, 107.593376],
     destinationId: "dest-258"
   },
@@ -9548,6 +10281,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9173071, 107.6173797],
     destinationId: "dest-88"
   },
@@ -9561,6 +10295,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9170796, 107.6120171],
     destinationId: "dest-348"
   },
@@ -9574,6 +10309,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9170244, 107.6163035],
     destinationId: "dest-88"
   },
@@ -9587,6 +10323,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9169663, 107.6149261],
     destinationId: "dest-373"
   },
@@ -9600,6 +10337,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 2100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.915551, 107.6078988],
     destinationId: "dest-12"
   },
@@ -9613,6 +10351,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9119667, 107.6062832],
     destinationId: "dest-128"
   },
@@ -9626,6 +10365,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9284057, 107.6167262],
     destinationId: "dest-15"
   },
@@ -9639,6 +10379,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.930177, 107.6266441],
     destinationId: "dest-272"
   },
@@ -9652,6 +10393,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9163547, 107.6016796],
     destinationId: "dest-1"
   },
@@ -9665,6 +10407,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9175187, 107.5996807],
     destinationId: "dest-98"
   },
@@ -9678,6 +10421,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9223207, 107.6197044],
     destinationId: "dest-10"
   },
@@ -9691,6 +10435,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9211519, 107.6048829],
     destinationId: "dest-14"
   },
@@ -9704,6 +10449,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8962022, 107.601104],
     destinationId: "dest-321"
   },
@@ -9717,6 +10463,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 8900,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8500107, 107.5932501],
     destinationId: "dest-23"
   },
@@ -9730,6 +10477,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8458278, 107.599553],
     destinationId: "dest-23"
   },
@@ -9743,6 +10491,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8586379, 107.595254],
     destinationId: "dest-284"
   },
@@ -9756,6 +10505,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8610847, 107.5951923],
     destinationId: "dest-258"
   },
@@ -9769,6 +10519,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8639199, 107.598294],
     destinationId: "dest-258"
   },
@@ -9782,6 +10533,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8671645, 107.6064713],
     destinationId: "dest-380"
   },
@@ -9795,6 +10547,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.866686, 107.6082433],
     destinationId: "dest-388"
   },
@@ -9808,6 +10561,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8765997, 107.6152221],
     destinationId: "dest-387"
   },
@@ -9821,6 +10575,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9088505, 107.6040083],
     destinationId: "dest-273"
   },
@@ -9834,6 +10589,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.919667, 107.6648247],
     destinationId: "dest-155"
   },
@@ -9847,6 +10603,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8798897, 107.6128305],
     destinationId: "dest-387"
   },
@@ -9860,6 +10617,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9119153, 107.6510442],
     destinationId: "dest-75"
   },
@@ -9873,6 +10631,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 1400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.881848, 107.584638],
     destinationId: "dest-287"
   },
@@ -9886,6 +10645,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 5200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8898497, 107.616458],
     destinationId: "dest-176"
   },
@@ -9899,6 +10659,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8841694, 107.6119671],
     destinationId: "dest-115"
   },
@@ -9912,6 +10673,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9031147, 107.6212304],
     destinationId: "dest-131"
   },
@@ -9925,6 +10687,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8897518, 107.6214315],
     destinationId: "dest-51"
   },
@@ -9938,6 +10701,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8730069, 107.6060528],
     destinationId: "dest-227"
   },
@@ -9951,6 +10715,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9454353, 107.6085771],
     destinationId: "dest-275"
   },
@@ -9964,6 +10729,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9464426, 107.6127263],
     destinationId: "dest-261"
   },
@@ -9977,6 +10743,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9374995, 107.6020992],
     destinationId: "dest-368"
   },
@@ -9990,6 +10757,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9296455, 107.6033232],
     destinationId: "dest-8"
   },
@@ -10003,6 +10771,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9300286, 107.5975441],
     destinationId: "dest-371"
   },
@@ -10016,6 +10785,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9484018, 107.6257272],
     destinationId: "dest-270"
   },
@@ -10029,6 +10799,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9486533, 107.6252311],
     destinationId: "dest-270"
   },
@@ -10042,6 +10813,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9464709, 107.589343],
     destinationId: "dest-345"
   },
@@ -10055,6 +10827,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9485884, 107.5949695],
     destinationId: "dest-35"
   },
@@ -10068,6 +10841,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9371284, 107.5922782],
     destinationId: "dest-325"
   },
@@ -10081,6 +10855,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.917279, 107.5786045],
     destinationId: "dest-382"
   },
@@ -10094,6 +10869,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9175194, 107.5930115],
     destinationId: "dest-191"
   },
@@ -10107,6 +10883,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9455642, 107.5949093],
     destinationId: "dest-58"
   },
@@ -10120,6 +10897,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9111081, 107.5975315],
     destinationId: "dest-238"
   },
@@ -10133,6 +10911,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8970944, 107.5880202],
     destinationId: "dest-416"
   },
@@ -10146,6 +10925,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8938651, 107.5735463],
     destinationId: "dest-89"
   },
@@ -10159,6 +10939,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9263715, 107.5964556],
     destinationId: "dest-86"
   },
@@ -10172,6 +10953,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9229919, 107.6248212],
     destinationId: "dest-41"
   },
@@ -10185,6 +10967,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8826507, 107.6122955],
     destinationId: "dest-387"
   },
@@ -10198,6 +10981,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8885254, 107.5773756],
     destinationId: "dest-89"
   },
@@ -10211,6 +10995,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8881008, 107.5825238],
     destinationId: "dest-89"
   },
@@ -10224,6 +11009,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8861241, 107.5961832],
     destinationId: "dest-61"
   },
@@ -10237,6 +11023,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8863214, 107.5951149],
     destinationId: "dest-108"
   },
@@ -10250,6 +11037,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8949993, 107.5898408],
     destinationId: "dest-416"
   },
@@ -10263,6 +11051,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8855309, 107.5971473],
     destinationId: "dest-61"
   },
@@ -10276,6 +11065,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 6400,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8828257, 107.6003041],
     destinationId: "dest-226"
   },
@@ -10289,6 +11079,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.884412, 107.5985616],
     destinationId: "dest-226"
   },
@@ -10302,6 +11093,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8849463, 107.5969133],
     destinationId: "dest-61"
   },
@@ -10315,6 +11107,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 7800,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8998814, 107.5960958],
     destinationId: "dest-6"
   },
@@ -10328,6 +11121,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9191323, 107.6444528],
     destinationId: "dest-361"
   },
@@ -10341,6 +11135,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 9200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9049157, 107.6291721],
     destinationId: "dest-123"
   },
@@ -10354,6 +11149,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9018433, 107.6272791],
     destinationId: "dest-207"
   },
@@ -10367,6 +11163,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8967405, 107.6040921],
     destinationId: "dest-331"
   },
@@ -10380,6 +11177,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 3100,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9092238, 107.6102491],
     destinationId: "dest-188"
   },
@@ -10393,6 +11191,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9043277, 107.6207007],
     destinationId: "dest-374"
   },
@@ -10406,6 +11205,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8937698, 107.6384566],
     destinationId: "dest-116"
   },
@@ -10419,6 +11219,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9341389, 107.7186195],
     destinationId: "dest-57"
   },
@@ -10432,6 +11233,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9344233, 107.7184458],
     destinationId: "dest-57"
   },
@@ -10445,6 +11247,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9282051, 107.7167167],
     destinationId: "dest-73"
   },
@@ -10458,6 +11261,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8837342, 107.6097355],
     destinationId: "dest-66"
   },
@@ -10471,6 +11275,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8784714, 107.6141487],
     destinationId: "dest-387"
   },
@@ -10484,6 +11289,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8733909, 107.6179777],
     destinationId: "dest-139"
   },
@@ -10497,6 +11303,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8674032, 107.6208716],
     destinationId: "dest-17"
   },
@@ -10510,6 +11317,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 14200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9356523, 107.6252139],
     destinationId: "dest-262"
   },
@@ -10523,6 +11331,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.886119, 107.6197563],
     destinationId: "dest-51"
   },
@@ -10536,6 +11345,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9064607, 107.6294003],
     destinationId: "dest-123"
   },
@@ -10549,6 +11359,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hostel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8826033, 107.6147893],
     destinationId: "dest-387"
   },
@@ -10562,6 +11373,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 18500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9373346, 107.697184],
     destinationId: "dest-316"
   },
@@ -10575,6 +11387,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 4500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9364732, 107.6245656],
     destinationId: "dest-271"
   },
@@ -10588,6 +11401,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9062519, 107.6202158],
     destinationId: "dest-323"
   },
@@ -10601,6 +11415,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8956757, 107.5910718],
     destinationId: "dest-4"
   },
@@ -10614,6 +11429,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.94987, 107.6238053],
     destinationId: "dest-220"
   },
@@ -10627,6 +11443,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9501485, 107.6268367],
     destinationId: "dest-220"
   },
@@ -10640,6 +11457,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9233477, 107.6104142],
     destinationId: "dest-3"
   },
@@ -10653,6 +11471,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 21500,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9161047, 107.6106151],
     destinationId: "dest-183"
   },
@@ -10666,6 +11485,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 11200,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9037761, 107.6113448],
     destinationId: "dest-124"
   },
@@ -10679,6 +11499,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.9057001, 107.6272429],
     destinationId: "dest-322"
   },
@@ -10692,6 +11513,7 @@ export const accommodations: Accommodation[] = [
     ratingCount: 0,
     type: "hotel",
     amenities: ["Wi-Fi", "Parking", "Air conditioning"],
+    category: "accomodation",
     coordinates: [-6.8756062, 107.5949457],
     destinationId: "dest-28"
   }
@@ -10707,6 +11529,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-31"
   },
@@ -10719,6 +11542,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-31"
   },
@@ -10731,6 +11555,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-31"
   },
@@ -10743,6 +11568,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-31"
   },
@@ -10755,6 +11581,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-31"
   },
@@ -10767,6 +11594,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8786236, 107.5948828],
     destinationId: "dest-32"
   },
@@ -10779,6 +11607,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 620,
     price: 25000,
+    category: "others",
     coordinates: [-6.8773023, 107.5947081],
     destinationId: "dest-32"
   },
@@ -10791,6 +11620,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436],
     destinationId: "dest-32"
   },
@@ -10803,6 +11633,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-32"
   },
@@ -10815,6 +11646,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-32"
   },
@@ -10827,6 +11659,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367],
     destinationId: "dest-33"
   },
@@ -10839,6 +11672,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-33"
   },
@@ -10851,6 +11685,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-33"
   },
@@ -10863,6 +11698,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-33"
   },
@@ -10875,6 +11711,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-33"
   },
@@ -10887,6 +11724,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-34"
   },
@@ -10899,6 +11737,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.9159, 107.642083],
     destinationId: "dest-34"
   },
@@ -10911,6 +11750,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.916009, 107.6421899],
     destinationId: "dest-34"
   },
@@ -10923,6 +11763,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910948, 107.6440282],
     destinationId: "dest-34"
   },
@@ -10935,6 +11776,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-34"
   },
@@ -10947,6 +11789,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9474505, 107.5952938],
     destinationId: "dest-35"
   },
@@ -10959,6 +11802,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9415714, 107.5888463],
     destinationId: "dest-35"
   },
@@ -10971,6 +11815,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362],
     destinationId: "dest-35"
   },
@@ -10983,6 +11828,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915],
     destinationId: "dest-35"
   },
@@ -10995,6 +11841,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-35"
   },
@@ -11007,6 +11854,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.944462, 107.6488925],
     destinationId: "dest-36"
   },
@@ -11019,6 +11867,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-36"
   },
@@ -11031,6 +11880,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-36"
   },
@@ -11043,6 +11893,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-36"
   },
@@ -11055,6 +11906,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-36"
   },
@@ -11067,6 +11919,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-37"
   },
@@ -11079,6 +11932,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9107603, 107.6836618],
     destinationId: "dest-37"
   },
@@ -11091,6 +11945,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-37"
   },
@@ -11103,6 +11958,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9006743, 107.6856471],
     destinationId: "dest-37"
   },
@@ -11115,6 +11971,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-37"
   },
@@ -11127,6 +11984,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-38"
   },
@@ -11139,6 +11997,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-38"
   },
@@ -11151,6 +12010,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-38"
   },
@@ -11163,6 +12023,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 6200,
     price: 10000,
+    category: "park",
     coordinates: [-6.9112176, 107.6134405],
     destinationId: "dest-38"
   },
@@ -11175,6 +12036,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.90851, 107.6164262],
     destinationId: "dest-38"
   },
@@ -11187,6 +12049,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-39"
   },
@@ -11199,6 +12062,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-39"
   },
@@ -11211,6 +12075,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-39"
   },
@@ -11223,6 +12088,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-39"
   },
@@ -11235,6 +12101,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9344997, 107.6601597],
     destinationId: "dest-39"
   },
@@ -11247,6 +12114,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887307, 107.6016611],
     destinationId: "dest-40"
   },
@@ -11259,6 +12127,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892728, 107.6064057],
     destinationId: "dest-40"
   },
@@ -11271,6 +12140,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8893409, 107.6067028],
     destinationId: "dest-40"
   },
@@ -11283,6 +12153,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-40"
   },
@@ -11295,6 +12166,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-40"
   },
@@ -11307,6 +12179,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.922926, 107.6201049],
     destinationId: "dest-41"
   },
@@ -11319,6 +12192,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103],
     destinationId: "dest-41"
   },
@@ -11331,6 +12205,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 320,
     price: 0,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523],
     destinationId: "dest-41"
   },
@@ -11343,6 +12218,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-41"
   },
@@ -11355,6 +12231,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-41"
   },
@@ -11367,6 +12244,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-42"
   },
@@ -11379,6 +12257,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8970435, 107.611166],
     destinationId: "dest-42"
   },
@@ -11391,6 +12270,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-42"
   },
@@ -11403,6 +12283,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673],
     destinationId: "dest-42"
   },
@@ -11415,6 +12296,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9010128, 107.612598],
     destinationId: "dest-42"
   },
@@ -11427,6 +12309,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-43"
   },
@@ -11439,6 +12322,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9153461, 107.6296305],
     destinationId: "dest-43"
   },
@@ -11451,6 +12335,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150956, 107.6297273],
     destinationId: "dest-43"
   },
@@ -11463,6 +12348,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199484, 107.6360877],
     destinationId: "dest-43"
   },
@@ -11475,6 +12361,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-43"
   },
@@ -11487,6 +12374,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232],
     destinationId: "dest-44"
   },
@@ -11499,6 +12387,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-44"
   },
@@ -11511,6 +12400,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8947074, 107.622462],
     destinationId: "dest-44"
   },
@@ -11523,6 +12413,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8893846, 107.6205837],
     destinationId: "dest-44"
   },
@@ -11535,6 +12426,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927674, 107.6246856],
     destinationId: "dest-44"
   },
@@ -11547,6 +12439,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9171947, 107.5743753],
     destinationId: "dest-45"
   },
@@ -11559,6 +12452,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1150,
     price: 15000,
+    category: "others",
     coordinates: [-6.9217089, 107.5773807],
     destinationId: "dest-45"
   },
@@ -11571,6 +12465,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-45"
   },
@@ -11583,6 +12478,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-45"
   },
@@ -11595,6 +12491,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-45"
   },
@@ -11607,6 +12504,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9006743, 107.6856471],
     destinationId: "dest-46"
   },
@@ -11619,6 +12517,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-46"
   },
@@ -11631,6 +12530,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-46"
   },
@@ -11643,6 +12543,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-46"
   },
@@ -11655,6 +12556,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-46"
   },
@@ -11667,6 +12569,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-47"
   },
@@ -11679,6 +12582,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9011966, 107.6250958],
     destinationId: "dest-47"
   },
@@ -11691,6 +12595,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9012142, 107.6251016],
     destinationId: "dest-47"
   },
@@ -11703,6 +12608,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-47"
   },
@@ -11715,6 +12621,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-47"
   },
@@ -11727,6 +12634,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-48"
   },
@@ -11739,6 +12647,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-48"
   },
@@ -11751,6 +12660,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-48"
   },
@@ -11763,6 +12673,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-48"
   },
@@ -11775,6 +12686,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-48"
   },
@@ -11787,6 +12699,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 320,
     price: 0,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523],
     destinationId: "dest-49"
   },
@@ -11799,6 +12712,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-49"
   },
@@ -11811,6 +12725,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103],
     destinationId: "dest-49"
   },
@@ -11823,6 +12738,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9179143, 107.6148055],
     destinationId: "dest-49"
   },
@@ -11835,6 +12751,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.922926, 107.6201049],
     destinationId: "dest-49"
   },
@@ -11847,6 +12764,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9103676, 107.610184],
     destinationId: "dest-50"
   },
@@ -11859,6 +12777,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-50"
   },
@@ -11871,6 +12790,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718],
     destinationId: "dest-50"
   },
@@ -11883,6 +12803,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-50"
   },
@@ -11895,6 +12816,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814],
     destinationId: "dest-50"
   },
@@ -11907,6 +12829,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-51"
   },
@@ -11919,6 +12842,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232],
     destinationId: "dest-51"
   },
@@ -11931,6 +12855,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-51"
   },
@@ -11943,6 +12868,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-51"
   },
@@ -11955,6 +12881,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8922483, 107.6250383],
     destinationId: "dest-51"
   },
@@ -11967,6 +12894,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927674, 107.6246856],
     destinationId: "dest-52"
   },
@@ -11979,6 +12907,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-52"
   },
@@ -11991,6 +12920,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8947074, 107.622462],
     destinationId: "dest-52"
   },
@@ -12003,6 +12933,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-52"
   },
@@ -12015,6 +12946,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8893846, 107.6205837],
     destinationId: "dest-52"
   },
@@ -12027,6 +12959,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8922483, 107.6250383],
     destinationId: "dest-53"
   },
@@ -12039,6 +12972,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8947074, 107.622462],
     destinationId: "dest-53"
   },
@@ -12051,6 +12985,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-53"
   },
@@ -12063,6 +12998,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-53"
   },
@@ -12075,6 +13011,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8971455, 107.6229787],
     destinationId: "dest-53"
   },
@@ -12087,6 +13024,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193],
     destinationId: "dest-54"
   },
@@ -12099,6 +13037,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-54"
   },
@@ -12111,6 +13050,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-54"
   },
@@ -12123,6 +13063,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024],
     destinationId: "dest-54"
   },
@@ -12135,6 +13076,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378],
     destinationId: "dest-54"
   },
@@ -12147,6 +13089,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-55"
   },
@@ -12159,6 +13102,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-55"
   },
@@ -12171,6 +13115,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-55"
   },
@@ -12183,6 +13128,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-55"
   },
@@ -12195,6 +13141,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-55"
   },
@@ -12207,6 +13154,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9349796, 107.7176635],
     destinationId: "dest-56"
   },
@@ -12219,6 +13167,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9278999, 107.7236],
     destinationId: "dest-56"
   },
@@ -12231,6 +13180,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9270659, 107.7223742],
     destinationId: "dest-56"
   },
@@ -12243,6 +13193,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9451534, 107.7115654],
     destinationId: "dest-56"
   },
@@ -12255,6 +13206,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9459176, 107.7104343],
     destinationId: "dest-56"
   },
@@ -12267,6 +13219,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9354175, 107.7192431],
     destinationId: "dest-57"
   },
@@ -12279,6 +13232,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9270659, 107.7223742],
     destinationId: "dest-57"
   },
@@ -12291,6 +13245,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9278999, 107.7236],
     destinationId: "dest-57"
   },
@@ -12303,6 +13258,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9451534, 107.7115654],
     destinationId: "dest-57"
   },
@@ -12315,6 +13271,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9459176, 107.7104343],
     destinationId: "dest-57"
   },
@@ -12327,6 +13284,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9492258, 107.5940721],
     destinationId: "dest-58"
   },
@@ -12339,6 +13297,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362],
     destinationId: "dest-58"
   },
@@ -12351,6 +13310,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915],
     destinationId: "dest-58"
   },
@@ -12363,6 +13323,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9415714, 107.5888463],
     destinationId: "dest-58"
   },
@@ -12375,6 +13336,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-58"
   },
@@ -12387,6 +13349,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.9159, 107.642083],
     destinationId: "dest-59"
   },
@@ -12399,6 +13362,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.916009, 107.6421899],
     destinationId: "dest-59"
   },
@@ -12411,6 +13375,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9165381, 107.6423465],
     destinationId: "dest-59"
   },
@@ -12423,6 +13388,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-59"
   },
@@ -12435,6 +13401,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-59"
   },
@@ -12447,6 +13414,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.916009, 107.6421899],
     destinationId: "dest-60"
   },
@@ -12459,6 +13427,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.9159, 107.642083],
     destinationId: "dest-60"
   },
@@ -12471,6 +13440,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 4200,
     price: 30000,
+    category: "others",
     coordinates: [-6.9155688, 107.6406431],
     destinationId: "dest-60"
   },
@@ -12483,6 +13453,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-60"
   },
@@ -12495,6 +13466,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-60"
   },
@@ -12507,6 +13479,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8877461, 107.5958408],
     destinationId: "dest-61"
   },
@@ -12519,6 +13492,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826903, 107.5997195],
     destinationId: "dest-61"
   },
@@ -12531,6 +13505,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-61"
   },
@@ -12543,6 +13518,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826947, 107.6015718],
     destinationId: "dest-61"
   },
@@ -12555,6 +13531,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887307, 107.6016611],
     destinationId: "dest-61"
   },
@@ -12567,6 +13544,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826903, 107.5997195],
     destinationId: "dest-62"
   },
@@ -12579,6 +13557,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826947, 107.6015718],
     destinationId: "dest-62"
   },
@@ -12591,6 +13570,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-62"
   },
@@ -12603,6 +13583,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241],
     destinationId: "dest-62"
   },
@@ -12615,6 +13596,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986],
     destinationId: "dest-62"
   },
@@ -12627,6 +13609,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-63"
   },
@@ -12639,6 +13622,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-63"
   },
@@ -12651,6 +13635,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-63"
   },
@@ -12663,6 +13648,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-63"
   },
@@ -12675,6 +13661,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-63"
   },
@@ -12687,6 +13674,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9399002, 107.6671049],
     destinationId: "dest-64"
   },
@@ -12699,6 +13687,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358915, 107.666823],
     destinationId: "dest-64"
   },
@@ -12711,6 +13700,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9321721, 107.673489],
     destinationId: "dest-64"
   },
@@ -12723,6 +13713,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-64"
   },
@@ -12735,6 +13726,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-64"
   },
@@ -12747,6 +13739,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9171947, 107.5743753],
     destinationId: "dest-65"
   },
@@ -12759,6 +13752,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329221, 107.5752375],
     destinationId: "dest-65"
   },
@@ -12771,6 +13765,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-65"
   },
@@ -12783,6 +13778,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9106346, 107.5692022],
     destinationId: "dest-65"
   },
@@ -12795,6 +13791,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-65"
   },
@@ -12807,6 +13804,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-66"
   },
@@ -12819,6 +13817,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305],
     destinationId: "dest-66"
   },
@@ -12831,6 +13830,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-66"
   },
@@ -12843,6 +13843,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 920,
     price: 5000,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713],
     destinationId: "dest-66"
   },
@@ -12855,6 +13856,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-66"
   },
@@ -12867,6 +13869,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-67"
   },
@@ -12879,6 +13882,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-67"
   },
@@ -12891,6 +13895,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-67"
   },
@@ -12903,6 +13908,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-67"
   },
@@ -12915,6 +13921,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308],
     destinationId: "dest-67"
   },
@@ -12927,6 +13934,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8893409, 107.6067028],
     destinationId: "dest-68"
   },
@@ -12939,6 +13947,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892728, 107.6064057],
     destinationId: "dest-68"
   },
@@ -12951,6 +13960,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-68"
   },
@@ -12963,6 +13973,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903221, 107.6084866],
     destinationId: "dest-68"
   },
@@ -12975,6 +13986,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-68"
   },
@@ -12987,6 +13999,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9025114, 107.6112733],
     destinationId: "dest-69"
   },
@@ -12999,6 +14012,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-69"
   },
@@ -13011,6 +14025,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-69"
   },
@@ -13023,6 +14038,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8982253, 107.6128252],
     destinationId: "dest-69"
   },
@@ -13035,6 +14051,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037546, 107.6150227],
     destinationId: "dest-69"
   },
@@ -13047,6 +14064,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-70"
   },
@@ -13059,6 +14077,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-70"
   },
@@ -13071,6 +14090,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 48000,
     price: 0,
+    category: "others",
     coordinates: [-6.9218356, 107.6070471],
     destinationId: "dest-70"
   },
@@ -13083,6 +14103,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-70"
   },
@@ -13095,6 +14116,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-70"
   },
@@ -13107,6 +14129,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-71"
   },
@@ -13119,6 +14142,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-71"
   },
@@ -13131,6 +14155,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 48000,
     price: 0,
+    category: "others",
     coordinates: [-6.9218356, 107.6070471],
     destinationId: "dest-71"
   },
@@ -13143,6 +14168,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-71"
   },
@@ -13155,6 +14181,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-71"
   },
@@ -13167,6 +14194,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9270659, 107.7223742],
     destinationId: "dest-72"
   },
@@ -13179,6 +14207,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303],
     destinationId: "dest-72"
   },
@@ -13191,6 +14220,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9354175, 107.7192431],
     destinationId: "dest-72"
   },
@@ -13203,6 +14233,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-72"
   },
@@ -13215,6 +14246,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-72"
   },
@@ -13227,6 +14259,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9278999, 107.7236],
     destinationId: "dest-73"
   },
@@ -13239,6 +14272,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-73"
   },
@@ -13251,6 +14285,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-73"
   },
@@ -13263,6 +14298,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303],
     destinationId: "dest-73"
   },
@@ -13275,6 +14311,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-73"
   },
@@ -13287,6 +14324,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-74"
   },
@@ -13299,6 +14337,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-74"
   },
@@ -13311,6 +14350,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303],
     destinationId: "dest-74"
   },
@@ -13323,6 +14363,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-74"
   },
@@ -13335,6 +14376,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-74"
   },
@@ -13347,6 +14389,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-75"
   },
@@ -13359,6 +14402,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304],
     destinationId: "dest-75"
   },
@@ -13371,6 +14415,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-75"
   },
@@ -13383,6 +14428,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910948, 107.6440282],
     destinationId: "dest-75"
   },
@@ -13395,6 +14441,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.908489, 107.6471141],
     destinationId: "dest-75"
   },
@@ -13407,6 +14454,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296],
     destinationId: "dest-76"
   },
@@ -13419,6 +14467,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-76"
   },
@@ -13431,6 +14480,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-76"
   },
@@ -13443,6 +14493,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-76"
   },
@@ -13455,6 +14506,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-76"
   },
@@ -13467,6 +14519,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-77"
   },
@@ -13479,6 +14532,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910948, 107.6440282],
     destinationId: "dest-77"
   },
@@ -13491,6 +14545,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9048396, 107.6517007],
     destinationId: "dest-77"
   },
@@ -13503,6 +14558,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-77"
   },
@@ -13515,6 +14571,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-77"
   },
@@ -13527,6 +14584,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-78"
   },
@@ -13539,6 +14597,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-78"
   },
@@ -13551,6 +14610,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-78"
   },
@@ -13563,6 +14623,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-78"
   },
@@ -13575,6 +14636,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-78"
   },
@@ -13587,6 +14649,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-79"
   },
@@ -13599,6 +14662,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-79"
   },
@@ -13611,6 +14675,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-79"
   },
@@ -13623,6 +14688,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-79"
   },
@@ -13635,6 +14701,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-79"
   },
@@ -13647,6 +14714,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937],
     destinationId: "dest-80"
   },
@@ -13659,6 +14727,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9435799, 107.6055707],
     destinationId: "dest-80"
   },
@@ -13671,6 +14740,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-80"
   },
@@ -13683,6 +14753,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-80"
   },
@@ -13695,6 +14766,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915],
     destinationId: "dest-80"
   },
@@ -13707,6 +14779,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9435799, 107.6055707],
     destinationId: "dest-81"
   },
@@ -13719,6 +14792,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362],
     destinationId: "dest-81"
   },
@@ -13731,6 +14805,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-81"
   },
@@ -13743,6 +14818,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-81"
   },
@@ -13755,6 +14831,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-81"
   },
@@ -13767,6 +14844,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-82"
   },
@@ -13779,6 +14857,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-82"
   },
@@ -13791,6 +14870,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-82"
   },
@@ -13803,6 +14883,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-82"
   },
@@ -13815,6 +14896,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-82"
   },
@@ -13827,6 +14909,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-83"
   },
@@ -13839,6 +14922,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9372477, 107.599407],
     destinationId: "dest-83"
   },
@@ -13851,6 +14935,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-83"
   },
@@ -13863,6 +14948,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-83"
   },
@@ -13875,6 +14961,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-83"
   },
@@ -13887,6 +14974,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9235272, 107.5952777],
     destinationId: "dest-84"
   },
@@ -13899,6 +14987,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9251754, 107.5989973],
     destinationId: "dest-84"
   },
@@ -13911,6 +15000,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179729, 107.5976408],
     destinationId: "dest-84"
   },
@@ -13923,6 +15013,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 7800,
     price: 35000,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736],
     destinationId: "dest-84"
   },
@@ -13935,6 +15026,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188],
     destinationId: "dest-84"
   },
@@ -13947,6 +15039,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915],
     destinationId: "dest-85"
   },
@@ -13959,6 +15052,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-85"
   },
@@ -13971,6 +15065,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-85"
   },
@@ -13983,6 +15078,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-85"
   },
@@ -13995,6 +15091,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-85"
   },
@@ -14007,6 +15104,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188],
     destinationId: "dest-86"
   },
@@ -14019,6 +15117,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9235272, 107.5952777],
     destinationId: "dest-86"
   },
@@ -14031,6 +15130,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9229707, 107.5954306],
     destinationId: "dest-86"
   },
@@ -14043,6 +15143,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9301714, 107.6007637],
     destinationId: "dest-86"
   },
@@ -14055,6 +15156,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 5000,
+    category: "others",
     coordinates: [-6.9314629, 107.6024885],
     destinationId: "dest-86"
   },
@@ -14067,6 +15169,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9229707, 107.5954306],
     destinationId: "dest-87"
   },
@@ -14079,6 +15182,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9251754, 107.5989973],
     destinationId: "dest-87"
   },
@@ -14091,6 +15195,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179729, 107.5976408],
     destinationId: "dest-87"
   },
@@ -14103,6 +15208,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 7800,
     price: 35000,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736],
     destinationId: "dest-87"
   },
@@ -14115,6 +15221,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188],
     destinationId: "dest-87"
   },
@@ -14127,6 +15234,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9179143, 107.6148055],
     destinationId: "dest-88"
   },
@@ -14139,6 +15247,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-88"
   },
@@ -14151,6 +15260,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179395, 107.6125094],
     destinationId: "dest-88"
   },
@@ -14163,6 +15273,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2100,
     price: 0,
+    category: "park",
     coordinates: [-6.9119872, 107.6160084],
     destinationId: "dest-88"
   },
@@ -14175,6 +15286,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.917316, 107.6111022],
     destinationId: "dest-88"
   },
@@ -14187,6 +15299,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.893769, 107.5875069],
     destinationId: "dest-89"
   },
@@ -14199,6 +15312,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907],
     destinationId: "dest-89"
   },
@@ -14211,6 +15325,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8821557, 107.5757892],
     destinationId: "dest-89"
   },
@@ -14223,6 +15338,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8818323, 107.5755468],
     destinationId: "dest-89"
   },
@@ -14235,6 +15351,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 5400,
     price: 10000,
+    category: "others",
     coordinates: [-6.878398, 107.5875461],
     destinationId: "dest-89"
   },
@@ -14247,6 +15364,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9038284, 107.6359433],
     destinationId: "dest-90"
   },
@@ -14259,6 +15377,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-90"
   },
@@ -14271,6 +15390,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-90"
   },
@@ -14283,6 +15403,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992],
     destinationId: "dest-90"
   },
@@ -14295,6 +15416,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-90"
   },
@@ -14307,6 +15429,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9103676, 107.610184],
     destinationId: "dest-91"
   },
@@ -14319,6 +15442,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-91"
   },
@@ -14331,6 +15455,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041],
     destinationId: "dest-91"
   },
@@ -14343,6 +15468,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121],
     destinationId: "dest-91"
   },
@@ -14355,6 +15481,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-91"
   },
@@ -14367,6 +15494,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-92"
   },
@@ -14379,6 +15507,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013],
     destinationId: "dest-92"
   },
@@ -14391,6 +15520,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-92"
   },
@@ -14403,6 +15533,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-92"
   },
@@ -14415,6 +15546,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529],
     destinationId: "dest-92"
   },
@@ -14427,6 +15559,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-93"
   },
@@ -14439,6 +15572,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-93"
   },
@@ -14451,6 +15585,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-93"
   },
@@ -14463,6 +15598,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955],
     destinationId: "dest-93"
   },
@@ -14475,6 +15611,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056738, 107.6107164],
     destinationId: "dest-93"
   },
@@ -14487,6 +15624,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9012142, 107.6251016],
     destinationId: "dest-94"
   },
@@ -14499,6 +15637,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 5100,
     price: 0,
+    category: "park",
     coordinates: [-6.9001239, 107.6259415],
     destinationId: "dest-94"
   },
@@ -14511,6 +15650,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 180,
     price: 0,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648],
     destinationId: "dest-94"
   },
@@ -14523,6 +15663,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-94"
   },
@@ -14535,6 +15676,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-94"
   },
@@ -14547,6 +15689,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-95"
   },
@@ -14559,6 +15702,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199484, 107.6360877],
     destinationId: "dest-95"
   },
@@ -14571,6 +15715,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9153461, 107.6296305],
     destinationId: "dest-95"
   },
@@ -14583,6 +15728,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150956, 107.6297273],
     destinationId: "dest-95"
   },
@@ -14595,6 +15741,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-95"
   },
@@ -14607,6 +15754,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 750,
     price: 0,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515],
     destinationId: "dest-96"
   },
@@ -14619,6 +15767,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9215253, 107.6110228],
     destinationId: "dest-96"
   },
@@ -14631,6 +15780,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9272101, 107.6132187],
     destinationId: "dest-96"
   },
@@ -14643,6 +15793,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9272214, 107.6132137],
     destinationId: "dest-96"
   },
@@ -14655,6 +15806,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-96"
   },
@@ -14667,6 +15819,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-97"
   },
@@ -14679,6 +15832,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-97"
   },
@@ -14691,6 +15845,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9425707, 107.610618],
     destinationId: "dest-97"
   },
@@ -14703,6 +15858,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-97"
   },
@@ -14715,6 +15871,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 10000,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017],
     destinationId: "dest-97"
   },
@@ -14727,6 +15884,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 7800,
     price: 35000,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736],
     destinationId: "dest-98"
   },
@@ -14739,6 +15897,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9229707, 107.5954306],
     destinationId: "dest-98"
   },
@@ -14751,6 +15910,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.914874, 107.6024538],
     destinationId: "dest-98"
   },
@@ -14763,6 +15923,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9235272, 107.5952777],
     destinationId: "dest-98"
   },
@@ -14775,6 +15936,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "others",
     coordinates: [-6.9126809, 107.6025815],
     destinationId: "dest-98"
   },
@@ -14787,6 +15949,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193],
     destinationId: "dest-99"
   },
@@ -14799,6 +15962,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024],
     destinationId: "dest-99"
   },
@@ -14811,6 +15975,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-99"
   },
@@ -14823,6 +15988,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-99"
   },
@@ -14835,6 +16001,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9321721, 107.673489],
     destinationId: "dest-99"
   },
@@ -14847,6 +16014,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716],
     destinationId: "dest-100"
   },
@@ -14859,6 +16027,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9544364, 107.6982601],
     destinationId: "dest-100"
   },
@@ -14871,6 +16040,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333],
     destinationId: "dest-100"
   },
@@ -14883,6 +16053,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-100"
   },
@@ -14895,6 +16066,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-100"
   },
@@ -14907,6 +16079,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716],
     destinationId: "dest-101"
   },
@@ -14919,6 +16092,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145],
     destinationId: "dest-101"
   },
@@ -14931,6 +16105,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333],
     destinationId: "dest-101"
   },
@@ -14943,6 +16118,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-101"
   },
@@ -14955,6 +16131,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-101"
   },
@@ -14967,6 +16144,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716],
     destinationId: "dest-102"
   },
@@ -14979,6 +16157,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145],
     destinationId: "dest-102"
   },
@@ -14991,6 +16170,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9544364, 107.6982601],
     destinationId: "dest-102"
   },
@@ -15003,6 +16183,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-102"
   },
@@ -15015,6 +16196,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-102"
   },
@@ -15027,6 +16209,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910487, 107.6697666],
     destinationId: "dest-103"
   },
@@ -15039,6 +16222,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9129723, 107.6722955],
     destinationId: "dest-103"
   },
@@ -15051,6 +16235,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509],
     destinationId: "dest-103"
   },
@@ -15063,6 +16248,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-103"
   },
@@ -15075,6 +16261,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 24000,
     price: 100000,
+    category: "others",
     coordinates: [-6.8982333, 107.6552009],
     destinationId: "dest-103"
   },
@@ -15087,6 +16274,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9494343, 107.7056257],
     destinationId: "dest-104"
   },
@@ -15099,6 +16287,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-104"
   },
@@ -15111,6 +16300,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-104"
   },
@@ -15123,6 +16313,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-104"
   },
@@ -15135,6 +16326,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-104"
   },
@@ -15147,6 +16339,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-105"
   },
@@ -15159,6 +16352,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261],
     destinationId: "dest-105"
   },
@@ -15171,6 +16365,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.898894, 107.5920439],
     destinationId: "dest-105"
   },
@@ -15183,6 +16378,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.893769, 107.5875069],
     destinationId: "dest-105"
   },
@@ -15195,6 +16391,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-105"
   },
@@ -15207,6 +16404,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-106"
   },
@@ -15219,6 +16417,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-106"
   },
@@ -15231,6 +16430,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814],
     destinationId: "dest-106"
   },
@@ -15243,6 +16443,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056738, 107.6107164],
     destinationId: "dest-106"
   },
@@ -15255,6 +16456,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-106"
   },
@@ -15267,6 +16469,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 48000,
     price: 0,
+    category: "others",
     coordinates: [-6.9218356, 107.6070471],
     destinationId: "dest-107"
   },
@@ -15279,6 +16482,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.921634, 107.605588],
     destinationId: "dest-107"
   },
@@ -15291,6 +16495,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-107"
   },
@@ -15303,6 +16508,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-107"
   },
@@ -15315,6 +16521,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-107"
   },
@@ -15327,6 +16534,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8857564, 107.5966206],
     destinationId: "dest-108"
   },
@@ -15339,6 +16547,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887307, 107.6016611],
     destinationId: "dest-108"
   },
@@ -15351,6 +16560,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826903, 107.5997195],
     destinationId: "dest-108"
   },
@@ -15363,6 +16573,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892711, 107.603128],
     destinationId: "dest-108"
   },
@@ -15375,6 +16586,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-108"
   },
@@ -15387,6 +16599,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.944462, 107.6488925],
     destinationId: "dest-109"
   },
@@ -15399,6 +16612,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-109"
   },
@@ -15411,6 +16625,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-109"
   },
@@ -15423,6 +16638,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9467401, 107.6598125],
     destinationId: "dest-109"
   },
@@ -15435,6 +16651,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-109"
   },
@@ -15447,6 +16664,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9031762, 107.6329561],
     destinationId: "dest-110"
   },
@@ -15459,6 +16677,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-110"
   },
@@ -15471,6 +16690,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-110"
   },
@@ -15483,6 +16703,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8969243, 107.6376254],
     destinationId: "dest-110"
   },
@@ -15495,6 +16716,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-110"
   },
@@ -15507,6 +16729,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.904562, 107.6241503],
     destinationId: "dest-111"
   },
@@ -15519,6 +16742,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-111"
   },
@@ -15531,6 +16755,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.9054022, 107.6245492],
     destinationId: "dest-111"
   },
@@ -15543,6 +16768,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-111"
   },
@@ -15555,6 +16781,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 640,
     price: 0,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839],
     destinationId: "dest-111"
   },
@@ -15567,6 +16794,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-112"
   },
@@ -15579,6 +16807,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873],
     destinationId: "dest-112"
   },
@@ -15591,6 +16820,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-112"
   },
@@ -15603,6 +16833,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-112"
   },
@@ -15615,6 +16846,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988],
     destinationId: "dest-112"
   },
@@ -15627,6 +16859,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156],
     destinationId: "dest-113"
   },
@@ -15639,6 +16872,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-113"
   },
@@ -15651,6 +16885,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8973397, 107.606486],
     destinationId: "dest-113"
   },
@@ -15663,6 +16898,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-113"
   },
@@ -15675,6 +16911,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-113"
   },
@@ -15687,6 +16924,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358],
     destinationId: "dest-114"
   },
@@ -15699,6 +16937,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-114"
   },
@@ -15711,6 +16950,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8973397, 107.606486],
     destinationId: "dest-114"
   },
@@ -15723,6 +16963,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-114"
   },
@@ -15735,6 +16976,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-114"
   },
@@ -15747,6 +16989,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-115"
   },
@@ -15759,6 +17002,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305],
     destinationId: "dest-115"
   },
@@ -15771,6 +17015,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-115"
   },
@@ -15783,6 +17028,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-115"
   },
@@ -15795,6 +17041,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-115"
   },
@@ -15807,6 +17054,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-116"
   },
@@ -15819,6 +17067,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-116"
   },
@@ -15831,6 +17080,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-116"
   },
@@ -15843,6 +17093,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-116"
   },
@@ -15855,6 +17106,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8938399, 107.6329715],
     destinationId: "dest-116"
   },
@@ -15867,6 +17119,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-117"
   },
@@ -15879,6 +17132,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-117"
   },
@@ -15891,6 +17145,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-117"
   },
@@ -15903,6 +17158,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-117"
   },
@@ -15915,6 +17171,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9473087, 107.7018068],
     destinationId: "dest-117"
   },
@@ -15927,6 +17184,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-118"
   },
@@ -15939,6 +17197,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-118"
   },
@@ -15951,6 +17210,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-118"
   },
@@ -15963,6 +17223,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9604761, 107.6518295],
     destinationId: "dest-118"
   },
@@ -15975,6 +17236,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-118"
   },
@@ -15987,6 +17249,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305],
     destinationId: "dest-119"
   },
@@ -15999,6 +17262,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-119"
   },
@@ -16011,6 +17275,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-119"
   },
@@ -16023,6 +17288,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-119"
   },
@@ -16035,6 +17301,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8842965, 107.606917],
     destinationId: "dest-119"
   },
@@ -16047,6 +17314,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-120"
   },
@@ -16059,6 +17327,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8903536, 107.61074],
     destinationId: "dest-120"
   },
@@ -16071,6 +17340,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-120"
   },
@@ -16083,6 +17353,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8898116, 107.6102936],
     destinationId: "dest-120"
   },
@@ -16095,6 +17366,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-120"
   },
@@ -16107,6 +17379,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910487, 107.6697666],
     destinationId: "dest-121"
   },
@@ -16119,6 +17392,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-121"
   },
@@ -16131,6 +17405,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9068721, 107.6683225],
     destinationId: "dest-121"
   },
@@ -16143,6 +17418,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-121"
   },
@@ -16155,6 +17431,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193],
     destinationId: "dest-121"
   },
@@ -16167,6 +17444,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-122"
   },
@@ -16179,6 +17457,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-122"
   },
@@ -16191,6 +17470,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.921634, 107.605588],
     destinationId: "dest-122"
   },
@@ -16203,6 +17483,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9234612, 107.6069163],
     destinationId: "dest-122"
   },
@@ -16215,6 +17496,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-122"
   },
@@ -16227,6 +17509,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.909146, 107.6295702],
     destinationId: "dest-123"
   },
@@ -16239,6 +17522,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-123"
   },
@@ -16251,6 +17535,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-123"
   },
@@ -16263,6 +17548,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931],
     destinationId: "dest-123"
   },
@@ -16275,6 +17561,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-123"
   },
@@ -16287,6 +17574,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9010128, 107.612598],
     destinationId: "dest-124"
   },
@@ -16299,6 +17587,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-124"
   },
@@ -16311,6 +17600,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056738, 107.6107164],
     destinationId: "dest-124"
   },
@@ -16323,6 +17613,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037546, 107.6150227],
     destinationId: "dest-124"
   },
@@ -16335,6 +17626,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-124"
   },
@@ -16347,6 +17639,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-125"
   },
@@ -16359,6 +17652,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-125"
   },
@@ -16371,6 +17665,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-125"
   },
@@ -16383,6 +17678,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-125"
   },
@@ -16395,6 +17691,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-125"
   },
@@ -16407,6 +17704,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8982253, 107.6128252],
     destinationId: "dest-126"
   },
@@ -16419,6 +17717,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8970435, 107.611166],
     destinationId: "dest-126"
   },
@@ -16431,6 +17730,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-126"
   },
@@ -16443,6 +17743,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9010128, 107.612598],
     destinationId: "dest-126"
   },
@@ -16455,6 +17756,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673],
     destinationId: "dest-126"
   },
@@ -16467,6 +17769,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718],
     destinationId: "dest-127"
   },
@@ -16479,6 +17782,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-127"
   },
@@ -16491,6 +17795,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-127"
   },
@@ -16503,6 +17808,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121],
     destinationId: "dest-127"
   },
@@ -16515,6 +17821,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9103676, 107.610184],
     destinationId: "dest-127"
   },
@@ -16527,6 +17834,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-128"
   },
@@ -16539,6 +17847,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-128"
   },
@@ -16551,6 +17860,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-128"
   },
@@ -16563,6 +17873,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373],
     destinationId: "dest-128"
   },
@@ -16575,6 +17886,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-128"
   },
@@ -16587,6 +17899,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 180,
     price: 0,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648],
     destinationId: "dest-129"
   },
@@ -16599,6 +17912,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-129"
   },
@@ -16611,6 +17925,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013],
     destinationId: "dest-129"
   },
@@ -16623,6 +17938,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-129"
   },
@@ -16635,6 +17951,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-129"
   },
@@ -16647,6 +17964,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621],
     destinationId: "dest-130"
   },
@@ -16659,6 +17977,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736],
     destinationId: "dest-130"
   },
@@ -16671,6 +17990,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-130"
   },
@@ -16683,6 +18003,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-130"
   },
@@ -16695,6 +18016,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.904562, 107.6241503],
     destinationId: "dest-130"
   },
@@ -16707,6 +18029,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013],
     destinationId: "dest-131"
   },
@@ -16719,6 +18042,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-131"
   },
@@ -16731,6 +18055,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-131"
   },
@@ -16743,6 +18068,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-131"
   },
@@ -16755,6 +18081,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736],
     destinationId: "dest-131"
   },
@@ -16767,6 +18094,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.904562, 107.6241503],
     destinationId: "dest-132"
   },
@@ -16779,6 +18107,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-132"
   },
@@ -16791,6 +18120,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.9054022, 107.6245492],
     destinationId: "dest-132"
   },
@@ -16803,6 +18133,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 640,
     price: 0,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839],
     destinationId: "dest-132"
   },
@@ -16815,6 +18146,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-132"
   },
@@ -16827,6 +18159,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907],
     destinationId: "dest-133"
   },
@@ -16839,6 +18172,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436],
     destinationId: "dest-133"
   },
@@ -16851,6 +18185,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 620,
     price: 25000,
+    category: "others",
     coordinates: [-6.8773023, 107.5947081],
     destinationId: "dest-133"
   },
@@ -16863,6 +18198,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8786236, 107.5948828],
     destinationId: "dest-133"
   },
@@ -16875,6 +18211,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986],
     destinationId: "dest-133"
   },
@@ -16887,6 +18224,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-134"
   },
@@ -16899,6 +18237,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-134"
   },
@@ -16911,6 +18250,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-134"
   },
@@ -16923,6 +18263,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2100,
     price: 0,
+    category: "park",
     coordinates: [-6.9119872, 107.6160084],
     destinationId: "dest-134"
   },
@@ -16935,6 +18276,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-134"
   },
@@ -16947,6 +18289,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988],
     destinationId: "dest-135"
   },
@@ -16959,6 +18302,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199484, 107.6360877],
     destinationId: "dest-135"
   },
@@ -16971,6 +18315,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 480,
     price: 5000,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176],
     destinationId: "dest-135"
   },
@@ -16983,6 +18328,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-135"
   },
@@ -16995,6 +18341,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873],
     destinationId: "dest-135"
   },
@@ -17007,6 +18354,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-136"
   },
@@ -17019,6 +18367,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-136"
   },
@@ -17031,6 +18380,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-136"
   },
@@ -17043,6 +18393,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-136"
   },
@@ -17055,6 +18406,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-136"
   },
@@ -17067,6 +18419,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-137"
   },
@@ -17079,6 +18432,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-137"
   },
@@ -17091,6 +18445,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-137"
   },
@@ -17103,6 +18458,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-137"
   },
@@ -17115,6 +18471,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-137"
   },
@@ -17127,6 +18484,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9048396, 107.6517007],
     destinationId: "dest-138"
   },
@@ -17139,6 +18497,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.908489, 107.6471141],
     destinationId: "dest-138"
   },
@@ -17151,6 +18510,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9068721, 107.6683225],
     destinationId: "dest-138"
   },
@@ -17163,6 +18523,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-138"
   },
@@ -17175,6 +18536,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910948, 107.6440282],
     destinationId: "dest-138"
   },
@@ -17187,6 +18549,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-139"
   },
@@ -17199,6 +18562,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-139"
   },
@@ -17211,6 +18575,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-139"
   },
@@ -17223,6 +18588,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-139"
   },
@@ -17235,6 +18601,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-139"
   },
@@ -17247,6 +18614,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.897057, 107.6170791],
     destinationId: "dest-140"
   },
@@ -17259,6 +18627,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664],
     destinationId: "dest-140"
   },
@@ -17271,6 +18640,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8982253, 107.6128252],
     destinationId: "dest-140"
   },
@@ -17283,6 +18653,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529],
     destinationId: "dest-140"
   },
@@ -17295,6 +18666,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-140"
   },
@@ -17307,6 +18679,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-141"
   },
@@ -17319,6 +18692,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-141"
   },
@@ -17331,6 +18705,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-141"
   },
@@ -17343,6 +18718,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-141"
   },
@@ -17355,6 +18731,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-141"
   },
@@ -17367,6 +18744,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-142"
   },
@@ -17379,6 +18757,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-142"
   },
@@ -17391,6 +18770,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-142"
   },
@@ -17403,6 +18783,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-142"
   },
@@ -17415,6 +18796,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-142"
   },
@@ -17427,6 +18809,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-143"
   },
@@ -17439,6 +18822,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-143"
   },
@@ -17451,6 +18835,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-143"
   },
@@ -17463,6 +18848,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-143"
   },
@@ -17475,6 +18861,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-143"
   },
@@ -17487,6 +18874,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-144"
   },
@@ -17499,6 +18887,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-144"
   },
@@ -17511,6 +18900,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-144"
   },
@@ -17523,6 +18913,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-144"
   },
@@ -17535,6 +18926,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-144"
   },
@@ -17547,6 +18939,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-145"
   },
@@ -17559,6 +18952,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-145"
   },
@@ -17571,6 +18965,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-145"
   },
@@ -17583,6 +18978,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8686399, 107.619726],
     destinationId: "dest-145"
   },
@@ -17595,6 +18991,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-145"
   },
@@ -17607,6 +19004,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-146"
   },
@@ -17619,6 +19017,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-146"
   },
@@ -17631,6 +19030,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179],
     destinationId: "dest-146"
   },
@@ -17643,6 +19043,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 3400,
     price: 35000,
+    category: "park",
     coordinates: [-6.9117722, 107.6234409],
     destinationId: "dest-146"
   },
@@ -17655,6 +19056,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-146"
   },
@@ -17667,6 +19069,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1400,
     price: 0,
+    category: "park",
     coordinates: [-6.9140803, 107.6100658],
     destinationId: "dest-147"
   },
@@ -17679,6 +19082,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9140041, 107.6104267],
     destinationId: "dest-147"
   },
@@ -17691,6 +19095,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-147"
   },
@@ -17703,6 +19108,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 6500,
     price: 0,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798],
     destinationId: "dest-147"
   },
@@ -17715,6 +19121,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.915081, 107.6091304],
     destinationId: "dest-147"
   },
@@ -17727,6 +19134,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9106726, 107.626505],
     destinationId: "dest-148"
   },
@@ -17739,6 +19147,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150956, 107.6297273],
     destinationId: "dest-148"
   },
@@ -17751,6 +19160,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9153461, 107.6296305],
     destinationId: "dest-148"
   },
@@ -17763,6 +19173,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-148"
   },
@@ -17775,6 +19186,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 3400,
     price: 35000,
+    category: "park",
     coordinates: [-6.9117722, 107.6234409],
     destinationId: "dest-148"
   },
@@ -17787,6 +19199,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.917316, 107.6111022],
     destinationId: "dest-149"
   },
@@ -17799,6 +19212,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9179143, 107.6148055],
     destinationId: "dest-149"
   },
@@ -17811,6 +19225,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-149"
   },
@@ -17823,6 +19238,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-149"
   },
@@ -17835,6 +19251,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-149"
   },
@@ -17847,6 +19264,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-150"
   },
@@ -17859,6 +19277,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-150"
   },
@@ -17871,6 +19290,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-150"
   },
@@ -17883,6 +19303,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-150"
   },
@@ -17895,6 +19316,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-150"
   },
@@ -17907,6 +19329,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305],
     destinationId: "dest-151"
   },
@@ -17919,6 +19342,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-151"
   },
@@ -17931,6 +19355,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-151"
   },
@@ -17943,6 +19368,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 920,
     price: 5000,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713],
     destinationId: "dest-151"
   },
@@ -17955,6 +19381,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-151"
   },
@@ -17967,6 +19394,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9608414, 107.6584372],
     destinationId: "dest-152"
   },
@@ -17979,6 +19407,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 6100,
     price: 50000,
+    category: "park",
     coordinates: [-6.9545526, 107.6479533],
     destinationId: "dest-152"
   },
@@ -17991,6 +19420,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-152"
   },
@@ -18003,6 +19433,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-152"
   },
@@ -18015,6 +19446,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-152"
   },
@@ -18027,6 +19459,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9604761, 107.6518295],
     destinationId: "dest-153"
   },
@@ -18039,6 +19472,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521],
     destinationId: "dest-153"
   },
@@ -18051,6 +19485,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-153"
   },
@@ -18063,6 +19498,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-153"
   },
@@ -18075,6 +19511,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 6100,
     price: 50000,
+    category: "park",
     coordinates: [-6.9545526, 107.6479533],
     destinationId: "dest-153"
   },
@@ -18087,6 +19524,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-154"
   },
@@ -18099,6 +19537,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.909146, 107.6295702],
     destinationId: "dest-154"
   },
@@ -18111,6 +19550,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-154"
   },
@@ -18123,6 +19563,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-154"
   },
@@ -18135,6 +19576,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9106726, 107.626505],
     destinationId: "dest-154"
   },
@@ -18147,6 +19589,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9221177, 107.6576487],
     destinationId: "dest-155"
   },
@@ -18159,6 +19602,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9176361, 107.6522901],
     destinationId: "dest-155"
   },
@@ -18171,6 +19615,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069],
     destinationId: "dest-155"
   },
@@ -18183,6 +19628,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.92434, 107.6544788],
     destinationId: "dest-155"
   },
@@ -18195,6 +19641,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910487, 107.6697666],
     destinationId: "dest-155"
   },
@@ -18207,6 +19654,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-156"
   },
@@ -18219,6 +19667,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-156"
   },
@@ -18231,6 +19680,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-156"
   },
@@ -18243,6 +19693,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-156"
   },
@@ -18255,6 +19706,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-156"
   },
@@ -18267,6 +19719,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940305, 107.6113169],
     destinationId: "dest-157"
   },
@@ -18279,6 +19732,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308],
     destinationId: "dest-157"
   },
@@ -18291,6 +19745,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940827, 107.6092971],
     destinationId: "dest-157"
   },
@@ -18303,6 +19758,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-157"
   },
@@ -18315,6 +19771,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-157"
   },
@@ -18327,6 +19784,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8926788, 107.6072722],
     destinationId: "dest-158"
   },
@@ -18339,6 +19797,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-158"
   },
@@ -18351,6 +19810,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-158"
   },
@@ -18363,6 +19823,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 18500,
     price: 0,
+    category: "park",
     coordinates: [-6.8940553, 107.6048889],
     destinationId: "dest-158"
   },
@@ -18375,6 +19836,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-158"
   },
@@ -18387,6 +19849,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8893409, 107.6067028],
     destinationId: "dest-159"
   },
@@ -18399,6 +19862,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-159"
   },
@@ -18411,6 +19875,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-159"
   },
@@ -18423,6 +19888,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887947, 107.6078554],
     destinationId: "dest-159"
   },
@@ -18435,6 +19901,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-159"
   },
@@ -18447,6 +19914,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-160"
   },
@@ -18459,6 +19927,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-160"
   },
@@ -18471,6 +19940,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-160"
   },
@@ -18483,6 +19953,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-160"
   },
@@ -18495,6 +19966,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-160"
   },
@@ -18507,6 +19979,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-161"
   },
@@ -18519,6 +19992,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-161"
   },
@@ -18531,6 +20005,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-161"
   },
@@ -18543,6 +20018,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8926788, 107.6072722],
     destinationId: "dest-161"
   },
@@ -18555,6 +20031,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-161"
   },
@@ -18567,6 +20044,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-162"
   },
@@ -18579,6 +20057,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927906, 107.6062052],
     destinationId: "dest-162"
   },
@@ -18591,6 +20070,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-162"
   },
@@ -18603,6 +20083,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8922593, 107.6084799],
     destinationId: "dest-162"
   },
@@ -18615,6 +20096,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-162"
   },
@@ -18627,6 +20109,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-163"
   },
@@ -18639,6 +20122,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-163"
   },
@@ -18651,6 +20135,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-163"
   },
@@ -18663,6 +20148,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-163"
   },
@@ -18675,6 +20161,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903221, 107.6084866],
     destinationId: "dest-163"
   },
@@ -18687,6 +20174,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892728, 107.6064057],
     destinationId: "dest-164"
   },
@@ -18699,6 +20187,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-164"
   },
@@ -18711,6 +20200,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887947, 107.6078554],
     destinationId: "dest-164"
   },
@@ -18723,6 +20213,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-164"
   },
@@ -18735,6 +20226,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-164"
   },
@@ -18747,6 +20239,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-165"
   },
@@ -18759,6 +20252,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-165"
   },
@@ -18771,6 +20265,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-165"
   },
@@ -18783,6 +20278,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-165"
   },
@@ -18795,6 +20291,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-165"
   },
@@ -18807,6 +20304,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9140041, 107.6104267],
     destinationId: "dest-166"
   },
@@ -18819,6 +20317,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 6500,
     price: 0,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798],
     destinationId: "dest-166"
   },
@@ -18831,6 +20330,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373],
     destinationId: "dest-166"
   },
@@ -18843,6 +20343,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.915081, 107.6091304],
     destinationId: "dest-166"
   },
@@ -18855,6 +20356,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-166"
   },
@@ -18867,6 +20369,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-167"
   },
@@ -18879,6 +20382,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784],
     destinationId: "dest-167"
   },
@@ -18891,6 +20395,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-167"
   },
@@ -18903,6 +20408,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673],
     destinationId: "dest-167"
   },
@@ -18915,6 +20421,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-167"
   },
@@ -18927,6 +20434,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-168"
   },
@@ -18939,6 +20447,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 6200,
     price: 10000,
+    category: "park",
     coordinates: [-6.9112176, 107.6134405],
     destinationId: "dest-168"
   },
@@ -18951,6 +20460,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-168"
   },
@@ -18963,6 +20473,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-168"
   },
@@ -18975,6 +20486,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.90851, 107.6164262],
     destinationId: "dest-168"
   },
@@ -18987,6 +20499,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156],
     destinationId: "dest-169"
   },
@@ -18999,6 +20512,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-169"
   },
@@ -19011,6 +20525,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358],
     destinationId: "dest-169"
   },
@@ -19023,6 +20538,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-169"
   },
@@ -19035,6 +20551,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8973397, 107.606486],
     destinationId: "dest-169"
   },
@@ -19047,6 +20564,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-170"
   },
@@ -19059,6 +20577,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-170"
   },
@@ -19071,6 +20590,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784],
     destinationId: "dest-170"
   },
@@ -19083,6 +20603,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156],
     destinationId: "dest-170"
   },
@@ -19095,6 +20616,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358],
     destinationId: "dest-170"
   },
@@ -19107,6 +20629,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-171"
   },
@@ -19119,6 +20642,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.9054022, 107.6245492],
     destinationId: "dest-171"
   },
@@ -19131,6 +20655,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-171"
   },
@@ -19143,6 +20668,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 640,
     price: 0,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839],
     destinationId: "dest-171"
   },
@@ -19155,6 +20681,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-171"
   },
@@ -19167,6 +20694,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9010128, 107.612598],
     destinationId: "dest-172"
   },
@@ -19179,6 +20707,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041],
     destinationId: "dest-172"
   },
@@ -19191,6 +20720,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9025114, 107.6112733],
     destinationId: "dest-172"
   },
@@ -19203,6 +20733,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-172"
   },
@@ -19215,6 +20746,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-172"
   },
@@ -19227,6 +20759,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-173"
   },
@@ -19239,6 +20772,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-173"
   },
@@ -19251,6 +20785,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8903536, 107.61074],
     destinationId: "dest-173"
   },
@@ -19263,6 +20798,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-173"
   },
@@ -19275,6 +20811,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-173"
   },
@@ -19287,6 +20824,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-174"
   },
@@ -19299,6 +20837,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-174"
   },
@@ -19311,6 +20850,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-174"
   },
@@ -19323,6 +20863,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-174"
   },
@@ -19335,6 +20876,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-174"
   },
@@ -19347,6 +20889,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8686399, 107.619726],
     destinationId: "dest-175"
   },
@@ -19359,6 +20902,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868279, 107.6204483],
     destinationId: "dest-175"
   },
@@ -19371,6 +20915,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-175"
   },
@@ -19383,6 +20928,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-175"
   },
@@ -19395,6 +20941,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8668493, 107.6181019],
     destinationId: "dest-175"
   },
@@ -19407,6 +20954,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8931503, 107.6136805],
     destinationId: "dest-176"
   },
@@ -19419,6 +20967,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232],
     destinationId: "dest-176"
   },
@@ -19431,6 +20980,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-176"
   },
@@ -19443,6 +20993,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664],
     destinationId: "dest-176"
   },
@@ -19455,6 +21006,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8884506, 107.6139364],
     destinationId: "dest-176"
   },
@@ -19467,6 +21019,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-177"
   },
@@ -19479,6 +21032,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985],
     destinationId: "dest-177"
   },
@@ -19491,6 +21045,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-177"
   },
@@ -19503,6 +21058,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852061, 107.6156721],
     destinationId: "dest-177"
   },
@@ -19515,6 +21071,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8884506, 107.6139364],
     destinationId: "dest-177"
   },
@@ -19527,6 +21084,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-178"
   },
@@ -19539,6 +21097,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-178"
   },
@@ -19551,6 +21110,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-178"
   },
@@ -19563,6 +21123,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-178"
   },
@@ -19575,6 +21136,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-178"
   },
@@ -19587,6 +21149,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8846895, 107.6044583],
     destinationId: "dest-179"
   },
@@ -19599,6 +21162,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 920,
     price: 5000,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713],
     destinationId: "dest-179"
   },
@@ -19611,6 +21175,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8852505, 107.6097305],
     destinationId: "dest-179"
   },
@@ -19623,6 +21188,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-179"
   },
@@ -19635,6 +21201,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-179"
   },
@@ -19647,6 +21214,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9043663, 107.6043675],
     destinationId: "dest-180"
   },
@@ -19659,6 +21227,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 910,
     price: 0,
+    category: "park",
     coordinates: [-6.9066179, 107.5992799],
     destinationId: "dest-180"
   },
@@ -19671,6 +21240,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955],
     destinationId: "dest-180"
   },
@@ -19683,6 +21253,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991759, 107.6031586],
     destinationId: "dest-180"
   },
@@ -19695,6 +21266,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-180"
   },
@@ -19707,6 +21279,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-181"
   },
@@ -19719,6 +21292,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-181"
   },
@@ -19731,6 +21305,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-181"
   },
@@ -19743,6 +21318,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246],
     destinationId: "dest-181"
   },
@@ -19755,6 +21331,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9653726, 107.6953705],
     destinationId: "dest-181"
   },
@@ -19767,6 +21344,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-182"
   },
@@ -19779,6 +21357,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-182"
   },
@@ -19791,6 +21370,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-182"
   },
@@ -19803,6 +21383,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-182"
   },
@@ -19815,6 +21396,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-182"
   },
@@ -19827,6 +21409,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9140041, 107.6104267],
     destinationId: "dest-183"
   },
@@ -19839,6 +21422,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1400,
     price: 0,
+    category: "park",
     coordinates: [-6.9140803, 107.6100658],
     destinationId: "dest-183"
   },
@@ -19851,6 +21435,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.915081, 107.6091304],
     destinationId: "dest-183"
   },
@@ -19863,6 +21448,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373],
     destinationId: "dest-183"
   },
@@ -19875,6 +21461,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.917316, 107.6111022],
     destinationId: "dest-183"
   },
@@ -19887,6 +21474,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9245691, 107.6365354],
     destinationId: "dest-184"
   },
@@ -19899,6 +21487,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199484, 107.6360877],
     destinationId: "dest-184"
   },
@@ -19911,6 +21500,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 480,
     price: 5000,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176],
     destinationId: "dest-184"
   },
@@ -19923,6 +21513,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-184"
   },
@@ -19935,6 +21526,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873],
     destinationId: "dest-184"
   },
@@ -19947,6 +21539,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-185"
   },
@@ -19959,6 +21552,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-185"
   },
@@ -19971,6 +21565,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-185"
   },
@@ -19983,6 +21578,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-185"
   },
@@ -19995,6 +21591,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-185"
   },
@@ -20007,6 +21604,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 9200,
     price: 5000,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789],
     destinationId: "dest-186"
   },
@@ -20019,6 +21617,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797],
     destinationId: "dest-186"
   },
@@ -20031,6 +21630,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8400,
     price: 50000,
+    category: "park",
     coordinates: [-6.869062, 107.60864],
     destinationId: "dest-186"
   },
@@ -20043,6 +21643,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-186"
   },
@@ -20055,6 +21656,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-186"
   },
@@ -20067,6 +21669,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-187"
   },
@@ -20079,6 +21682,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-187"
   },
@@ -20091,6 +21695,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8884506, 107.6139364],
     destinationId: "dest-187"
   },
@@ -20103,6 +21708,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-187"
   },
@@ -20115,6 +21721,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8886618, 107.6116284],
     destinationId: "dest-187"
   },
@@ -20127,6 +21734,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121],
     destinationId: "dest-188"
   },
@@ -20139,6 +21747,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9103676, 107.610184],
     destinationId: "dest-188"
   },
@@ -20151,6 +21760,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718],
     destinationId: "dest-188"
   },
@@ -20163,6 +21773,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-188"
   },
@@ -20175,6 +21786,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814],
     destinationId: "dest-188"
   },
@@ -20187,6 +21799,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-189"
   },
@@ -20199,6 +21812,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-189"
   },
@@ -20211,6 +21825,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-189"
   },
@@ -20223,6 +21838,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-189"
   },
@@ -20235,6 +21851,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-189"
   },
@@ -20247,6 +21864,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-190"
   },
@@ -20259,6 +21877,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-190"
   },
@@ -20271,6 +21890,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-190"
   },
@@ -20283,6 +21903,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.90851, 107.6164262],
     destinationId: "dest-190"
   },
@@ -20295,6 +21916,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-190"
   },
@@ -20307,6 +21929,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179729, 107.5976408],
     destinationId: "dest-191"
   },
@@ -20319,6 +21942,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9229707, 107.5954306],
     destinationId: "dest-191"
   },
@@ -20331,6 +21955,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9235272, 107.5952777],
     destinationId: "dest-191"
   },
@@ -20343,6 +21968,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-191"
   },
@@ -20355,6 +21981,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12400,
     price: 0,
+    category: "park",
     coordinates: [-6.9091665, 107.5934],
     destinationId: "dest-191"
   },
@@ -20367,6 +21994,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-192"
   },
@@ -20379,6 +22007,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-192"
   },
@@ -20391,6 +22020,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-192"
   },
@@ -20403,6 +22033,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8898116, 107.6102936],
     destinationId: "dest-192"
   },
@@ -20415,6 +22046,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-192"
   },
@@ -20427,6 +22059,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8847336, 107.62496],
     destinationId: "dest-193"
   },
@@ -20439,6 +22072,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8840439, 107.6237325],
     destinationId: "dest-193"
   },
@@ -20451,6 +22085,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-193"
   },
@@ -20463,6 +22098,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-193"
   },
@@ -20475,6 +22111,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8893846, 107.6205837],
     destinationId: "dest-193"
   },
@@ -20487,6 +22124,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-194"
   },
@@ -20499,6 +22137,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8847336, 107.62496],
     destinationId: "dest-194"
   },
@@ -20511,6 +22150,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8854379, 107.6245703],
     destinationId: "dest-194"
   },
@@ -20523,6 +22163,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-194"
   },
@@ -20535,6 +22176,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-194"
   },
@@ -20547,6 +22189,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-195"
   },
@@ -20559,6 +22202,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-195"
   },
@@ -20571,6 +22215,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985],
     destinationId: "dest-195"
   },
@@ -20583,6 +22228,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8884506, 107.6139364],
     destinationId: "dest-195"
   },
@@ -20595,6 +22241,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-195"
   },
@@ -20607,6 +22254,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985],
     destinationId: "dest-196"
   },
@@ -20619,6 +22267,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8886618, 107.6116284],
     destinationId: "dest-196"
   },
@@ -20631,6 +22280,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-196"
   },
@@ -20643,6 +22293,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-196"
   },
@@ -20655,6 +22306,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-196"
   },
@@ -20667,6 +22319,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-197"
   },
@@ -20679,6 +22332,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308],
     destinationId: "dest-197"
   },
@@ -20691,6 +22345,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8919509, 107.6157726],
     destinationId: "dest-197"
   },
@@ -20703,6 +22358,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940305, 107.6113169],
     destinationId: "dest-197"
   },
@@ -20715,6 +22371,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-197"
   },
@@ -20727,6 +22384,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8970435, 107.611166],
     destinationId: "dest-198"
   },
@@ -20739,6 +22397,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784],
     destinationId: "dest-198"
   },
@@ -20751,6 +22410,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-198"
   },
@@ -20763,6 +22423,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-198"
   },
@@ -20775,6 +22436,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-198"
   },
@@ -20787,6 +22449,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8842965, 107.606917],
     destinationId: "dest-199"
   },
@@ -20799,6 +22462,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826947, 107.6015718],
     destinationId: "dest-199"
   },
@@ -20811,6 +22475,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 920,
     price: 5000,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713],
     destinationId: "dest-199"
   },
@@ -20823,6 +22488,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892711, 107.603128],
     destinationId: "dest-199"
   },
@@ -20835,6 +22501,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8887307, 107.6016611],
     destinationId: "dest-199"
   },
@@ -20847,6 +22514,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241],
     destinationId: "dest-200"
   },
@@ -20859,6 +22527,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8772526, 107.6030672],
     destinationId: "dest-200"
   },
@@ -20871,6 +22540,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-200"
   },
@@ -20883,6 +22553,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8771601, 107.6038379],
     destinationId: "dest-200"
   },
@@ -20895,6 +22566,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8738582, 107.599521],
     destinationId: "dest-200"
   },
@@ -20907,6 +22579,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-201"
   },
@@ -20919,6 +22592,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985],
     destinationId: "dest-201"
   },
@@ -20931,6 +22605,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-201"
   },
@@ -20943,6 +22618,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-201"
   },
@@ -20955,6 +22631,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-201"
   },
@@ -20967,6 +22644,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-202"
   },
@@ -20979,6 +22657,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529],
     destinationId: "dest-202"
   },
@@ -20991,6 +22670,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013],
     destinationId: "dest-202"
   },
@@ -21003,6 +22683,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-202"
   },
@@ -21015,6 +22696,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-202"
   },
@@ -21027,6 +22709,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 640,
     price: 0,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839],
     destinationId: "dest-203"
   },
@@ -21039,6 +22722,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.904562, 107.6241503],
     destinationId: "dest-203"
   },
@@ -21051,6 +22735,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-203"
   },
@@ -21063,6 +22748,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-203"
   },
@@ -21075,6 +22761,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621],
     destinationId: "dest-203"
   },
@@ -21087,6 +22774,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121],
     destinationId: "dest-204"
   },
@@ -21099,6 +22787,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-204"
   },
@@ -21111,6 +22800,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718],
     destinationId: "dest-204"
   },
@@ -21123,6 +22813,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-204"
   },
@@ -21135,6 +22826,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814],
     destinationId: "dest-204"
   },
@@ -21147,6 +22839,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-205"
   },
@@ -21159,6 +22852,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-205"
   },
@@ -21171,6 +22865,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8969243, 107.6376254],
     destinationId: "dest-205"
   },
@@ -21183,6 +22878,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-205"
   },
@@ -21195,6 +22891,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992],
     destinationId: "dest-205"
   },
@@ -21207,6 +22904,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041],
     destinationId: "dest-206"
   },
@@ -21219,6 +22917,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-206"
   },
@@ -21231,6 +22930,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-206"
   },
@@ -21243,6 +22943,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-206"
   },
@@ -21255,6 +22956,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-206"
   },
@@ -21267,6 +22969,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9011966, 107.6250958],
     destinationId: "dest-207"
   },
@@ -21279,6 +22982,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9012142, 107.6251016],
     destinationId: "dest-207"
   },
@@ -21291,6 +22995,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 180,
     price: 0,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648],
     destinationId: "dest-207"
   },
@@ -21303,6 +23008,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8971455, 107.6229787],
     destinationId: "dest-207"
   },
@@ -21315,6 +23021,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-207"
   },
@@ -21327,6 +23034,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8840439, 107.6237325],
     destinationId: "dest-208"
   },
@@ -21339,6 +23047,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8847336, 107.62496],
     destinationId: "dest-208"
   },
@@ -21351,6 +23060,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8854379, 107.6245703],
     destinationId: "dest-208"
   },
@@ -21363,6 +23073,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-208"
   },
@@ -21375,6 +23086,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8791601, 107.62098],
     destinationId: "dest-208"
   },
@@ -21387,6 +23099,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-209"
   },
@@ -21399,6 +23112,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-209"
   },
@@ -21411,6 +23125,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-209"
   },
@@ -21423,6 +23138,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-209"
   },
@@ -21435,6 +23151,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-209"
   },
@@ -21447,6 +23164,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903221, 107.6084866],
     destinationId: "dest-210"
   },
@@ -21459,6 +23177,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-210"
   },
@@ -21471,6 +23190,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-210"
   },
@@ -21483,6 +23203,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-210"
   },
@@ -21495,6 +23216,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-210"
   },
@@ -21507,6 +23229,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8926788, 107.6072722],
     destinationId: "dest-211"
   },
@@ -21519,6 +23242,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-211"
   },
@@ -21531,6 +23255,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8908187, 107.60841],
     destinationId: "dest-211"
   },
@@ -21543,6 +23268,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-211"
   },
@@ -21555,6 +23281,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-211"
   },
@@ -21567,6 +23294,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940305, 107.6113169],
     destinationId: "dest-212"
   },
@@ -21579,6 +23307,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.894052, 107.6104448],
     destinationId: "dest-212"
   },
@@ -21591,6 +23320,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-212"
   },
@@ -21603,6 +23333,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-212"
   },
@@ -21615,6 +23346,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-212"
   },
@@ -21627,6 +23359,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8908187, 107.60841],
     destinationId: "dest-213"
   },
@@ -21639,6 +23372,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-213"
   },
@@ -21651,6 +23385,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-213"
   },
@@ -21663,6 +23398,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-213"
   },
@@ -21675,6 +23411,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-213"
   },
@@ -21687,6 +23424,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-214"
   },
@@ -21699,6 +23437,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-214"
   },
@@ -21711,6 +23450,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8903536, 107.61074],
     destinationId: "dest-214"
   },
@@ -21723,6 +23463,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-214"
   },
@@ -21735,6 +23476,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-214"
   },
@@ -21747,6 +23489,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-215"
   },
@@ -21759,6 +23502,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-215"
   },
@@ -21771,6 +23515,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-215"
   },
@@ -21783,6 +23528,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-215"
   },
@@ -21795,6 +23541,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-215"
   },
@@ -21807,6 +23554,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-216"
   },
@@ -21819,6 +23567,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-216"
   },
@@ -21831,6 +23580,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-216"
   },
@@ -21843,6 +23593,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-216"
   },
@@ -21855,6 +23606,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-216"
   },
@@ -21867,6 +23619,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-217"
   },
@@ -21879,6 +23632,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8898116, 107.6102936],
     destinationId: "dest-217"
   },
@@ -21891,6 +23645,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8903536, 107.61074],
     destinationId: "dest-217"
   },
@@ -21903,6 +23658,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-217"
   },
@@ -21915,6 +23671,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8905013, 107.6103474],
     destinationId: "dest-217"
   },
@@ -21927,6 +23684,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8916265, 107.6109556],
     destinationId: "dest-218"
   },
@@ -21939,6 +23697,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917022, 107.6114778],
     destinationId: "dest-218"
   },
@@ -21951,6 +23710,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-218"
   },
@@ -21963,6 +23723,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8916609, 107.6106721],
     destinationId: "dest-218"
   },
@@ -21975,6 +23736,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-218"
   },
@@ -21987,6 +23749,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8854379, 107.6245703],
     destinationId: "dest-219"
   },
@@ -21999,6 +23762,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8840439, 107.6237325],
     destinationId: "dest-219"
   },
@@ -22011,6 +23775,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-219"
   },
@@ -22023,6 +23788,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8887673, 107.625412],
     destinationId: "dest-219"
   },
@@ -22035,6 +23801,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-219"
   },
@@ -22047,6 +23814,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9556311, 107.6210756],
     destinationId: "dest-220"
   },
@@ -22059,6 +23827,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9617568, 107.6223174],
     destinationId: "dest-220"
   },
@@ -22071,6 +23840,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9633866, 107.6262382],
     destinationId: "dest-220"
   },
@@ -22083,6 +23853,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9575645, 107.6323503],
     destinationId: "dest-220"
   },
@@ -22095,6 +23866,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-220"
   },
@@ -22107,6 +23879,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548313, 107.6216668],
     destinationId: "dest-221"
   },
@@ -22119,6 +23892,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9617568, 107.6223174],
     destinationId: "dest-221"
   },
@@ -22131,6 +23905,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9633866, 107.6262382],
     destinationId: "dest-221"
   },
@@ -22143,6 +23918,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9575645, 107.6323503],
     destinationId: "dest-221"
   },
@@ -22155,6 +23931,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9462444, 107.6125689],
     destinationId: "dest-221"
   },
@@ -22167,6 +23944,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8854379, 107.6245703],
     destinationId: "dest-222"
   },
@@ -22179,6 +23957,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8922483, 107.6250383],
     destinationId: "dest-222"
   },
@@ -22191,6 +23970,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8847336, 107.62496],
     destinationId: "dest-222"
   },
@@ -22203,6 +23983,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927674, 107.6246856],
     destinationId: "dest-222"
   },
@@ -22215,6 +23996,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8893846, 107.6205837],
     destinationId: "dest-222"
   },
@@ -22227,6 +24009,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8791601, 107.62098],
     destinationId: "dest-223"
   },
@@ -22239,6 +24022,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8779661, 107.6198991],
     destinationId: "dest-223"
   },
@@ -22251,6 +24035,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-223"
   },
@@ -22263,6 +24048,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8777114, 107.6225491],
     destinationId: "dest-223"
   },
@@ -22275,6 +24061,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8840439, 107.6237325],
     destinationId: "dest-223"
   },
@@ -22287,6 +24074,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8777114, 107.6225491],
     destinationId: "dest-224"
   },
@@ -22299,6 +24087,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8791601, 107.62098],
     destinationId: "dest-224"
   },
@@ -22311,6 +24100,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1200,
     price: 0,
+    category: "others",
     coordinates: [-6.8734303, 107.6229861],
     destinationId: "dest-224"
   },
@@ -22323,6 +24113,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-224"
   },
@@ -22335,6 +24126,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-224"
   },
@@ -22347,6 +24139,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927906, 107.6062052],
     destinationId: "dest-225"
   },
@@ -22359,6 +24152,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8926788, 107.6072722],
     destinationId: "dest-225"
   },
@@ -22371,6 +24165,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-225"
   },
@@ -22383,6 +24178,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-225"
   },
@@ -22395,6 +24191,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-225"
   },
@@ -22407,6 +24204,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-226"
   },
@@ -22419,6 +24217,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826947, 107.6015718],
     destinationId: "dest-226"
   },
@@ -22431,6 +24230,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8857564, 107.5966206],
     destinationId: "dest-226"
   },
@@ -22443,6 +24243,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-226"
   },
@@ -22455,6 +24256,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8846895, 107.6044583],
     destinationId: "dest-226"
   },
@@ -22467,6 +24269,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-227"
   },
@@ -22479,6 +24282,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-227"
   },
@@ -22491,6 +24295,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8717203, 107.6050527],
     destinationId: "dest-227"
   },
@@ -22503,6 +24308,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-227"
   },
@@ -22515,6 +24321,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-227"
   },
@@ -22527,6 +24334,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-228"
   },
@@ -22539,6 +24347,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-228"
   },
@@ -22551,6 +24360,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931],
     destinationId: "dest-228"
   },
@@ -22563,6 +24373,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-228"
   },
@@ -22575,6 +24386,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-228"
   },
@@ -22587,6 +24399,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.909146, 107.6295702],
     destinationId: "dest-229"
   },
@@ -22599,6 +24412,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931],
     destinationId: "dest-229"
   },
@@ -22611,6 +24425,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-229"
   },
@@ -22623,6 +24438,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-229"
   },
@@ -22635,6 +24451,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-229"
   },
@@ -22647,6 +24464,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986],
     destinationId: "dest-230"
   },
@@ -22659,6 +24477,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436],
     destinationId: "dest-230"
   },
@@ -22671,6 +24490,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 620,
     price: 25000,
+    category: "others",
     coordinates: [-6.8773023, 107.5947081],
     destinationId: "dest-230"
   },
@@ -22683,6 +24503,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-230"
   },
@@ -22695,6 +24516,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-230"
   },
@@ -22707,6 +24529,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103],
     destinationId: "dest-231"
   },
@@ -22719,6 +24542,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-231"
   },
@@ -22731,6 +24555,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.922926, 107.6201049],
     destinationId: "dest-231"
   },
@@ -22743,6 +24568,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-231"
   },
@@ -22755,6 +24581,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9216966, 107.6242637],
     destinationId: "dest-231"
   },
@@ -22767,6 +24594,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1400,
     price: 0,
+    category: "park",
     coordinates: [-6.9140803, 107.6100658],
     destinationId: "dest-232"
   },
@@ -22779,6 +24607,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 6500,
     price: 0,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798],
     destinationId: "dest-232"
   },
@@ -22791,6 +24620,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373],
     destinationId: "dest-232"
   },
@@ -22803,6 +24633,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.915081, 107.6091304],
     destinationId: "dest-232"
   },
@@ -22815,6 +24646,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-232"
   },
@@ -22827,6 +24659,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736],
     destinationId: "dest-233"
   },
@@ -22839,6 +24672,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056022, 107.6214074],
     destinationId: "dest-233"
   },
@@ -22851,6 +24685,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.9045262, 107.6202752],
     destinationId: "dest-233"
   },
@@ -22863,6 +24698,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-233"
   },
@@ -22875,6 +24711,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-233"
   },
@@ -22887,6 +24724,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-234"
   },
@@ -22899,6 +24737,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12400,
     price: 0,
+    category: "park",
     coordinates: [-6.9091665, 107.5934],
     destinationId: "dest-234"
   },
@@ -22911,6 +24750,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-234"
   },
@@ -22923,6 +24763,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 7800,
     price: 35000,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736],
     destinationId: "dest-234"
   },
@@ -22935,6 +24776,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-234"
   },
@@ -22947,6 +24789,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12400,
     price: 0,
+    category: "park",
     coordinates: [-6.9091665, 107.5934],
     destinationId: "dest-235"
   },
@@ -22959,6 +24802,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-235"
   },
@@ -22971,6 +24815,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-235"
   },
@@ -22983,6 +24828,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 910,
     price: 0,
+    category: "park",
     coordinates: [-6.9066179, 107.5992799],
     destinationId: "dest-235"
   },
@@ -22995,6 +24841,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261],
     destinationId: "dest-235"
   },
@@ -23007,6 +24854,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037705, 107.6012117],
     destinationId: "dest-236"
   },
@@ -23019,6 +24867,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9043663, 107.6043675],
     destinationId: "dest-236"
   },
@@ -23031,6 +24880,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12400,
     price: 0,
+    category: "park",
     coordinates: [-6.9091665, 107.5934],
     destinationId: "dest-236"
   },
@@ -23043,6 +24893,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-236"
   },
@@ -23055,6 +24906,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955],
     destinationId: "dest-236"
   },
@@ -23067,6 +24919,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.9054022, 107.6245492],
     destinationId: "dest-237"
   },
@@ -23079,6 +24932,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.904562, 107.6241503],
     destinationId: "dest-237"
   },
@@ -23091,6 +24945,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-237"
   },
@@ -23103,6 +24958,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-237"
   },
@@ -23115,6 +24971,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-237"
   },
@@ -23127,6 +24984,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-238"
   },
@@ -23139,6 +24997,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-238"
   },
@@ -23151,6 +25010,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 910,
     price: 0,
+    category: "park",
     coordinates: [-6.9066179, 107.5992799],
     destinationId: "dest-238"
   },
@@ -23163,6 +25023,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-238"
   },
@@ -23175,6 +25036,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 7800,
     price: 35000,
+    category: "others",
     coordinates: [-6.9172497, 107.5927736],
     destinationId: "dest-238"
   },
@@ -23187,6 +25049,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099231, 107.6986021],
     destinationId: "dest-239"
   },
@@ -23199,6 +25062,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-239"
   },
@@ -23211,6 +25075,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-239"
   },
@@ -23223,6 +25088,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-239"
   },
@@ -23235,6 +25101,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-239"
   },
@@ -23247,6 +25114,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8818323, 107.5755468],
     destinationId: "dest-240"
   },
@@ -23259,6 +25127,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907],
     destinationId: "dest-240"
   },
@@ -23271,6 +25140,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8879289, 107.5824514],
     destinationId: "dest-240"
   },
@@ -23283,6 +25153,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 5400,
     price: 10000,
+    category: "others",
     coordinates: [-6.878398, 107.5875461],
     destinationId: "dest-240"
   },
@@ -23295,6 +25166,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8672308, 107.5775872],
     destinationId: "dest-240"
   },
@@ -23307,6 +25179,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8821557, 107.5757892],
     destinationId: "dest-241"
   },
@@ -23319,6 +25192,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907],
     destinationId: "dest-241"
   },
@@ -23331,6 +25205,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8879289, 107.5824514],
     destinationId: "dest-241"
   },
@@ -23343,6 +25218,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 5400,
     price: 10000,
+    category: "others",
     coordinates: [-6.878398, 107.5875461],
     destinationId: "dest-241"
   },
@@ -23355,6 +25231,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8672308, 107.5775872],
     destinationId: "dest-241"
   },
@@ -23367,6 +25244,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668],
     destinationId: "dest-242"
   },
@@ -23379,6 +25257,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-242"
   },
@@ -23391,6 +25270,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-242"
   },
@@ -23403,6 +25283,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-242"
   },
@@ -23415,6 +25296,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-242"
   },
@@ -23427,6 +25309,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-243"
   },
@@ -23439,6 +25322,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-243"
   },
@@ -23451,6 +25335,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-243"
   },
@@ -23463,6 +25348,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668],
     destinationId: "dest-243"
   },
@@ -23475,6 +25361,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-243"
   },
@@ -23487,6 +25374,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-244"
   },
@@ -23499,6 +25387,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-244"
   },
@@ -23511,6 +25400,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-244"
   },
@@ -23523,6 +25413,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668],
     destinationId: "dest-244"
   },
@@ -23535,6 +25426,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-244"
   },
@@ -23547,6 +25439,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-245"
   },
@@ -23559,6 +25452,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-245"
   },
@@ -23571,6 +25465,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-245"
   },
@@ -23583,6 +25478,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-245"
   },
@@ -23595,6 +25491,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-245"
   },
@@ -23607,6 +25504,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-246"
   },
@@ -23619,6 +25517,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-246"
   },
@@ -23631,6 +25530,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-246"
   },
@@ -23643,6 +25543,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-246"
   },
@@ -23655,6 +25556,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668],
     destinationId: "dest-246"
   },
@@ -23667,6 +25569,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-247"
   },
@@ -23679,6 +25582,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-247"
   },
@@ -23691,6 +25595,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-247"
   },
@@ -23703,6 +25608,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9399002, 107.6671049],
     destinationId: "dest-247"
   },
@@ -23715,6 +25621,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-247"
   },
@@ -23727,6 +25634,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-248"
   },
@@ -23739,6 +25647,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-248"
   },
@@ -23751,6 +25660,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992],
     destinationId: "dest-248"
   },
@@ -23763,6 +25673,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-248"
   },
@@ -23775,6 +25686,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-248"
   },
@@ -23787,6 +25699,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9106726, 107.626505],
     destinationId: "dest-249"
   },
@@ -23799,6 +25712,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-249"
   },
@@ -23811,6 +25725,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179],
     destinationId: "dest-249"
   },
@@ -23823,6 +25738,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-249"
   },
@@ -23835,6 +25751,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 640,
     price: 0,
+    category: "park",
     coordinates: [-6.9061722, 107.6247839],
     destinationId: "dest-249"
   },
@@ -23847,6 +25764,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-250"
   },
@@ -23859,6 +25777,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-250"
   },
@@ -23871,6 +25790,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-250"
   },
@@ -23883,6 +25803,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-250"
   },
@@ -23895,6 +25816,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-250"
   },
@@ -23907,6 +25829,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-251"
   },
@@ -23919,6 +25842,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-251"
   },
@@ -23931,6 +25855,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-251"
   },
@@ -23943,6 +25868,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-251"
   },
@@ -23955,6 +25881,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-251"
   },
@@ -23967,6 +25894,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8771601, 107.6038379],
     destinationId: "dest-252"
   },
@@ -23979,6 +25907,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241],
     destinationId: "dest-252"
   },
@@ -23991,6 +25920,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-252"
   },
@@ -24003,6 +25933,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-252"
   },
@@ -24015,6 +25946,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-252"
   },
@@ -24027,6 +25959,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8772526, 107.6030672],
     destinationId: "dest-253"
   },
@@ -24039,6 +25972,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-253"
   },
@@ -24051,6 +25985,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-253"
   },
@@ -24063,6 +25998,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-253"
   },
@@ -24075,6 +26011,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-253"
   },
@@ -24087,6 +26024,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 14200,
     price: 50000,
+    category: "others",
     coordinates: [-6.8910285, 107.6068745],
     destinationId: "dest-254"
   },
@@ -24099,6 +26037,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8903436, 107.6073311],
     destinationId: "dest-254"
   },
@@ -24111,6 +26050,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8909656, 107.6073674],
     destinationId: "dest-254"
   },
@@ -24123,6 +26063,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8914404, 107.6071175],
     destinationId: "dest-254"
   },
@@ -24135,6 +26076,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8917048, 107.6071628],
     destinationId: "dest-254"
   },
@@ -24147,6 +26089,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9137329, 107.7015684],
     destinationId: "dest-255"
   },
@@ -24159,6 +26102,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-255"
   },
@@ -24171,6 +26115,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9011863, 107.706863],
     destinationId: "dest-255"
   },
@@ -24183,6 +26128,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-255"
   },
@@ -24195,6 +26141,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-255"
   },
@@ -24207,6 +26154,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099231, 107.6986021],
     destinationId: "dest-256"
   },
@@ -24219,6 +26167,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9137329, 107.7015684],
     destinationId: "dest-256"
   },
@@ -24231,6 +26180,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-256"
   },
@@ -24243,6 +26193,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-256"
   },
@@ -24255,6 +26206,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9038205, 107.7277225],
     destinationId: "dest-256"
   },
@@ -24267,6 +26219,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668],
     destinationId: "dest-257"
   },
@@ -24279,6 +26232,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8605459, 107.591624],
     destinationId: "dest-257"
   },
@@ -24291,6 +26245,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801],
     destinationId: "dest-257"
   },
@@ -24303,6 +26258,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 4500,
     price: 75000,
+    category: "others",
     coordinates: [-6.8516724, 107.5963601],
     destinationId: "dest-257"
   },
@@ -24315,6 +26271,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8661605, 107.586224],
     destinationId: "dest-257"
   },
@@ -24327,6 +26284,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633],
     destinationId: "dest-258"
   },
@@ -24339,6 +26297,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668],
     destinationId: "dest-258"
   },
@@ -24351,6 +26310,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8605459, 107.591624],
     destinationId: "dest-258"
   },
@@ -24363,6 +26323,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8661605, 107.586224],
     destinationId: "dest-258"
   },
@@ -24375,6 +26336,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-258"
   },
@@ -24387,6 +26349,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150956, 107.6297273],
     destinationId: "dest-259"
   },
@@ -24399,6 +26362,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179],
     destinationId: "dest-259"
   },
@@ -24411,6 +26375,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-259"
   },
@@ -24423,6 +26388,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931],
     destinationId: "dest-259"
   },
@@ -24435,6 +26401,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-259"
   },
@@ -24447,6 +26414,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9153461, 107.6296305],
     destinationId: "dest-260"
   },
@@ -24459,6 +26427,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179],
     destinationId: "dest-260"
   },
@@ -24471,6 +26440,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9108526, 107.6304931],
     destinationId: "dest-260"
   },
@@ -24483,6 +26453,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-260"
   },
@@ -24495,6 +26466,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-260"
   },
@@ -24507,6 +26479,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9425707, 107.610618],
     destinationId: "dest-261"
   },
@@ -24519,6 +26492,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9435799, 107.6055707],
     destinationId: "dest-261"
   },
@@ -24531,6 +26505,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937],
     destinationId: "dest-261"
   },
@@ -24543,6 +26518,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9381233, 107.616436],
     destinationId: "dest-261"
   },
@@ -24555,6 +26531,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9375474, 107.6094128],
     destinationId: "dest-261"
   },
@@ -24567,6 +26544,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9342154, 107.6280194],
     destinationId: "dest-262"
   },
@@ -24579,6 +26557,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9367387, 107.626813],
     destinationId: "dest-262"
   },
@@ -24591,6 +26570,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9408071, 107.6284187],
     destinationId: "dest-262"
   },
@@ -24603,6 +26583,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-262"
   },
@@ -24615,6 +26596,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9381233, 107.616436],
     destinationId: "dest-262"
   },
@@ -24627,6 +26609,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9375474, 107.6094128],
     destinationId: "dest-263"
   },
@@ -24639,6 +26622,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9425707, 107.610618],
     destinationId: "dest-263"
   },
@@ -24651,6 +26635,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9462444, 107.6125689],
     destinationId: "dest-263"
   },
@@ -24663,6 +26648,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-263"
   },
@@ -24675,6 +26661,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097],
     destinationId: "dest-263"
   },
@@ -24687,6 +26674,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-264"
   },
@@ -24699,6 +26687,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9367387, 107.626813],
     destinationId: "dest-264"
   },
@@ -24711,6 +26700,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9342154, 107.6280194],
     destinationId: "dest-264"
   },
@@ -24723,6 +26713,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097],
     destinationId: "dest-264"
   },
@@ -24735,6 +26726,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9381233, 107.616436],
     destinationId: "dest-264"
   },
@@ -24747,6 +26739,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358915, 107.666823],
     destinationId: "dest-265"
   },
@@ -24759,6 +26752,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 610,
     price: 10000,
+    category: "others",
     coordinates: [-6.9405148, 107.6725146],
     destinationId: "dest-265"
   },
@@ -24771,6 +26765,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-265"
   },
@@ -24783,6 +26778,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-265"
   },
@@ -24795,6 +26791,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-265"
   },
@@ -24807,6 +26804,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103],
     destinationId: "dest-267"
   },
@@ -24819,6 +26817,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 320,
     price: 0,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523],
     destinationId: "dest-267"
   },
@@ -24831,6 +26830,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-267"
   },
@@ -24843,6 +26843,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-267"
   },
@@ -24855,6 +26856,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9216966, 107.6242637],
     destinationId: "dest-267"
   },
@@ -24867,6 +26869,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8826903, 107.5997195],
     destinationId: "dest-268"
   },
@@ -24879,6 +26882,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-268"
   },
@@ -24891,6 +26895,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8846895, 107.6044583],
     destinationId: "dest-268"
   },
@@ -24903,6 +26908,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-268"
   },
@@ -24915,6 +26921,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241],
     destinationId: "dest-268"
   },
@@ -24927,6 +26934,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9467401, 107.6598125],
     destinationId: "dest-269"
   },
@@ -24939,6 +26947,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-269"
   },
@@ -24951,6 +26960,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-269"
   },
@@ -24963,6 +26973,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9608414, 107.6584372],
     destinationId: "dest-269"
   },
@@ -24975,6 +26986,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103],
     destinationId: "dest-269"
   },
@@ -24987,6 +26999,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9408071, 107.6284187],
     destinationId: "dest-270"
   },
@@ -24999,6 +27012,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9367387, 107.626813],
     destinationId: "dest-270"
   },
@@ -25011,6 +27025,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097],
     destinationId: "dest-270"
   },
@@ -25023,6 +27038,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9342154, 107.6280194],
     destinationId: "dest-270"
   },
@@ -25035,6 +27051,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9381233, 107.616436],
     destinationId: "dest-270"
   },
@@ -25047,6 +27064,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097],
     destinationId: "dest-271"
   },
@@ -25059,6 +27077,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9342154, 107.6280194],
     destinationId: "dest-271"
   },
@@ -25071,6 +27090,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9408071, 107.6284187],
     destinationId: "dest-271"
   },
@@ -25083,6 +27103,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-271"
   },
@@ -25095,6 +27116,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9381233, 107.616436],
     destinationId: "dest-271"
   },
@@ -25107,6 +27129,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9343716, 107.6254097],
     destinationId: "dest-272"
   },
@@ -25119,6 +27142,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9367387, 107.626813],
     destinationId: "dest-272"
   },
@@ -25131,6 +27155,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9408071, 107.6284187],
     destinationId: "dest-272"
   },
@@ -25143,6 +27168,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 480,
     price: 5000,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176],
     destinationId: "dest-272"
   },
@@ -25155,6 +27181,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873],
     destinationId: "dest-272"
   },
@@ -25167,6 +27194,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688],
     destinationId: "dest-273"
   },
@@ -25179,6 +27207,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-273"
   },
@@ -25191,6 +27220,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-273"
   },
@@ -25203,6 +27233,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9102444, 107.6087718],
     destinationId: "dest-273"
   },
@@ -25215,6 +27246,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-273"
   },
@@ -25227,6 +27259,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9252972, 107.6299873],
     destinationId: "dest-274"
   },
@@ -25239,6 +27272,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 480,
     price: 5000,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176],
     destinationId: "dest-274"
   },
@@ -25251,6 +27285,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-274"
   },
@@ -25263,6 +27298,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-274"
   },
@@ -25275,6 +27311,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988],
     destinationId: "dest-274"
   },
@@ -25287,6 +27324,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9462444, 107.6125689],
     destinationId: "dest-275"
   },
@@ -25299,6 +27337,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9435799, 107.6055707],
     destinationId: "dest-275"
   },
@@ -25311,6 +27350,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9375474, 107.6094128],
     destinationId: "dest-275"
   },
@@ -25323,6 +27363,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937],
     destinationId: "dest-275"
   },
@@ -25335,6 +27376,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-275"
   },
@@ -25347,6 +27389,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-276"
   },
@@ -25359,6 +27402,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-276"
   },
@@ -25371,6 +27415,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-276"
   },
@@ -25383,6 +27428,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-276"
   },
@@ -25395,6 +27441,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.944462, 107.6488925],
     destinationId: "dest-276"
   },
@@ -25407,6 +27454,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-277"
   },
@@ -25419,6 +27467,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-277"
   },
@@ -25431,6 +27480,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-277"
   },
@@ -25443,6 +27493,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-277"
   },
@@ -25455,6 +27506,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.944462, 107.6488925],
     destinationId: "dest-277"
   },
@@ -25467,6 +27519,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-278"
   },
@@ -25479,6 +27532,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-278"
   },
@@ -25491,6 +27545,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-278"
   },
@@ -25503,6 +27558,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-278"
   },
@@ -25515,6 +27571,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 6100,
     price: 50000,
+    category: "park",
     coordinates: [-6.9545526, 107.6479533],
     destinationId: "dest-278"
   },
@@ -25527,6 +27584,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-279"
   },
@@ -25539,6 +27597,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-279"
   },
@@ -25551,6 +27610,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-279"
   },
@@ -25563,6 +27623,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-279"
   },
@@ -25575,6 +27636,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.944462, 107.6488925],
     destinationId: "dest-279"
   },
@@ -25587,6 +27649,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-280"
   },
@@ -25599,6 +27662,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378],
     destinationId: "dest-280"
   },
@@ -25611,6 +27675,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-280"
   },
@@ -25623,6 +27688,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9147713, 107.6856602],
     destinationId: "dest-280"
   },
@@ -25635,6 +27701,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-280"
   },
@@ -25647,6 +27714,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-281"
   },
@@ -25659,6 +27727,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9107603, 107.6836618],
     destinationId: "dest-281"
   },
@@ -25671,6 +27740,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378],
     destinationId: "dest-281"
   },
@@ -25683,6 +27753,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9147713, 107.6856602],
     destinationId: "dest-281"
   },
@@ -25695,6 +27766,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-281"
   },
@@ -25707,6 +27779,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.9159, 107.642083],
     destinationId: "dest-282"
   },
@@ -25719,6 +27792,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9165381, 107.6423465],
     destinationId: "dest-282"
   },
@@ -25731,6 +27805,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 4200,
     price: 30000,
+    category: "others",
     coordinates: [-6.9155688, 107.6406431],
     destinationId: "dest-282"
   },
@@ -25743,6 +27818,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-282"
   },
@@ -25755,6 +27831,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-282"
   },
@@ -25767,6 +27844,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 620,
     price: 25000,
+    category: "others",
     coordinates: [-6.8773023, 107.5947081],
     destinationId: "dest-283"
   },
@@ -25779,6 +27857,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8786236, 107.5948828],
     destinationId: "dest-283"
   },
@@ -25791,6 +27870,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986],
     destinationId: "dest-283"
   },
@@ -25803,6 +27883,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-283"
   },
@@ -25815,6 +27896,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-283"
   },
@@ -25827,6 +27909,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633],
     destinationId: "dest-284"
   },
@@ -25839,6 +27922,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8605459, 107.591624],
     destinationId: "dest-284"
   },
@@ -25851,6 +27935,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801],
     destinationId: "dest-284"
   },
@@ -25863,6 +27948,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 4500,
     price: 75000,
+    category: "others",
     coordinates: [-6.8516724, 107.5963601],
     destinationId: "dest-284"
   },
@@ -25875,6 +27961,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8661605, 107.586224],
     destinationId: "dest-284"
   },
@@ -25887,6 +27974,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633],
     destinationId: "dest-285"
   },
@@ -25899,6 +27987,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668],
     destinationId: "dest-285"
   },
@@ -25911,6 +28000,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801],
     destinationId: "dest-285"
   },
@@ -25923,6 +28013,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8661605, 107.586224],
     destinationId: "dest-285"
   },
@@ -25935,6 +28026,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 4500,
     price: 75000,
+    category: "others",
     coordinates: [-6.8516724, 107.5963601],
     destinationId: "dest-285"
   },
@@ -25947,6 +28039,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8605459, 107.591624],
     destinationId: "dest-286"
   },
@@ -25959,6 +28052,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8672308, 107.5775872],
     destinationId: "dest-286"
   },
@@ -25971,6 +28065,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801],
     destinationId: "dest-286"
   },
@@ -25983,6 +28078,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633],
     destinationId: "dest-286"
   },
@@ -25995,6 +28091,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668],
     destinationId: "dest-286"
   },
@@ -26007,6 +28104,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 5400,
     price: 10000,
+    category: "others",
     coordinates: [-6.878398, 107.5875461],
     destinationId: "dest-287"
   },
@@ -26019,6 +28117,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8821557, 107.5757892],
     destinationId: "dest-287"
   },
@@ -26031,6 +28130,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8818323, 107.5755468],
     destinationId: "dest-287"
   },
@@ -26043,6 +28143,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8879289, 107.5824514],
     destinationId: "dest-287"
   },
@@ -26055,6 +28156,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436],
     destinationId: "dest-287"
   },
@@ -26067,6 +28169,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892711, 107.603128],
     destinationId: "dest-288"
   },
@@ -26079,6 +28182,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8892728, 107.6064057],
     destinationId: "dest-288"
   },
@@ -26091,6 +28195,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8846895, 107.6044583],
     destinationId: "dest-288"
   },
@@ -26103,6 +28208,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8893409, 107.6067028],
     destinationId: "dest-288"
   },
@@ -26115,6 +28221,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8906464, 107.6070014],
     destinationId: "dest-288"
   },
@@ -26127,6 +28234,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-289"
   },
@@ -26139,6 +28247,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-289"
   },
@@ -26151,6 +28260,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673],
     destinationId: "dest-289"
   },
@@ -26163,6 +28273,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8970435, 107.611166],
     destinationId: "dest-289"
   },
@@ -26175,6 +28286,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8997425, 107.6106095],
     destinationId: "dest-289"
   },
@@ -26187,6 +28299,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9011966, 107.6250958],
     destinationId: "dest-290"
   },
@@ -26199,6 +28312,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 5100,
     price: 0,
+    category: "park",
     coordinates: [-6.9001239, 107.6259415],
     destinationId: "dest-290"
   },
@@ -26211,6 +28325,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 180,
     price: 0,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648],
     destinationId: "dest-290"
   },
@@ -26223,6 +28338,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9042277, 107.625098],
     destinationId: "dest-290"
   },
@@ -26235,6 +28351,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-290"
   },
@@ -26247,6 +28364,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-291"
   },
@@ -26259,6 +28377,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9006743, 107.6856471],
     destinationId: "dest-291"
   },
@@ -26271,6 +28390,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-291"
   },
@@ -26283,6 +28403,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-291"
   },
@@ -26295,6 +28416,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8943292, 107.6839832],
     destinationId: "dest-291"
   },
@@ -26307,6 +28429,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-292"
   },
@@ -26319,6 +28442,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9006743, 107.6856471],
     destinationId: "dest-292"
   },
@@ -26331,6 +28455,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-292"
   },
@@ -26343,6 +28468,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-292"
   },
@@ -26355,6 +28481,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8943292, 107.6839832],
     destinationId: "dest-292"
   },
@@ -26367,6 +28494,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-293"
   },
@@ -26379,6 +28507,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-293"
   },
@@ -26391,6 +28520,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-293"
   },
@@ -26403,6 +28533,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-293"
   },
@@ -26415,6 +28546,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-293"
   },
@@ -26427,6 +28559,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9633866, 107.6262382],
     destinationId: "dest-294"
   },
@@ -26439,6 +28572,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9617568, 107.6223174],
     destinationId: "dest-294"
   },
@@ -26451,6 +28585,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548313, 107.6216668],
     destinationId: "dest-294"
   },
@@ -26463,6 +28598,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9556311, 107.6210756],
     destinationId: "dest-294"
   },
@@ -26475,6 +28611,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-294"
   },
@@ -26487,6 +28624,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-295"
   },
@@ -26499,6 +28637,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193],
     destinationId: "dest-295"
   },
@@ -26511,6 +28650,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9129723, 107.6722955],
     destinationId: "dest-295"
   },
@@ -26523,6 +28663,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-295"
   },
@@ -26535,6 +28676,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024],
     destinationId: "dest-295"
   },
@@ -26547,6 +28689,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-296"
   },
@@ -26559,6 +28702,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9147713, 107.6856602],
     destinationId: "dest-296"
   },
@@ -26571,6 +28715,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-296"
   },
@@ -26583,6 +28728,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378],
     destinationId: "dest-296"
   },
@@ -26595,6 +28741,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-296"
   },
@@ -26607,6 +28754,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9147713, 107.6856602],
     destinationId: "dest-297"
   },
@@ -26619,6 +28767,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9107603, 107.6836618],
     destinationId: "dest-297"
   },
@@ -26631,6 +28780,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-297"
   },
@@ -26643,6 +28793,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-297"
   },
@@ -26655,6 +28806,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-297"
   },
@@ -26667,6 +28819,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9145059, 107.6849378],
     destinationId: "dest-298"
   },
@@ -26679,6 +28832,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9107603, 107.6836618],
     destinationId: "dest-298"
   },
@@ -26691,6 +28845,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-298"
   },
@@ -26703,6 +28858,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-298"
   },
@@ -26715,6 +28871,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-298"
   },
@@ -26727,6 +28884,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8904868, 107.6103678],
     destinationId: "dest-299"
   },
@@ -26739,6 +28897,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 950,
     price: 0,
+    category: "others",
     coordinates: [-6.8909125, 107.6103705],
     destinationId: "dest-299"
   },
@@ -26751,6 +28910,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8903536, 107.61074],
     destinationId: "dest-299"
   },
@@ -26763,6 +28923,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8898116, 107.6102936],
     destinationId: "dest-299"
   },
@@ -26775,6 +28936,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8912847, 107.6097021],
     destinationId: "dest-299"
   },
@@ -26787,6 +28949,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8721848, 107.6203336],
     destinationId: "dest-300"
   },
@@ -26799,6 +28962,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-300"
   },
@@ -26811,6 +28975,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-300"
   },
@@ -26823,6 +28988,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-300"
   },
@@ -26835,6 +29001,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-300"
   },
@@ -26847,6 +29014,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-301"
   },
@@ -26859,6 +29027,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-301"
   },
@@ -26871,6 +29040,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-301"
   },
@@ -26883,6 +29053,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-301"
   },
@@ -26895,6 +29066,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-301"
   },
@@ -26907,6 +29079,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-302"
   },
@@ -26919,6 +29092,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-302"
   },
@@ -26931,6 +29105,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-302"
   },
@@ -26943,6 +29118,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8721848, 107.6203336],
     destinationId: "dest-302"
   },
@@ -26955,6 +29131,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8719638, 107.6189064],
     destinationId: "dest-302"
   },
@@ -26967,6 +29144,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9106726, 107.626505],
     destinationId: "dest-303"
   },
@@ -26979,6 +29157,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9080044, 107.6274558],
     destinationId: "dest-303"
   },
@@ -26991,6 +29170,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.909146, 107.6295702],
     destinationId: "dest-303"
   },
@@ -27003,6 +29183,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-303"
   },
@@ -27015,6 +29196,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9134856, 107.6271179],
     destinationId: "dest-303"
   },
@@ -27027,6 +29209,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.894052, 107.6104448],
     destinationId: "dest-304"
   },
@@ -27039,6 +29222,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8922593, 107.6084799],
     destinationId: "dest-304"
   },
@@ -27051,6 +29235,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940305, 107.6113169],
     destinationId: "dest-304"
   },
@@ -27063,6 +29248,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8921581, 107.6100336],
     destinationId: "dest-304"
   },
@@ -27075,6 +29261,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308],
     destinationId: "dest-304"
   },
@@ -27087,6 +29274,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.8936626, 107.6113308],
     destinationId: "dest-305"
   },
@@ -27099,6 +29287,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.894052, 107.6104448],
     destinationId: "dest-305"
   },
@@ -27111,6 +29300,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 340,
     price: 0,
+    category: "others",
     coordinates: [-6.8924546, 107.6115175],
     destinationId: "dest-305"
   },
@@ -27123,6 +29313,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8920448, 107.6111551],
     destinationId: "dest-305"
   },
@@ -27135,6 +29326,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8940827, 107.6092971],
     destinationId: "dest-305"
   },
@@ -27147,6 +29339,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 6100,
     price: 50000,
+    category: "park",
     coordinates: [-6.9545526, 107.6479533],
     destinationId: "dest-306"
   },
@@ -27159,6 +29352,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-306"
   },
@@ -27171,6 +29365,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-306"
   },
@@ -27183,6 +29378,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-306"
   },
@@ -27195,6 +29391,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485303, 107.6437833],
     destinationId: "dest-306"
   },
@@ -27207,6 +29404,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.948248, 107.6467952],
     destinationId: "dest-307"
   },
@@ -27219,6 +29417,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103],
     destinationId: "dest-307"
   },
@@ -27231,6 +29430,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9480766, 107.644891],
     destinationId: "dest-307"
   },
@@ -27243,6 +29443,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9400217, 107.6450405],
     destinationId: "dest-307"
   },
@@ -27255,6 +29456,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9492166, 107.6446718],
     destinationId: "dest-307"
   },
@@ -27267,6 +29469,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8947074, 107.622462],
     destinationId: "dest-308"
   },
@@ -27279,6 +29482,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 180,
     price: 0,
+    category: "others",
     coordinates: [-6.9006473, 107.6228648],
     destinationId: "dest-308"
   },
@@ -27291,6 +29495,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-308"
   },
@@ -27303,6 +29508,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 5100,
     price: 0,
+    category: "park",
     coordinates: [-6.9001239, 107.6259415],
     destinationId: "dest-308"
   },
@@ -27315,6 +29521,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9011966, 107.6250958],
     destinationId: "dest-308"
   },
@@ -27327,6 +29534,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-309"
   },
@@ -27339,6 +29547,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-309"
   },
@@ -27351,6 +29560,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8698659, 107.6176954],
     destinationId: "dest-309"
   },
@@ -27363,6 +29573,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-309"
   },
@@ -27375,6 +29586,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-309"
   },
@@ -27387,6 +29599,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8721848, 107.6203336],
     destinationId: "dest-310"
   },
@@ -27399,6 +29612,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8708185, 107.621043],
     destinationId: "dest-310"
   },
@@ -27411,6 +29625,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-310"
   },
@@ -27423,6 +29638,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-310"
   },
@@ -27435,6 +29651,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-310"
   },
@@ -27447,6 +29664,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232],
     destinationId: "dest-311"
   },
@@ -27459,6 +29677,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-311"
   },
@@ -27471,6 +29690,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664],
     destinationId: "dest-311"
   },
@@ -27483,6 +29703,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8919509, 107.6157726],
     destinationId: "dest-311"
   },
@@ -27495,6 +29716,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.897057, 107.6170791],
     destinationId: "dest-311"
   },
@@ -27507,6 +29729,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-312"
   },
@@ -27519,6 +29742,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367],
     destinationId: "dest-312"
   },
@@ -27531,6 +29755,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-312"
   },
@@ -27543,6 +29768,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-312"
   },
@@ -27555,6 +29781,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-312"
   },
@@ -27567,6 +29794,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-313"
   },
@@ -27579,6 +29807,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-313"
   },
@@ -27591,6 +29820,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-313"
   },
@@ -27603,6 +29833,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-313"
   },
@@ -27615,6 +29846,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-313"
   },
@@ -27627,6 +29859,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-314"
   },
@@ -27639,6 +29872,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-314"
   },
@@ -27651,6 +29885,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367],
     destinationId: "dest-314"
   },
@@ -27663,6 +29898,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-314"
   },
@@ -27675,6 +29911,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-314"
   },
@@ -27687,6 +29924,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-315"
   },
@@ -27699,6 +29937,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-315"
   },
@@ -27711,6 +29950,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367],
     destinationId: "dest-315"
   },
@@ -27723,6 +29963,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9283403, 107.6998853],
     destinationId: "dest-315"
   },
@@ -27735,6 +29976,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-315"
   },
@@ -27747,6 +29989,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.925135, 107.7027238],
     destinationId: "dest-316"
   },
@@ -27759,6 +30002,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.7008007],
     destinationId: "dest-316"
   },
@@ -27771,6 +30015,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9244152, 107.702266],
     destinationId: "dest-316"
   },
@@ -27783,6 +30028,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9250373, 107.7039367],
     destinationId: "dest-316"
   },
@@ -27795,6 +30041,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-316"
   },
@@ -27807,6 +30054,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 9200,
     price: 5000,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789],
     destinationId: "dest-317"
   },
@@ -27819,6 +30067,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 3100,
     price: 35000,
+    category: "others",
     coordinates: [-6.8671824, 107.6102068],
     destinationId: "dest-317"
   },
@@ -27831,6 +30080,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797],
     destinationId: "dest-317"
   },
@@ -27843,6 +30093,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-317"
   },
@@ -27855,6 +30106,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-317"
   },
@@ -27867,6 +30119,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 3100,
     price: 35000,
+    category: "others",
     coordinates: [-6.8671824, 107.6102068],
     destinationId: "dest-318"
   },
@@ -27879,6 +30132,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797],
     destinationId: "dest-318"
   },
@@ -27891,6 +30145,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8400,
     price: 50000,
+    category: "park",
     coordinates: [-6.869062, 107.60864],
     destinationId: "dest-318"
   },
@@ -27903,6 +30158,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-318"
   },
@@ -27915,6 +30171,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-318"
   },
@@ -27927,6 +30184,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-319"
   },
@@ -27939,6 +30197,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-319"
   },
@@ -27951,6 +30210,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-319"
   },
@@ -27963,6 +30223,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-319"
   },
@@ -27975,6 +30236,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-319"
   },
@@ -27987,6 +30249,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9245691, 107.6365354],
     destinationId: "dest-320"
   },
@@ -27999,6 +30262,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-320"
   },
@@ -28011,6 +30275,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-320"
   },
@@ -28023,6 +30288,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988],
     destinationId: "dest-320"
   },
@@ -28035,6 +30301,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 4200,
     price: 30000,
+    category: "others",
     coordinates: [-6.9155688, 107.6406431],
     destinationId: "dest-320"
   },
@@ -28047,6 +30314,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358],
     destinationId: "dest-321"
   },
@@ -28059,6 +30327,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156],
     destinationId: "dest-321"
   },
@@ -28071,6 +30340,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8973397, 107.606486],
     destinationId: "dest-321"
   },
@@ -28083,6 +30353,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-321"
   },
@@ -28095,6 +30366,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037705, 107.6012117],
     destinationId: "dest-321"
   },
@@ -28107,6 +30379,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "park",
     coordinates: [-6.9102723, 107.6268852],
     destinationId: "dest-322"
   },
@@ -28119,6 +30392,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.909146, 107.6295702],
     destinationId: "dest-322"
   },
@@ -28131,6 +30405,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9076574, 107.6298782],
     destinationId: "dest-322"
   },
@@ -28143,6 +30418,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9106726, 107.626505],
     destinationId: "dest-322"
   },
@@ -28155,6 +30431,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9100339, 107.6298369],
     destinationId: "dest-322"
   },
@@ -28167,6 +30444,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621],
     destinationId: "dest-323"
   },
@@ -28179,6 +30457,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736],
     destinationId: "dest-323"
   },
@@ -28191,6 +30470,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.9045262, 107.6202752],
     destinationId: "dest-323"
   },
@@ -28203,6 +30483,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-323"
   },
@@ -28215,6 +30496,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042257, 107.6239578],
     destinationId: "dest-323"
   },
@@ -28227,6 +30509,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-324"
   },
@@ -28239,6 +30522,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-324"
   },
@@ -28251,6 +30535,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-324"
   },
@@ -28263,6 +30548,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-324"
   },
@@ -28275,6 +30561,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-324"
   },
@@ -28287,6 +30574,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-325"
   },
@@ -28299,6 +30587,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-325"
   },
@@ -28311,6 +30600,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-325"
   },
@@ -28323,6 +30613,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-325"
   },
@@ -28335,6 +30626,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-325"
   },
@@ -28347,6 +30639,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-326"
   },
@@ -28359,6 +30652,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.897057, 107.6170791],
     destinationId: "dest-326"
   },
@@ -28371,6 +30665,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-326"
   },
@@ -28383,6 +30678,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8979582, 107.6157027],
     destinationId: "dest-326"
   },
@@ -28395,6 +30691,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.900453, 107.6214745],
     destinationId: "dest-326"
   },
@@ -28407,6 +30704,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8886618, 107.6116284],
     destinationId: "dest-327"
   },
@@ -28419,6 +30717,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-327"
   },
@@ -28431,6 +30730,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8868701, 107.6133985],
     destinationId: "dest-327"
   },
@@ -28443,6 +30743,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-327"
   },
@@ -28455,6 +30756,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-327"
   },
@@ -28467,6 +30769,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664],
     destinationId: "dest-328"
   },
@@ -28479,6 +30782,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8979582, 107.6157027],
     destinationId: "dest-328"
   },
@@ -28491,6 +30795,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529],
     destinationId: "dest-328"
   },
@@ -28503,6 +30808,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-328"
   },
@@ -28515,6 +30821,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-328"
   },
@@ -28527,6 +30834,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-329"
   },
@@ -28539,6 +30847,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-329"
   },
@@ -28551,6 +30860,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8957027, 107.6166664],
     destinationId: "dest-329"
   },
@@ -28563,6 +30873,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8919509, 107.6157726],
     destinationId: "dest-329"
   },
@@ -28575,6 +30886,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.897057, 107.6170791],
     destinationId: "dest-329"
   },
@@ -28587,6 +30899,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.897057, 107.6170791],
     destinationId: "dest-330"
   },
@@ -28599,6 +30912,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8979582, 107.6157027],
     destinationId: "dest-330"
   },
@@ -28611,6 +30925,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-330"
   },
@@ -28623,6 +30938,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8932952, 107.6185232],
     destinationId: "dest-330"
   },
@@ -28635,6 +30951,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8987889, 107.6186529],
     destinationId: "dest-330"
   },
@@ -28647,6 +30964,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 2800,
     price: 0,
+    category: "park",
     coordinates: [-6.8985383, 107.6076999],
     destinationId: "dest-331"
   },
@@ -28659,6 +30977,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8990507, 107.6068156],
     destinationId: "dest-331"
   },
@@ -28671,6 +30990,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8991492, 107.6066358],
     destinationId: "dest-331"
   },
@@ -28683,6 +31003,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-331"
   },
@@ -28695,6 +31016,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-331"
   },
@@ -28707,6 +31029,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688],
     destinationId: "dest-332"
   },
@@ -28719,6 +31042,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-332"
   },
@@ -28731,6 +31055,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955],
     destinationId: "dest-332"
   },
@@ -28743,6 +31068,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056738, 107.6107164],
     destinationId: "dest-332"
   },
@@ -28755,6 +31081,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9043663, 107.6043675],
     destinationId: "dest-332"
   },
@@ -28767,6 +31094,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-333"
   },
@@ -28779,6 +31107,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-333"
   },
@@ -28791,6 +31120,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784],
     destinationId: "dest-333"
   },
@@ -28803,6 +31133,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9010128, 107.612598],
     destinationId: "dest-333"
   },
@@ -28815,6 +31146,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981274, 107.6086919],
     destinationId: "dest-333"
   },
@@ -28827,6 +31159,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8967494, 107.6105673],
     destinationId: "dest-334"
   },
@@ -28839,6 +31172,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8976604, 107.6097784],
     destinationId: "dest-334"
   },
@@ -28851,6 +31185,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8985154, 107.6123633],
     destinationId: "dest-334"
   },
@@ -28863,6 +31198,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8982253, 107.6128252],
     destinationId: "dest-334"
   },
@@ -28875,6 +31211,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8981061, 107.6092197],
     destinationId: "dest-334"
   },
@@ -28887,6 +31224,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 10000,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017],
     destinationId: "dest-335"
   },
@@ -28899,6 +31237,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-335"
   },
@@ -28911,6 +31250,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-335"
   },
@@ -28923,6 +31263,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-335"
   },
@@ -28935,6 +31276,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-335"
   },
@@ -28947,6 +31289,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8971455, 107.6229787],
     destinationId: "dest-336"
   },
@@ -28959,6 +31302,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.8923537, 107.6207279],
     destinationId: "dest-336"
   },
@@ -28971,6 +31315,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8927674, 107.6246856],
     destinationId: "dest-336"
   },
@@ -28983,6 +31328,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8922483, 107.6250383],
     destinationId: "dest-336"
   },
@@ -28995,6 +31341,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 12500,
     price: 5000,
+    category: "others",
     coordinates: [-6.8934379, 107.6185411],
     destinationId: "dest-336"
   },
@@ -29007,6 +31354,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8791601, 107.62098],
     destinationId: "dest-337"
   },
@@ -29019,6 +31367,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8777114, 107.6225491],
     destinationId: "dest-337"
   },
@@ -29031,6 +31380,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-337"
   },
@@ -29043,6 +31393,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1200,
     price: 0,
+    category: "others",
     coordinates: [-6.8734303, 107.6229861],
     destinationId: "dest-337"
   },
@@ -29055,6 +31406,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-337"
   },
@@ -29067,6 +31419,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8791601, 107.62098],
     destinationId: "dest-338"
   },
@@ -29079,6 +31432,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8779661, 107.6198991],
     destinationId: "dest-338"
   },
@@ -29091,6 +31445,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.877985, 107.6261169],
     destinationId: "dest-338"
   },
@@ -29103,6 +31458,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-338"
   },
@@ -29115,6 +31471,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1200,
     price: 0,
+    category: "others",
     coordinates: [-6.8734303, 107.6229861],
     destinationId: "dest-338"
   },
@@ -29127,6 +31484,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8779661, 107.6198991],
     destinationId: "dest-339"
   },
@@ -29139,6 +31497,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8809498, 107.6207198],
     destinationId: "dest-339"
   },
@@ -29151,6 +31510,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8777114, 107.6225491],
     destinationId: "dest-339"
   },
@@ -29163,6 +31523,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8830471, 107.6233803],
     destinationId: "dest-339"
   },
@@ -29175,6 +31536,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.877985, 107.6261169],
     destinationId: "dest-339"
   },
@@ -29187,6 +31549,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714383, 107.6198371],
     destinationId: "dest-340"
   },
@@ -29199,6 +31562,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8721848, 107.6203336],
     destinationId: "dest-340"
   },
@@ -29211,6 +31575,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-340"
   },
@@ -29223,6 +31588,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8717919, 107.6193636],
     destinationId: "dest-340"
   },
@@ -29235,6 +31601,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8722925, 107.6197599],
     destinationId: "dest-340"
   },
@@ -29247,6 +31614,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868265, 107.6197275],
     destinationId: "dest-341"
   },
@@ -29259,6 +31627,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8686399, 107.619726],
     destinationId: "dest-341"
   },
@@ -29271,6 +31640,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868279, 107.6204483],
     destinationId: "dest-341"
   },
@@ -29283,6 +31653,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8698659, 107.6176954],
     destinationId: "dest-341"
   },
@@ -29295,6 +31666,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-341"
   },
@@ -29307,6 +31679,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-342"
   },
@@ -29319,6 +31692,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-342"
   },
@@ -29331,6 +31705,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-342"
   },
@@ -29343,6 +31718,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-342"
   },
@@ -29355,6 +31731,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-342"
   },
@@ -29367,6 +31744,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868265, 107.6197275],
     destinationId: "dest-343"
   },
@@ -29379,6 +31757,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868279, 107.6204483],
     destinationId: "dest-343"
   },
@@ -29391,6 +31770,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-343"
   },
@@ -29403,6 +31783,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-343"
   },
@@ -29415,6 +31796,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.870723, 107.6186368],
     destinationId: "dest-343"
   },
@@ -29427,6 +31809,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-344"
   },
@@ -29439,6 +31822,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1450,
     price: 0,
+    category: "park",
     coordinates: [-6.8713928, 107.6185119],
     destinationId: "dest-344"
   },
@@ -29451,6 +31835,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8714788, 107.6190893],
     destinationId: "dest-344"
   },
@@ -29463,6 +31848,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-344"
   },
@@ -29475,6 +31861,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8698659, 107.6176954],
     destinationId: "dest-344"
   },
@@ -29487,6 +31874,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9398616, 107.5878153],
     destinationId: "dest-345"
   },
@@ -29499,6 +31887,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-345"
   },
@@ -29511,6 +31900,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-345"
   },
@@ -29523,6 +31913,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-345"
   },
@@ -29535,6 +31926,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9474505, 107.5952938],
     destinationId: "dest-345"
   },
@@ -29547,6 +31939,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9415714, 107.5888463],
     destinationId: "dest-346"
   },
@@ -29559,6 +31952,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9343418, 107.5883084],
     destinationId: "dest-346"
   },
@@ -29571,6 +31965,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-346"
   },
@@ -29583,6 +31978,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329507, 107.5889471],
     destinationId: "dest-346"
   },
@@ -29595,6 +31991,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-346"
   },
@@ -29607,6 +32004,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9215253, 107.6110228],
     destinationId: "dest-347"
   },
@@ -29619,6 +32017,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-347"
   },
@@ -29631,6 +32030,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-347"
   },
@@ -29643,6 +32043,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-347"
   },
@@ -29655,6 +32056,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-347"
   },
@@ -29667,6 +32069,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179395, 107.6125094],
     destinationId: "dest-348"
   },
@@ -29679,6 +32082,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9179393, 107.6093249],
     destinationId: "dest-348"
   },
@@ -29691,6 +32095,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-348"
   },
@@ -29703,6 +32108,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 6500,
     price: 0,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798],
     destinationId: "dest-348"
   },
@@ -29715,6 +32121,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-348"
   },
@@ -29727,6 +32134,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-349"
   },
@@ -29739,6 +32147,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246],
     destinationId: "dest-349"
   },
@@ -29751,6 +32160,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998],
     destinationId: "dest-349"
   },
@@ -29763,6 +32173,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-349"
   },
@@ -29775,6 +32186,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-349"
   },
@@ -29787,6 +32199,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-350"
   },
@@ -29799,6 +32212,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-350"
   },
@@ -29811,6 +32225,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-350"
   },
@@ -29823,6 +32238,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-350"
   },
@@ -29835,6 +32251,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-350"
   },
@@ -29847,6 +32264,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-351"
   },
@@ -29859,6 +32277,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-351"
   },
@@ -29871,6 +32290,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9218622, 107.714973],
     destinationId: "dest-351"
   },
@@ -29883,6 +32303,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-351"
   },
@@ -29895,6 +32316,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-351"
   },
@@ -29907,6 +32329,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-352"
   },
@@ -29919,6 +32342,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-352"
   },
@@ -29931,6 +32355,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9218622, 107.714973],
     destinationId: "dest-352"
   },
@@ -29943,6 +32368,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-352"
   },
@@ -29955,6 +32381,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-352"
   },
@@ -29967,6 +32394,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-353"
   },
@@ -29979,6 +32407,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-353"
   },
@@ -29991,6 +32420,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-353"
   },
@@ -30003,6 +32433,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-353"
   },
@@ -30015,6 +32446,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9218622, 107.714973],
     destinationId: "dest-353"
   },
@@ -30027,6 +32459,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9144821, 107.7231413],
     destinationId: "dest-354"
   },
@@ -30039,6 +32472,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-354"
   },
@@ -30051,6 +32485,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-354"
   },
@@ -30063,6 +32498,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303],
     destinationId: "dest-354"
   },
@@ -30075,6 +32511,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-354"
   },
@@ -30087,6 +32524,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9148875, 107.7230816],
     destinationId: "dest-355"
   },
@@ -30099,6 +32537,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-355"
   },
@@ -30111,6 +32550,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-355"
   },
@@ -30123,6 +32563,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9204685, 107.7265303],
     destinationId: "dest-355"
   },
@@ -30135,6 +32576,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-355"
   },
@@ -30147,6 +32589,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.92434, 107.6544788],
     destinationId: "dest-356"
   },
@@ -30159,6 +32602,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069],
     destinationId: "dest-356"
   },
@@ -30171,6 +32615,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9344997, 107.6601597],
     destinationId: "dest-356"
   },
@@ -30183,6 +32628,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9221177, 107.6576487],
     destinationId: "dest-356"
   },
@@ -30195,6 +32641,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-356"
   },
@@ -30207,6 +32654,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069],
     destinationId: "dest-357"
   },
@@ -30219,6 +32667,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9221177, 107.6576487],
     destinationId: "dest-357"
   },
@@ -30231,6 +32680,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9297678, 107.6551218],
     destinationId: "dest-357"
   },
@@ -30243,6 +32693,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9176361, 107.6522901],
     destinationId: "dest-357"
   },
@@ -30255,6 +32706,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509],
     destinationId: "dest-357"
   },
@@ -30267,6 +32719,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.92434, 107.6544788],
     destinationId: "dest-358"
   },
@@ -30279,6 +32732,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9221177, 107.6576487],
     destinationId: "dest-358"
   },
@@ -30291,6 +32745,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9297678, 107.6551218],
     destinationId: "dest-358"
   },
@@ -30303,6 +32758,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9176361, 107.6522901],
     destinationId: "dest-358"
   },
@@ -30315,6 +32771,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509],
     destinationId: "dest-358"
   },
@@ -30327,6 +32784,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304],
     destinationId: "dest-359"
   },
@@ -30339,6 +32797,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296],
     destinationId: "dest-359"
   },
@@ -30351,6 +32810,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069],
     destinationId: "dest-359"
   },
@@ -30363,6 +32823,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-359"
   },
@@ -30375,6 +32836,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-359"
   },
@@ -30387,6 +32849,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-360"
   },
@@ -30399,6 +32862,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-360"
   },
@@ -30411,6 +32875,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-360"
   },
@@ -30423,6 +32888,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304],
     destinationId: "dest-360"
   },
@@ -30435,6 +32901,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-360"
   },
@@ -30447,6 +32914,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-361"
   },
@@ -30459,6 +32927,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-361"
   },
@@ -30471,6 +32940,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296],
     destinationId: "dest-361"
   },
@@ -30483,6 +32953,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9165381, 107.6423465],
     destinationId: "dest-361"
   },
@@ -30495,6 +32966,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-361"
   },
@@ -30507,6 +32979,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-362"
   },
@@ -30519,6 +32992,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-362"
   },
@@ -30531,6 +33005,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296],
     destinationId: "dest-362"
   },
@@ -30543,6 +33018,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-362"
   },
@@ -30555,6 +33031,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304],
     destinationId: "dest-362"
   },
@@ -30567,6 +33044,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-363"
   },
@@ -30579,6 +33057,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-363"
   },
@@ -30591,6 +33070,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9168526, 107.6470296],
     destinationId: "dest-363"
   },
@@ -30603,6 +33083,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-363"
   },
@@ -30615,6 +33096,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-363"
   },
@@ -30627,6 +33109,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 34000,
     price: 10000,
+    category: "park",
     coordinates: [-6.916009, 107.6421899],
     destinationId: "dest-364"
   },
@@ -30639,6 +33122,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9165381, 107.6423465],
     destinationId: "dest-364"
   },
@@ -30651,6 +33135,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 4200,
     price: 30000,
+    category: "others",
     coordinates: [-6.9155688, 107.6406431],
     destinationId: "dest-364"
   },
@@ -30663,6 +33148,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-364"
   },
@@ -30675,6 +33161,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9163697, 107.6455883],
     destinationId: "dest-364"
   },
@@ -30687,6 +33174,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9137166, 107.6437018],
     destinationId: "dest-365"
   },
@@ -30699,6 +33187,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-365"
   },
@@ -30711,6 +33200,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.908489, 107.6471141],
     destinationId: "dest-365"
   },
@@ -30723,6 +33213,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9149394, 107.6457583],
     destinationId: "dest-365"
   },
@@ -30735,6 +33226,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9155026, 107.6459061],
     destinationId: "dest-365"
   },
@@ -30747,6 +33239,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.908489, 107.6471141],
     destinationId: "dest-366"
   },
@@ -30759,6 +33252,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 24000,
     price: 100000,
+    category: "others",
     coordinates: [-6.8982333, 107.6552009],
     destinationId: "dest-366"
   },
@@ -30771,6 +33265,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.912312, 107.647448],
     destinationId: "dest-366"
   },
@@ -30783,6 +33278,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.910948, 107.6440282],
     destinationId: "dest-366"
   },
@@ -30795,6 +33291,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9150466, 107.6492304],
     destinationId: "dest-366"
   },
@@ -30807,6 +33304,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937],
     destinationId: "dest-367"
   },
@@ -30819,6 +33317,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362],
     destinationId: "dest-367"
   },
@@ -30831,6 +33330,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-367"
   },
@@ -30843,6 +33343,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9414326, 107.6018706],
     destinationId: "dest-367"
   },
@@ -30855,6 +33356,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-367"
   },
@@ -30867,6 +33369,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8200,
     price: 3000,
+    category: "others",
     coordinates: [-6.9377464, 107.6035642],
     destinationId: "dest-368"
   },
@@ -30879,6 +33382,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-368"
   },
@@ -30891,6 +33395,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-368"
   },
@@ -30903,6 +33408,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-368"
   },
@@ -30915,6 +33421,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-368"
   },
@@ -30927,6 +33434,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9401951, 107.5994915],
     destinationId: "dest-369"
   },
@@ -30939,6 +33447,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9441037, 107.6028362],
     destinationId: "dest-369"
   },
@@ -30951,6 +33460,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-369"
   },
@@ -30963,6 +33473,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9433842, 107.6045937],
     destinationId: "dest-369"
   },
@@ -30975,6 +33486,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-369"
   },
@@ -30987,6 +33499,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-370"
   },
@@ -30999,6 +33512,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-370"
   },
@@ -31011,6 +33525,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-370"
   },
@@ -31023,6 +33538,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 10000,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017],
     destinationId: "dest-370"
   },
@@ -31035,6 +33551,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 5000,
+    category: "others",
     coordinates: [-6.9314629, 107.6024885],
     destinationId: "dest-370"
   },
@@ -31047,6 +33564,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188],
     destinationId: "dest-371"
   },
@@ -31059,6 +33577,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 5000,
+    category: "others",
     coordinates: [-6.9314629, 107.6024885],
     destinationId: "dest-371"
   },
@@ -31071,6 +33590,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-371"
   },
@@ -31083,6 +33603,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9251754, 107.5989973],
     destinationId: "dest-371"
   },
@@ -31095,6 +33616,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-371"
   },
@@ -31107,6 +33629,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9301714, 107.6007637],
     destinationId: "dest-372"
   },
@@ -31119,6 +33642,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9251754, 107.5989973],
     destinationId: "dest-372"
   },
@@ -31131,6 +33655,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 5000,
+    category: "others",
     coordinates: [-6.9314629, 107.6024885],
     destinationId: "dest-372"
   },
@@ -31143,6 +33668,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-372"
   },
@@ -31155,6 +33681,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-372"
   },
@@ -31167,6 +33694,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9162981, 107.6162928],
     destinationId: "dest-373"
   },
@@ -31179,6 +33707,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9179395, 107.6125094],
     destinationId: "dest-373"
   },
@@ -31191,6 +33720,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-373"
   },
@@ -31203,6 +33733,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.917316, 107.6111022],
     destinationId: "dest-373"
   },
@@ -31215,6 +33746,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 750,
     price: 0,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515],
     destinationId: "dest-373"
   },
@@ -31227,6 +33759,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.9045262, 107.6202752],
     destinationId: "dest-374"
   },
@@ -31239,6 +33772,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621],
     destinationId: "dest-374"
   },
@@ -31251,6 +33785,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056022, 107.6214074],
     destinationId: "dest-374"
   },
@@ -31263,6 +33798,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9032474, 107.6224659],
     destinationId: "dest-374"
   },
@@ -31275,6 +33811,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-374"
   },
@@ -31287,6 +33824,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9041983, 107.6209736],
     destinationId: "dest-375"
   },
@@ -31299,6 +33837,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9046852, 107.6216621],
     destinationId: "dest-375"
   },
@@ -31311,6 +33850,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9056022, 107.6214074],
     destinationId: "dest-375"
   },
@@ -31323,6 +33863,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 9800,
     price: 5000,
+    category: "others",
     coordinates: [-6.9025816, 107.6190825],
     destinationId: "dest-375"
   },
@@ -31335,6 +33876,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-375"
   },
@@ -31347,6 +33889,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-376"
   },
@@ -31359,6 +33902,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-376"
   },
@@ -31371,6 +33915,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8938399, 107.6329715],
     destinationId: "dest-376"
   },
@@ -31383,6 +33928,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-376"
   },
@@ -31395,6 +33941,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-376"
   },
@@ -31407,6 +33954,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-377"
   },
@@ -31419,6 +33967,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992],
     destinationId: "dest-377"
   },
@@ -31431,6 +33980,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8938399, 107.6329715],
     destinationId: "dest-377"
   },
@@ -31443,6 +33993,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-377"
   },
@@ -31455,6 +34006,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-377"
   },
@@ -31467,6 +34019,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-378"
   },
@@ -31479,6 +34032,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8772526, 107.6030672],
     destinationId: "dest-378"
   },
@@ -31491,6 +34045,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8771601, 107.6038379],
     destinationId: "dest-378"
   },
@@ -31503,6 +34058,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8738582, 107.599521],
     destinationId: "dest-378"
   },
@@ -31515,6 +34071,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-378"
   },
@@ -31527,6 +34084,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732065, 107.603088],
     destinationId: "dest-379"
   },
@@ -31539,6 +34097,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8773852, 107.6005241],
     destinationId: "dest-379"
   },
@@ -31551,6 +34110,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-379"
   },
@@ -31563,6 +34123,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8772526, 107.6030672],
     destinationId: "dest-379"
   },
@@ -31575,6 +34136,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-379"
   },
@@ -31587,6 +34149,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-380"
   },
@@ -31599,6 +34162,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797],
     destinationId: "dest-380"
   },
@@ -31611,6 +34175,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8400,
     price: 50000,
+    category: "park",
     coordinates: [-6.869062, 107.60864],
     destinationId: "dest-380"
   },
@@ -31623,6 +34188,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 9200,
     price: 5000,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789],
     destinationId: "dest-380"
   },
@@ -31635,6 +34201,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 3100,
     price: 35000,
+    category: "others",
     coordinates: [-6.8671824, 107.6102068],
     destinationId: "dest-380"
   },
@@ -31647,6 +34214,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1800,
     price: 0,
+    category: "others",
     coordinates: [-6.9099764, 107.6095781],
     destinationId: "dest-381"
   },
@@ -31659,6 +34227,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9103103, 107.6098121],
     destinationId: "dest-381"
   },
@@ -31671,6 +34240,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9091794, 107.608402],
     destinationId: "dest-381"
   },
@@ -31683,6 +34253,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 0,
+    category: "park",
     coordinates: [-6.9103676, 107.610184],
     destinationId: "dest-381"
   },
@@ -31695,6 +34266,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-381"
   },
@@ -31707,6 +34279,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1150,
     price: 15000,
+    category: "others",
     coordinates: [-6.9217089, 107.5773807],
     destinationId: "dest-382"
   },
@@ -31719,6 +34292,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9106346, 107.5692022],
     destinationId: "dest-382"
   },
@@ -31731,6 +34305,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329221, 107.5752375],
     destinationId: "dest-382"
   },
@@ -31743,6 +34318,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-382"
   },
@@ -31755,6 +34331,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-382"
   },
@@ -31767,6 +34344,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333],
     destinationId: "dest-383"
   },
@@ -31779,6 +34357,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716],
     destinationId: "dest-383"
   },
@@ -31791,6 +34370,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9544364, 107.6982601],
     destinationId: "dest-383"
   },
@@ -31803,6 +34383,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-383"
   },
@@ -31815,6 +34396,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145],
     destinationId: "dest-383"
   },
@@ -31827,6 +34409,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9272101, 107.6132187],
     destinationId: "dest-266"
   },
@@ -31839,6 +34422,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12500,
     price: 15000,
+    category: "others",
     coordinates: [-6.9232638, 107.6134721],
     destinationId: "dest-266"
   },
@@ -31851,6 +34435,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9215253, 107.6110228],
     destinationId: "dest-266"
   },
@@ -31863,6 +34448,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 750,
     price: 0,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515],
     destinationId: "dest-266"
   },
@@ -31875,6 +34461,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-266"
   },
@@ -31887,6 +34474,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-384"
   },
@@ -31899,6 +34487,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-384"
   },
@@ -31911,6 +34500,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-384"
   },
@@ -31923,6 +34513,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-384"
   },
@@ -31935,6 +34526,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-384"
   },
@@ -31947,6 +34539,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9129723, 107.6722955],
     destinationId: "dest-385"
   },
@@ -31959,6 +34552,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9068721, 107.6683225],
     destinationId: "dest-385"
   },
@@ -31971,6 +34565,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-385"
   },
@@ -31983,6 +34578,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509],
     destinationId: "dest-385"
   },
@@ -31995,6 +34591,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-385"
   },
@@ -32007,6 +34604,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-386"
   },
@@ -32019,6 +34617,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229973, 107.6736193],
     destinationId: "dest-386"
   },
@@ -32031,6 +34630,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-386"
   },
@@ -32043,6 +34643,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-386"
   },
@@ -32055,6 +34656,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9321721, 107.673489],
     destinationId: "dest-386"
   },
@@ -32067,6 +34669,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852485, 107.6130272],
     destinationId: "dest-387"
   },
@@ -32079,6 +34682,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-387"
   },
@@ -32091,6 +34695,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-387"
   },
@@ -32103,6 +34708,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8852061, 107.6156721],
     destinationId: "dest-387"
   },
@@ -32115,6 +34721,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8859947, 107.6133833],
     destinationId: "dest-387"
   },
@@ -32127,6 +34734,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 3100,
     price: 35000,
+    category: "others",
     coordinates: [-6.8671824, 107.6102068],
     destinationId: "dest-388"
   },
@@ -32139,6 +34747,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 9200,
     price: 5000,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789],
     destinationId: "dest-388"
   },
@@ -32151,6 +34760,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8400,
     price: 50000,
+    category: "park",
     coordinates: [-6.869062, 107.60864],
     destinationId: "dest-388"
   },
@@ -32163,6 +34773,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-388"
   },
@@ -32175,6 +34786,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8671798, 107.604853],
     destinationId: "dest-388"
   },
@@ -32187,6 +34799,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-389"
   },
@@ -32199,6 +34812,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8400,
     price: 50000,
+    category: "park",
     coordinates: [-6.869062, 107.60864],
     destinationId: "dest-389"
   },
@@ -32211,6 +34825,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8717203, 107.6050527],
     destinationId: "dest-389"
   },
@@ -32223,6 +34838,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8666288, 107.6097797],
     destinationId: "dest-389"
   },
@@ -32235,6 +34851,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 9200,
     price: 5000,
+    category: "park",
     coordinates: [-6.8675306, 107.6098789],
     destinationId: "dest-389"
   },
@@ -32247,6 +34864,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9229338, 107.6734935],
     destinationId: "dest-390"
   },
@@ -32259,6 +34877,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024],
     destinationId: "dest-390"
   },
@@ -32271,6 +34890,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9220421, 107.6780591],
     destinationId: "dest-390"
   },
@@ -32283,6 +34903,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9180275, 107.674267],
     destinationId: "dest-390"
   },
@@ -32295,6 +34916,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9321721, 107.673489],
     destinationId: "dest-390"
   },
@@ -32307,6 +34929,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998],
     destinationId: "dest-391"
   },
@@ -32319,6 +34942,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333],
     destinationId: "dest-391"
   },
@@ -32331,6 +34955,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9551659, 107.6978716],
     destinationId: "dest-391"
   },
@@ -32343,6 +34968,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-391"
   },
@@ -32355,6 +34981,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145],
     destinationId: "dest-391"
   },
@@ -32367,6 +34994,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-392"
   },
@@ -32379,6 +35007,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9467401, 107.6598125],
     destinationId: "dest-392"
   },
@@ -32391,6 +35020,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103],
     destinationId: "dest-392"
   },
@@ -32403,6 +35033,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521],
     destinationId: "dest-392"
   },
@@ -32415,6 +35046,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-392"
   },
@@ -32427,6 +35059,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498564, 107.6571095],
     destinationId: "dest-393"
   },
@@ -32439,6 +35072,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-393"
   },
@@ -32451,6 +35085,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103],
     destinationId: "dest-393"
   },
@@ -32463,6 +35098,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521],
     destinationId: "dest-393"
   },
@@ -32475,6 +35111,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9399002, 107.6671049],
     destinationId: "dest-393"
   },
@@ -32487,6 +35124,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9496327, 107.6565906],
     destinationId: "dest-394"
   },
@@ -32499,6 +35137,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9467401, 107.6598125],
     destinationId: "dest-394"
   },
@@ -32511,6 +35150,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9452117, 107.6536103],
     destinationId: "dest-394"
   },
@@ -32523,6 +35163,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521],
     destinationId: "dest-394"
   },
@@ -32535,6 +35176,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9521028, 107.6480097],
     destinationId: "dest-394"
   },
@@ -32547,6 +35189,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-395"
   },
@@ -32559,6 +35202,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 4500,
     price: 0,
+    category: "park",
     coordinates: [-6.90851, 107.6164262],
     destinationId: "dest-395"
   },
@@ -32571,6 +35215,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-395"
   },
@@ -32583,6 +35228,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9089699, 107.6141983],
     destinationId: "dest-395"
   },
@@ -32595,6 +35241,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-395"
   },
@@ -32607,6 +35254,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-396"
   },
@@ -32619,6 +35267,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-396"
   },
@@ -32631,6 +35280,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8717203, 107.6050527],
     destinationId: "dest-396"
   },
@@ -32643,6 +35293,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-396"
   },
@@ -32655,6 +35306,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-396"
   },
@@ -32667,6 +35319,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9464769, 107.7016828],
     destinationId: "dest-397"
   },
@@ -32679,6 +35332,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485628, 107.7013507],
     destinationId: "dest-397"
   },
@@ -32691,6 +35345,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-397"
   },
@@ -32703,6 +35358,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.949337, 107.7017436],
     destinationId: "dest-397"
   },
@@ -32715,6 +35371,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-397"
   },
@@ -32727,6 +35384,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-423"
   },
@@ -32739,6 +35397,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-423"
   },
@@ -32751,6 +35410,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-423"
   },
@@ -32763,6 +35423,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-423"
   },
@@ -32775,6 +35436,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-423"
   },
@@ -32787,6 +35449,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-424"
   },
@@ -32799,6 +35462,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-424"
   },
@@ -32811,6 +35475,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9494343, 107.7056257],
     destinationId: "dest-424"
   },
@@ -32823,6 +35488,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-424"
   },
@@ -32835,6 +35501,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-424"
   },
@@ -32847,6 +35514,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-425"
   },
@@ -32859,6 +35527,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.949337, 107.7017436],
     destinationId: "dest-425"
   },
@@ -32871,6 +35540,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-425"
   },
@@ -32883,6 +35553,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-425"
   },
@@ -32895,6 +35566,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485628, 107.7013507],
     destinationId: "dest-425"
   },
@@ -32907,6 +35579,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-426"
   },
@@ -32919,6 +35592,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-426"
   },
@@ -32931,6 +35605,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-426"
   },
@@ -32943,6 +35618,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-426"
   },
@@ -32955,6 +35631,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.949337, 107.7017436],
     destinationId: "dest-426"
   },
@@ -32967,6 +35644,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485628, 107.7013507],
     destinationId: "dest-427"
   },
@@ -32979,6 +35657,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-427"
   },
@@ -32991,6 +35670,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9498761, 107.7036717],
     destinationId: "dest-427"
   },
@@ -33003,6 +35683,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9473087, 107.7018068],
     destinationId: "dest-427"
   },
@@ -33015,6 +35696,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-427"
   },
@@ -33027,6 +35709,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.949337, 107.7017436],
     destinationId: "dest-428"
   },
@@ -33039,6 +35722,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9473087, 107.7018068],
     destinationId: "dest-428"
   },
@@ -33051,6 +35735,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-428"
   },
@@ -33063,6 +35748,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9464769, 107.7016828],
     destinationId: "dest-428"
   },
@@ -33075,6 +35761,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-428"
   },
@@ -33087,6 +35774,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9473087, 107.7018068],
     destinationId: "dest-429"
   },
@@ -33099,6 +35787,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9485628, 107.7013507],
     destinationId: "dest-429"
   },
@@ -33111,6 +35800,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-429"
   },
@@ -33123,6 +35813,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.949337, 107.7017436],
     destinationId: "dest-429"
   },
@@ -33135,6 +35826,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497666, 107.7028202],
     destinationId: "dest-429"
   },
@@ -33147,6 +35839,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9348098, 107.6632081],
     destinationId: "dest-430"
   },
@@ -33159,6 +35852,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9340968, 107.6638263],
     destinationId: "dest-430"
   },
@@ -33171,6 +35865,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328902, 107.6638266],
     destinationId: "dest-430"
   },
@@ -33183,6 +35878,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9330065, 107.6642154],
     destinationId: "dest-430"
   },
@@ -33195,6 +35891,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-430"
   },
@@ -33207,6 +35904,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201502, 107.7190535],
     destinationId: "dest-431"
   },
@@ -33219,6 +35917,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.919897, 107.7195133],
     destinationId: "dest-431"
   },
@@ -33231,6 +35930,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191751, 107.7201392],
     destinationId: "dest-431"
   },
@@ -33243,6 +35943,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9238106, 107.7061898],
     destinationId: "dest-431"
   },
@@ -33255,6 +35956,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9270659, 107.7223742],
     destinationId: "dest-431"
   },
@@ -33267,6 +35969,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1400,
     price: 0,
+    category: "park",
     coordinates: [-6.9140803, 107.6100658],
     destinationId: "dest-432"
   },
@@ -33279,6 +35982,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 6500,
     price: 0,
+    category: "others",
     coordinates: [-6.9148243, 107.6106798],
     destinationId: "dest-432"
   },
@@ -33291,6 +35995,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9140041, 107.6104267],
     destinationId: "dest-432"
   },
@@ -33303,6 +36008,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9131583, 107.6097373],
     destinationId: "dest-432"
   },
@@ -33315,6 +36021,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-432"
   },
@@ -33327,6 +36034,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9238832, 107.6544069],
     destinationId: "dest-433"
   },
@@ -33339,6 +36047,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.92434, 107.6544788],
     destinationId: "dest-433"
   },
@@ -33351,6 +36060,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9168252, 107.6613509],
     destinationId: "dest-433"
   },
@@ -33363,6 +36073,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9176361, 107.6522901],
     destinationId: "dest-433"
   },
@@ -33375,6 +36086,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9297678, 107.6551218],
     destinationId: "dest-433"
   },
@@ -33387,6 +36099,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358915, 107.666823],
     destinationId: "dest-434"
   },
@@ -33399,6 +36112,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9241229, 107.6718024],
     destinationId: "dest-434"
   },
@@ -33411,6 +36125,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 610,
     price: 10000,
+    category: "others",
     coordinates: [-6.9405148, 107.6725146],
     destinationId: "dest-434"
   },
@@ -33423,6 +36138,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9317844, 107.6644668],
     destinationId: "dest-434"
   },
@@ -33435,6 +36151,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9322117, 107.6643576],
     destinationId: "dest-434"
   },
@@ -33447,6 +36164,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9451534, 107.7115654],
     destinationId: "dest-435"
   },
@@ -33459,6 +36177,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9494343, 107.7056257],
     destinationId: "dest-435"
   },
@@ -33471,6 +36190,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-435"
   },
@@ -33483,6 +36203,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-435"
   },
@@ -33495,6 +36216,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-435"
   },
@@ -33507,6 +36229,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-436"
   },
@@ -33519,6 +36242,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1150,
     price: 15000,
+    category: "others",
     coordinates: [-6.9217089, 107.5773807],
     destinationId: "dest-436"
   },
@@ -33531,6 +36255,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9328564, 107.5878527],
     destinationId: "dest-436"
   },
@@ -33543,6 +36268,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9295617, 107.587401],
     destinationId: "dest-436"
   },
@@ -33555,6 +36281,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9317303, 107.5881759],
     destinationId: "dest-436"
   },
@@ -33567,6 +36294,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "others",
     coordinates: [-6.9126809, 107.6025815],
     destinationId: "dest-1"
   },
@@ -33579,6 +36307,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-1"
   },
@@ -33591,6 +36320,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-1"
   },
@@ -33603,6 +36333,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-1"
   },
@@ -33615,6 +36346,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-1"
   },
@@ -33627,6 +36359,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 10000,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017],
     destinationId: "dest-2"
   },
@@ -33639,6 +36372,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9356427, 107.6047857],
     destinationId: "dest-2"
   },
@@ -33651,6 +36385,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-2"
   },
@@ -33663,6 +36398,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-2"
   },
@@ -33675,6 +36411,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-2"
   },
@@ -33687,6 +36424,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 750,
     price: 0,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515],
     destinationId: "dest-3"
   },
@@ -33699,6 +36437,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-3"
   },
@@ -33711,6 +36450,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-3"
   },
@@ -33723,6 +36463,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-3"
   },
@@ -33735,6 +36476,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-3"
   },
@@ -33747,6 +36489,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261],
     destinationId: "dest-4"
   },
@@ -33759,6 +36502,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.893769, 107.5875069],
     destinationId: "dest-4"
   },
@@ -33771,6 +36515,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-4"
   },
@@ -33783,6 +36528,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-4"
   },
@@ -33795,6 +36541,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-4"
   },
@@ -33807,6 +36554,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041],
     destinationId: "dest-5"
   },
@@ -33819,6 +36567,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9083679, 107.6110814],
     destinationId: "dest-5"
   },
@@ -33831,6 +36580,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-5"
   },
@@ -33843,6 +36593,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688],
     destinationId: "dest-5"
   },
@@ -33855,6 +36606,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9025114, 107.6112733],
     destinationId: "dest-5"
   },
@@ -33867,6 +36619,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.898894, 107.5920439],
     destinationId: "dest-6"
   },
@@ -33879,6 +36632,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-6"
   },
@@ -33891,6 +36645,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-6"
   },
@@ -33903,6 +36658,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9067721, 107.5873489],
     destinationId: "dest-6"
   },
@@ -33915,6 +36671,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.893769, 107.5875069],
     destinationId: "dest-6"
   },
@@ -33927,6 +36684,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9107767, 107.5889522],
     destinationId: "dest-7"
   },
@@ -33939,6 +36697,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9073189, 107.592539],
     destinationId: "dest-7"
   },
@@ -33951,6 +36710,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-7"
   },
@@ -33963,6 +36723,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12400,
     price: 0,
+    category: "park",
     coordinates: [-6.9091665, 107.5934],
     destinationId: "dest-7"
   },
@@ -33975,6 +36736,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261],
     destinationId: "dest-7"
   },
@@ -33987,6 +36749,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9301714, 107.6007637],
     destinationId: "dest-8"
   },
@@ -33999,6 +36762,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9339394, 107.6028905],
     destinationId: "dest-8"
   },
@@ -34011,6 +36775,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9338478, 107.6049198],
     destinationId: "dest-8"
   },
@@ -34023,6 +36788,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9283053, 107.6005188],
     destinationId: "dest-8"
   },
@@ -34035,6 +36801,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 3100,
     price: 10000,
+    category: "park",
     coordinates: [-6.9347878, 107.6048017],
     destinationId: "dest-8"
   },
@@ -34047,6 +36814,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 320,
     price: 0,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523],
     destinationId: "dest-9"
   },
@@ -34059,6 +36827,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9227976, 107.6198103],
     destinationId: "dest-9"
   },
@@ -34071,6 +36840,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-9"
   },
@@ -34083,6 +36853,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.922926, 107.6201049],
     destinationId: "dest-9"
   },
@@ -34095,6 +36866,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12500,
     price: 15000,
+    category: "others",
     coordinates: [-6.9232638, 107.6134721],
     destinationId: "dest-9"
   },
@@ -34107,6 +36879,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.922926, 107.6201049],
     destinationId: "dest-10"
   },
@@ -34119,6 +36892,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 320,
     price: 0,
+    category: "park",
     coordinates: [-6.9214932, 107.6190523],
     destinationId: "dest-10"
   },
@@ -34131,6 +36905,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-10"
   },
@@ -34143,6 +36918,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199749, 107.6176886],
     destinationId: "dest-10"
   },
@@ -34155,6 +36931,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9216966, 107.6242637],
     destinationId: "dest-10"
   },
@@ -34167,6 +36944,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 310,
     price: 5000,
+    category: "others",
     coordinates: [-6.9195986, 107.6069604],
     destinationId: "dest-11"
   },
@@ -34179,6 +36957,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-11"
   },
@@ -34191,6 +36970,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-11"
   },
@@ -34203,6 +36983,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9179393, 107.6093249],
     destinationId: "dest-11"
   },
@@ -34215,6 +36996,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-11"
   },
@@ -34227,6 +37009,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-12"
   },
@@ -34239,6 +37022,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-12"
   },
@@ -34251,6 +37035,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-12"
   },
@@ -34263,6 +37048,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-12"
   },
@@ -34275,6 +37061,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-12"
   },
@@ -34287,6 +37074,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-13"
   },
@@ -34299,6 +37087,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-13"
   },
@@ -34311,6 +37100,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-13"
   },
@@ -34323,6 +37113,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-13"
   },
@@ -34335,6 +37126,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.9134169, 107.6079414],
     destinationId: "dest-13"
   },
@@ -34347,6 +37139,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 48000,
     price: 0,
+    category: "others",
     coordinates: [-6.9218356, 107.6070471],
     destinationId: "dest-14"
   },
@@ -34359,6 +37152,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9234612, 107.6069163],
     destinationId: "dest-14"
   },
@@ -34371,6 +37165,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-14"
   },
@@ -34383,6 +37178,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-14"
   },
@@ -34395,6 +37191,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 310,
     price: 5000,
+    category: "others",
     coordinates: [-6.9195986, 107.6069604],
     destinationId: "dest-14"
   },
@@ -34407,6 +37204,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9272214, 107.6132137],
     destinationId: "dest-15"
   },
@@ -34419,6 +37217,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 12500,
     price: 15000,
+    category: "others",
     coordinates: [-6.9232638, 107.6134721],
     destinationId: "dest-15"
   },
@@ -34431,6 +37230,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9215253, 107.6110228],
     destinationId: "dest-15"
   },
@@ -34443,6 +37243,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 750,
     price: 0,
+    category: "others",
     coordinates: [-6.9209532, 107.6117515],
     destinationId: "dest-15"
   },
@@ -34455,6 +37256,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 14500,
     price: 0,
+    category: "others",
     coordinates: [-6.922361, 107.6177074],
     destinationId: "dest-15"
   },
@@ -34467,6 +37269,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191554, 107.6077252],
     destinationId: "dest-16"
   },
@@ -34479,6 +37282,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 310,
     price: 5000,
+    category: "others",
     coordinates: [-6.9195986, 107.6069604],
     destinationId: "dest-16"
   },
@@ -34491,6 +37295,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9150735, 107.606867],
     destinationId: "dest-16"
   },
@@ -34503,6 +37308,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-16"
   },
@@ -34515,6 +37321,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-16"
   },
@@ -34527,6 +37334,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.868265, 107.6197275],
     destinationId: "dest-17"
   },
@@ -34539,6 +37347,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8686399, 107.619726],
     destinationId: "dest-17"
   },
@@ -34551,6 +37360,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8700448, 107.6196683],
     destinationId: "dest-17"
   },
@@ -34563,6 +37373,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.8700976, 107.6187672],
     destinationId: "dest-17"
   },
@@ -34575,6 +37386,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8708185, 107.621043],
     destinationId: "dest-17"
   },
@@ -34587,6 +37399,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9252917, 107.6300006],
     destinationId: "dest-18"
   },
@@ -34599,6 +37412,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 480,
     price: 5000,
+    category: "others",
     coordinates: [-6.9254976, 107.6302176],
     destinationId: "dest-18"
   },
@@ -34611,6 +37425,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9199099, 107.6313852],
     destinationId: "dest-18"
   },
@@ -34623,6 +37438,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.919637, 107.6304563],
     destinationId: "dest-18"
   },
@@ -34635,6 +37451,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 31000,
     price: 150000,
+    category: "others",
     coordinates: [-6.9255506, 107.6362988],
     destinationId: "dest-18"
   },
@@ -34647,6 +37464,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9374627, 107.6028855],
     destinationId: "dest-407"
   },
@@ -34659,6 +37477,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394376, 107.60453],
     destinationId: "dest-407"
   },
@@ -34671,6 +37490,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9358099, 107.6030038],
     destinationId: "dest-407"
   },
@@ -34683,6 +37503,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9358185, 107.6027267],
     destinationId: "dest-407"
   },
@@ -34695,6 +37516,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9394523, 107.6051268],
     destinationId: "dest-407"
   },
@@ -34707,6 +37529,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.917316, 107.6111022],
     destinationId: "dest-408"
   },
@@ -34719,6 +37542,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-408"
   },
@@ -34731,6 +37555,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191554, 107.6077252],
     destinationId: "dest-408"
   },
@@ -34743,6 +37568,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9198965, 107.6101048],
     destinationId: "dest-408"
   },
@@ -34755,6 +37581,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-408"
   },
@@ -34767,6 +37594,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9191554, 107.6077252],
     destinationId: "dest-409"
   },
@@ -34779,6 +37607,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-409"
   },
@@ -34791,6 +37620,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-409"
   },
@@ -34803,6 +37633,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9207697, 107.6085001],
     destinationId: "dest-409"
   },
@@ -34815,6 +37646,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-409"
   },
@@ -34827,6 +37659,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-410"
   },
@@ -34839,6 +37672,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732065, 107.603088],
     destinationId: "dest-410"
   },
@@ -34851,6 +37685,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-410"
   },
@@ -34863,6 +37698,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-410"
   },
@@ -34875,6 +37711,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-410"
   },
@@ -34887,6 +37724,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-411"
   },
@@ -34899,6 +37737,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998],
     destinationId: "dest-411"
   },
@@ -34911,6 +37750,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-411"
   },
@@ -34923,6 +37763,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9653726, 107.6953705],
     destinationId: "dest-411"
   },
@@ -34935,6 +37776,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-411"
   },
@@ -34947,6 +37789,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246],
     destinationId: "dest-412"
   },
@@ -34959,6 +37802,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-412"
   },
@@ -34971,6 +37815,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-412"
   },
@@ -34983,6 +37828,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-412"
   },
@@ -34995,6 +37841,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998],
     destinationId: "dest-412"
   },
@@ -35007,6 +37854,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-413"
   },
@@ -35019,6 +37867,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-413"
   },
@@ -35031,6 +37880,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9667914, 107.7014494],
     destinationId: "dest-413"
   },
@@ -35043,6 +37893,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-413"
   },
@@ -35055,6 +37906,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246],
     destinationId: "dest-413"
   },
@@ -35067,6 +37919,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9667914, 107.7014494],
     destinationId: "dest-414"
   },
@@ -35079,6 +37932,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-414"
   },
@@ -35091,6 +37945,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-414"
   },
@@ -35103,6 +37958,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9672239, 107.7023281],
     destinationId: "dest-414"
   },
@@ -35115,6 +37971,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-414"
   },
@@ -35127,6 +37984,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9653726, 107.6953705],
     destinationId: "dest-415"
   },
@@ -35139,6 +37997,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9615055, 107.6955998],
     destinationId: "dest-415"
   },
@@ -35151,6 +38010,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-415"
   },
@@ -35163,6 +38023,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-415"
   },
@@ -35175,6 +38036,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9529002, 107.6643521],
     destinationId: "dest-415"
   },
@@ -35187,6 +38049,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.898894, 107.5920439],
     destinationId: "dest-416"
   },
@@ -35199,6 +38062,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8879289, 107.5824514],
     destinationId: "dest-416"
   },
@@ -35211,6 +38075,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9005172, 107.5921261],
     destinationId: "dest-416"
   },
@@ -35223,6 +38088,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9018405, 107.58486],
     destinationId: "dest-416"
   },
@@ -35235,6 +38101,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8877461, 107.5958408],
     destinationId: "dest-416"
   },
@@ -35247,6 +38114,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9629654, 107.6975246],
     destinationId: "dest-417"
   },
@@ -35259,6 +38127,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-417"
   },
@@ -35271,6 +38140,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9653726, 107.6953705],
     destinationId: "dest-417"
   },
@@ -35283,6 +38153,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9634878, 107.6989535],
     destinationId: "dest-417"
   },
@@ -35295,6 +38166,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-417"
   },
@@ -35307,6 +38179,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9552652, 107.6986145],
     destinationId: "dest-418"
   },
@@ -35319,6 +38192,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9544364, 107.6982601],
     destinationId: "dest-418"
   },
@@ -35331,6 +38205,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.9558207, 107.697333],
     destinationId: "dest-418"
   },
@@ -35343,6 +38218,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548497, 107.6942549],
     destinationId: "dest-418"
   },
@@ -35355,6 +38231,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9586244, 107.6960166],
     destinationId: "dest-418"
   },
@@ -35367,6 +38244,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9667914, 107.7014494],
     destinationId: "dest-419"
   },
@@ -35379,6 +38257,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9666096, 107.7041586],
     destinationId: "dest-419"
   },
@@ -35391,6 +38270,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-419"
   },
@@ -35403,6 +38283,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-419"
   },
@@ -35415,6 +38296,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-419"
   },
@@ -35427,6 +38309,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-19"
   },
@@ -35439,6 +38322,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-19"
   },
@@ -35451,6 +38335,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8981293, 107.63612],
     destinationId: "dest-19"
   },
@@ -35463,6 +38348,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8969243, 107.6376254],
     destinationId: "dest-19"
   },
@@ -35475,6 +38361,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8938399, 107.6329715],
     destinationId: "dest-19"
   },
@@ -35487,6 +38374,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9617568, 107.6223174],
     destinationId: "dest-20"
   },
@@ -35499,6 +38387,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9575645, 107.6323503],
     destinationId: "dest-20"
   },
@@ -35511,6 +38400,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9556311, 107.6210756],
     destinationId: "dest-20"
   },
@@ -35523,6 +38413,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548313, 107.6216668],
     destinationId: "dest-20"
   },
@@ -35535,6 +38426,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9428422, 107.6248724],
     destinationId: "dest-20"
   },
@@ -35547,6 +38439,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.914874, 107.6024538],
     destinationId: "dest-21"
   },
@@ -35559,6 +38452,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 450,
     price: 20000,
+    category: "others",
     coordinates: [-6.9141709, 107.6070778],
     destinationId: "dest-21"
   },
@@ -35571,6 +38465,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9146765, 107.606964],
     destinationId: "dest-21"
   },
@@ -35583,6 +38478,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.91506, 107.6068595],
     destinationId: "dest-21"
   },
@@ -35595,6 +38491,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9147727, 107.6070197],
     destinationId: "dest-21"
   },
@@ -35607,6 +38504,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8661605, 107.586224],
     destinationId: "dest-22"
   },
@@ -35619,6 +38517,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8798078, 107.5834907],
     destinationId: "dest-22"
   },
@@ -35631,6 +38530,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8818323, 107.5755468],
     destinationId: "dest-22"
   },
@@ -35643,6 +38543,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 5400,
     price: 10000,
+    category: "others",
     coordinates: [-6.878398, 107.5875461],
     destinationId: "dest-22"
   },
@@ -35655,6 +38556,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8821557, 107.5757892],
     destinationId: "dest-22"
   },
@@ -35667,6 +38569,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8597731, 107.5941668],
     destinationId: "dest-23"
   },
@@ -35679,6 +38582,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.8597763, 107.5941633],
     destinationId: "dest-23"
   },
@@ -35691,6 +38595,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8605459, 107.591624],
     destinationId: "dest-23"
   },
@@ -35703,6 +38608,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8623125, 107.5952801],
     destinationId: "dest-23"
   },
@@ -35715,6 +38621,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 890,
     price: 0,
+    category: "others",
     coordinates: [-6.865855, 107.6060946],
     destinationId: "dest-23"
   },
@@ -35727,6 +38634,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 1200,
     price: 0,
+    category: "park",
     coordinates: [-6.9092736, 107.6149523],
     destinationId: "dest-24"
   },
@@ -35739,6 +38647,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "park",
     coordinates: [-6.9079152, 107.6136026],
     destinationId: "dest-24"
   },
@@ -35751,6 +38660,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9099799, 107.6149205],
     destinationId: "dest-24"
   },
@@ -35763,6 +38673,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9088375, 107.6155682],
     destinationId: "dest-24"
   },
@@ -35775,6 +38686,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9071181, 107.6130041],
     destinationId: "dest-24"
   },
@@ -35787,6 +38699,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9043663, 107.6043675],
     destinationId: "dest-25"
   },
@@ -35799,6 +38712,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-25"
   },
@@ -35811,6 +38725,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688],
     destinationId: "dest-25"
   },
@@ -35823,6 +38738,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-25"
   },
@@ -35835,6 +38751,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037705, 107.6012117],
     destinationId: "dest-25"
   },
@@ -35847,6 +38764,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 520,
     price: 0,
+    category: "others",
     coordinates: [-6.8848947, 107.6105402],
     destinationId: "dest-26"
   },
@@ -35859,6 +38777,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 8900,
     price: 0,
+    category: "others",
     coordinates: [-6.886102, 107.6101977],
     destinationId: "dest-26"
   },
@@ -35871,6 +38790,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.884874, 107.6107019],
     destinationId: "dest-26"
   },
@@ -35883,6 +38803,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 920,
     price: 5000,
+    category: "others",
     coordinates: [-6.8862383, 107.6085713],
     destinationId: "dest-26"
   },
@@ -35895,6 +38816,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8871961, 107.6115312],
     destinationId: "dest-26"
   },
@@ -35907,6 +38829,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-27"
   },
@@ -35919,6 +38842,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9211786, 107.6079663],
     destinationId: "dest-27"
   },
@@ -35931,6 +38855,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9213235, 107.6079412],
     destinationId: "dest-27"
   },
@@ -35943,6 +38868,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-27"
   },
@@ -35955,6 +38881,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-27"
   },
@@ -35967,6 +38894,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8779158, 107.5938436],
     destinationId: "dest-28"
   },
@@ -35979,6 +38907,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8783006, 107.5951986],
     destinationId: "dest-28"
   },
@@ -35991,6 +38920,7 @@ export const attractions: Attraction[] = [
     rating: 4.4,
     ratingCount: 8900,
     price: 40000,
+    category: "park",
     coordinates: [-6.8786236, 107.5948828],
     destinationId: "dest-28"
   },
@@ -36003,6 +38933,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8781656, 107.6001256],
     destinationId: "dest-28"
   },
@@ -36015,6 +38946,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8810174, 107.5989885],
     destinationId: "dest-28"
   },
@@ -36027,6 +38959,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 2100,
     price: 5000,
+    category: "others",
     coordinates: [-6.9020925, 107.6198013],
     destinationId: "dest-29"
   },
@@ -36039,6 +38972,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 21500,
     price: 0,
+    category: "nature",
     coordinates: [-6.9015419, 107.6187689],
     destinationId: "dest-29"
   },
@@ -36051,6 +38985,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9021588, 107.6207901],
     destinationId: "dest-29"
   },
@@ -36063,6 +38998,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 18500,
     price: 3000,
+    category: "others",
     coordinates: [-6.9045262, 107.6202752],
     destinationId: "dest-29"
   },
@@ -36075,6 +39011,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 18200,
     price: 0,
+    category: "park",
     coordinates: [-6.9003224, 107.6186612],
     destinationId: "dest-29"
   },
@@ -36087,6 +39024,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9042507, 107.6056955],
     destinationId: "dest-30"
   },
@@ -36099,6 +39037,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9037705, 107.6012117],
     destinationId: "dest-30"
   },
@@ -36111,6 +39050,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9052877, 107.6079984],
     destinationId: "dest-30"
   },
@@ -36123,6 +39063,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9064515, 107.6077688],
     destinationId: "dest-30"
   },
@@ -36135,6 +39076,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.907724, 107.6075148],
     destinationId: "dest-30"
   },
@@ -36147,6 +39089,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8979616, 107.6355806],
     destinationId: "dest-398"
   },
@@ -36159,6 +39102,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8969243, 107.6376254],
     destinationId: "dest-398"
   },
@@ -36171,6 +39115,7 @@ export const attractions: Attraction[] = [
     rating: 4.3,
     ratingCount: 310,
     price: 10000,
+    category: "others",
     coordinates: [-6.8965886, 107.6346884],
     destinationId: "dest-398"
   },
@@ -36183,6 +39128,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8962795, 107.632889],
     destinationId: "dest-398"
   },
@@ -36195,6 +39141,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8975856, 107.6311992],
     destinationId: "dest-398"
   },
@@ -36207,6 +39154,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-399"
   },
@@ -36219,6 +39167,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-399"
   },
@@ -36231,6 +39180,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-399"
   },
@@ -36243,6 +39193,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-399"
   },
@@ -36255,6 +39206,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-399"
   },
@@ -36267,6 +39219,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-400"
   },
@@ -36279,6 +39232,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-400"
   },
@@ -36291,6 +39245,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-400"
   },
@@ -36303,6 +39258,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-400"
   },
@@ -36315,6 +39271,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-400"
   },
@@ -36327,6 +39284,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-401"
   },
@@ -36339,6 +39297,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-401"
   },
@@ -36351,6 +39310,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-401"
   },
@@ -36363,6 +39323,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.874296, 107.6052122],
     destinationId: "dest-401"
   },
@@ -36375,6 +39336,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8771601, 107.6038379],
     destinationId: "dest-401"
   },
@@ -36387,6 +39349,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9672239, 107.7023281],
     destinationId: "dest-402"
   },
@@ -36399,6 +39362,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9667914, 107.7014494],
     destinationId: "dest-402"
   },
@@ -36411,6 +39375,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-402"
   },
@@ -36423,6 +39388,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-402"
   },
@@ -36435,6 +39401,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-402"
   },
@@ -36447,6 +39414,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9672239, 107.7023281],
     destinationId: "dest-403"
   },
@@ -36459,6 +39427,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9665388, 107.6998853],
     destinationId: "dest-403"
   },
@@ -36471,6 +39440,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9642665, 107.7006022],
     destinationId: "dest-403"
   },
@@ -36483,6 +39453,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9666096, 107.7041586],
     destinationId: "dest-403"
   },
@@ -36495,6 +39466,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9655908, 107.6982188],
     destinationId: "dest-403"
   },
@@ -36507,6 +39479,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8745836, 107.6054076],
     destinationId: "dest-404"
   },
@@ -36519,6 +39492,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750223, 107.6057875],
     destinationId: "dest-404"
   },
@@ -36531,6 +39505,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8750922, 107.6046955],
     destinationId: "dest-404"
   },
@@ -36543,6 +39518,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.8732455, 107.6054419],
     destinationId: "dest-404"
   },
@@ -36555,6 +39531,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8754024, 107.60497],
     destinationId: "dest-404"
   },
@@ -36567,6 +39544,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9018814, 107.6880164],
     destinationId: "dest-405"
   },
@@ -36579,6 +39557,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9017877, 107.6900583],
     destinationId: "dest-405"
   },
@@ -36591,6 +39570,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "nature",
     coordinates: [-6.907019, 107.6860279],
     destinationId: "dest-405"
   },
@@ -36603,6 +39583,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.8943292, 107.6839832],
     destinationId: "dest-405"
   },
@@ -36615,6 +39596,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9079706, 107.6848116],
     destinationId: "dest-405"
   },
@@ -36627,6 +39609,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9633866, 107.6262382],
     destinationId: "dest-406"
   },
@@ -36639,6 +39622,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9556311, 107.6210756],
     destinationId: "dest-406"
   },
@@ -36651,6 +39635,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9548313, 107.6216668],
     destinationId: "dest-406"
   },
@@ -36663,6 +39648,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9575645, 107.6323503],
     destinationId: "dest-406"
   },
@@ -36675,6 +39661,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9462444, 107.6125689],
     destinationId: "dest-406"
   },
@@ -36687,6 +39674,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9459176, 107.7104343],
     destinationId: "dest-420"
   },
@@ -36699,6 +39687,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9494343, 107.7056257],
     destinationId: "dest-420"
   },
@@ -36711,6 +39700,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 35000,
     price: 0,
+    category: "others",
     coordinates: [-6.9489111, 107.705261],
     destinationId: "dest-420"
   },
@@ -36723,6 +39713,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9497306, 107.7045455],
     destinationId: "dest-420"
   },
@@ -36735,6 +39726,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 12000,
     price: 0,
+    category: "others",
     coordinates: [-6.9481559, 107.7035885],
     destinationId: "dest-420"
   },
@@ -36747,6 +39739,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9329221, 107.5752375],
     destinationId: "dest-421"
   },
@@ -36759,6 +39752,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9171947, 107.5743753],
     destinationId: "dest-421"
   },
@@ -36771,6 +39765,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "others",
     coordinates: [-6.9106346, 107.5692022],
     destinationId: "dest-421"
   },
@@ -36783,6 +39778,7 @@ export const attractions: Attraction[] = [
     rating: 4.6,
     ratingCount: 1150,
     price: 15000,
+    category: "others",
     coordinates: [-6.9217089, 107.5773807],
     destinationId: "dest-421"
   },
@@ -36795,6 +39791,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9338398, 107.5860405],
     destinationId: "dest-421"
   },
@@ -36807,6 +39804,7 @@ export const attractions: Attraction[] = [
     rating: 4.7,
     ratingCount: 1100,
     price: 0,
+    category: "others",
     coordinates: [-6.9199692, 107.610323],
     destinationId: "dest-422"
   },
@@ -36819,6 +39817,7 @@ export const attractions: Attraction[] = [
     rating: 4.5,
     ratingCount: 420,
     price: 0,
+    category: "others",
     coordinates: [-6.919651, 107.6103097],
     destinationId: "dest-422"
   },
@@ -36831,6 +39830,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 28000,
     price: 10000,
+    category: "others",
     coordinates: [-6.9210718, 107.6095551],
     destinationId: "dest-422"
   },
@@ -36843,6 +39843,7 @@ export const attractions: Attraction[] = [
     rating: 4.8,
     ratingCount: 25000,
     price: 0,
+    category: "others",
     coordinates: [-6.9209518, 107.6092807],
     destinationId: "dest-422"
   },
@@ -36855,6 +39856,7 @@ export const attractions: Attraction[] = [
     rating: 0,
     ratingCount: 0,
     price: null,
+    category: "park",
     coordinates: [-6.9201958, 107.608748],
     destinationId: "dest-422"
   }

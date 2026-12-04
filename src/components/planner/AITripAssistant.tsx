@@ -26,17 +26,17 @@ interface ConversationIntent {
 
 export interface TripPlanResponse {
   planTitle: string;
-  budgetUsd: number | null;
+  budgetIdr: number | null;
   durationDays: number | null;
-  totalEstimatedHotelCostUsd: number;
+  totalEstimatedHotelCostIdr: number;
   withinBudget: boolean | null;
   stops: Array<{
     destination: string;
     country: string;
     nights: number;
     hotel: string | null;
-    pricePerNightUsd: number;
-    hotelTotalUsd: number;
+    pricePerNightIdr: number;
+    hotelTotalIdr: number;
   }>;
   notes: string[];
 }
@@ -62,7 +62,7 @@ interface ShortlistedPlace {
 
 interface QueryTravelPlacesResult {
   query: {
-    budgetUsd: number;
+    budgetIdr: number;
     userLocation: string;
     travelArea: string;
     days: number;
@@ -72,7 +72,7 @@ interface QueryTravelPlacesResult {
 }
 
 interface TripQueryForm {
-  budgetUsd: string;
+  budgetIdr: string;
   userLocation: string;
   travelArea: string;
   days: string;
@@ -193,9 +193,9 @@ const QUERY_TRAVEL_PLACES_TOOL = {
     parameters: {
       type: 'object',
       properties: {
-        budgetUsd: {
+        budgetIdr: {
           type: 'number',
-          description: 'Total trip budget in USD.',
+          description: 'Total trip budget in IDR.',
         },
         userLocation: {
           type: 'string',
@@ -219,7 +219,7 @@ const QUERY_TRAVEL_PLACES_TOOL = {
           description: 'Prioritization radius in meters around the traveler.',
         },
       },
-      required: ['budgetUsd', 'userLocation', 'travelArea', 'days'],
+      required: ['budgetIdr', 'userLocation', 'travelArea', 'days'],
     },
   },
 };
@@ -313,8 +313,8 @@ const validateTripPlan = (
         country: stop.country || 'Indonesia',
         nights,
         hotel: null,
-        pricePerNightUsd: 0,
-        hotelTotalUsd: 0,
+        pricePerNightIdr: 0,
+        hotelTotalIdr: 0,
       }];
     }
 
@@ -330,8 +330,8 @@ const validateTripPlan = (
         country: stop.country || 'Indonesia',
         nights,
         hotel: null,
-        pricePerNightUsd: 0,
-        hotelTotalUsd: 0,
+        pricePerNightIdr: 0,
+        hotelTotalIdr: 0,
       }];
     }
 
@@ -343,12 +343,12 @@ const validateTripPlan = (
       country: stop.country || 'Indonesia',
       nights,
       hotel: hotel.name,
-      pricePerNightUsd: hotel.price,
-      hotelTotalUsd: hotelTotal,
+      pricePerNightIdr: hotel.price,
+      hotelTotalIdr: hotelTotal,
     }];
   });
 
-  const budget = typeof plan.budgetUsd === 'number' ? plan.budgetUsd : null;
+  const budget = typeof plan.budgetIdr === 'number' ? plan.budgetIdr : null;
   let stops: PlanStop[] = validatedStops;
 
   // Day-trip models sometimes put the itinerary only in notes. Recover those visits
@@ -363,8 +363,8 @@ const validateTripPlan = (
         country: 'Indonesia',
         nights: 0,
         hotel: null,
-        pricePerNightUsd: 0,
-        hotelTotalUsd: 0,
+        pricePerNightIdr: 0,
+        hotelTotalIdr: 0,
       }));
     stops = recovered;
   }
@@ -374,23 +374,23 @@ const validateTripPlan = (
   if (typeof maxStops === 'number' && maxStops > 0 && stops.length > maxStops) {
     console.warn(`[validateTripPlan] trimming ${stops.length} stops to ${maxStops} for trip type ${options.tripType || ''}`);
     stops = stops.slice(0, maxStops);
-    calculatedTotal = stops.reduce((sum, stop) => sum + stop.hotelTotalUsd, 0);
+    calculatedTotal = stops.reduce((sum, stop) => sum + stop.hotelTotalIdr, 0);
   }
 
   return {
     planTitle: String(plan.planTitle || 'Trip plan'),
-    budgetUsd: budget,
+    budgetIdr: budget,
     durationDays: typeof plan.durationDays === 'number' ? plan.durationDays : null,
-    totalEstimatedHotelCostUsd: calculatedTotal,
+    totalEstimatedHotelCostIdr: calculatedTotal,
     withinBudget: budget === null ? null : calculatedTotal <= budget,
     stops,
     notes: plan.notes.map(note => String(note)),
   };
 };
 
-const formatUsd = (amount: number): string => `$${amount.toLocaleString('en-US', {
+const formatIdr = (amount: number): string => `Rp ${amount.toLocaleString('id-ID', {
   minimumFractionDigits: 0,
-  maximumFractionDigits: 2,
+  maximumFractionDigits: 0,
 })}`;
 
 /** Places inside the radius first, then by distance — so the model sees priority order. */
@@ -414,8 +414,8 @@ const formatShortlistForPrompt = (places: ShortlistedPlace[]): string => {
       const parts = [
         `${index + 1}. ${place.name}`,
         place.inRadius ? 'PRIORITY_IN_RADIUS' : null,
-        place.avgTotalPrice != null ? `avgTotal=${formatUsd(place.avgTotalPrice)}` : null,
-        place.avgAccommodationPrice != null ? `avgStay=${formatUsd(place.avgAccommodationPrice)}` : null,
+        place.avgTotalPrice != null ? `avgTotal=${formatIdr(place.avgTotalPrice)}` : null,
+        place.avgAccommodationPrice != null ? `avgStay=${formatIdr(place.avgAccommodationPrice)}` : null,
         place.rating != null ? `rating=${place.rating}` : null,
         place.distanceKm != null ? `dist=${place.distanceKm}km` : null,
       ].filter(Boolean);
@@ -440,7 +440,7 @@ const formatHotelsForPrompt = (hotelData: HotelArea[]): string => {
         .slice(0, 8)
         .map(hotel => {
           const rating = hotel.rating != null ? `, ${hotel.rating}` : '';
-          return `${hotel.name} ($${hotel.pricePerNight}/night${rating})`;
+          return `${hotel.name} (Rp ${hotel.pricePerNight.toLocaleString('id-ID')}/night${rating})`;
         })
         .join('; ');
       return `${area.destination}: ${hotels || '(none)'}`;
@@ -474,7 +474,7 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
   const [queryForm, setQueryForm] = useState<TripQueryForm>({
-    budgetUsd: '200',
+    budgetIdr: '2000000',
     userLocation: '',
     travelArea: 'Bandung',
     days: '3',
@@ -490,12 +490,12 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
   const apiKey = import.meta.env.VITE_GROQ_API_KEY;
 
   const parseQueryForm = () => {
-    const budgetUsd = Number(queryForm.budgetUsd);
+    const budgetIdr = Number(queryForm.budgetIdr);
     const days = Number(queryForm.days);
     // Prefer GPS/map coords + label when available; fall back to typed text.
     const anchorLabel = userLocation?.label?.trim() || queryForm.userLocation.trim();
     return {
-      budgetUsd: Number.isFinite(budgetUsd) && budgetUsd > 0 ? budgetUsd : 0,
+      budgetIdr: Number.isFinite(budgetIdr) && budgetIdr > 0 ? budgetIdr : 0,
       userLocation: anchorLabel,
       travelArea: queryForm.travelArea.trim() || 'Bandung',
       days: Number.isFinite(days) && days > 0 ? Math.floor(days) : 1,
@@ -507,7 +507,7 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
   };
 
   const runQueryTravelPlaces = async (params: {
-    budgetUsd: number;
+    budgetIdr: number;
     userLocation: string;
     travelArea: string;
     days: number;
@@ -731,7 +731,7 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
       ? `The traveler's anchor is ${userLocation.label} at ${userLocation.coords[0]}, ${userLocation.coords[1]}. STRONGLY PRIORITIZE places marked PRIORITY_IN_RADIUS or inRadius=true (within ${radiusKm} km). Prefer those for stops first; only add outside-radius places when the route needs more options.`
       : `If a location label is provided, prefer places near that area when possible.`;
 
-    const systemContent = `You are Pathsnap's trip planning engine. First call query_travel_places with the provided form parameters to retrieve shortlisted place names and prices. Then return exactly ONE JSON object, never an array, with no markdown or extra text. Use exactly this shape: {"planTitle":"string","budgetUsd":number|null,"durationDays":number|null,"totalEstimatedHotelCostUsd":number,"withinBudget":boolean|null,"stops":[{"destination":"string","country":"string","nights":number,"hotel":string|null,"pricePerNightUsd":number,"hotelTotalUsd":number}],"notes":["string"]}. ${paceRule} ${radiusRule} Every place the traveler will visit MUST appear in stops — including day trips and places with no overnight stay. For a day visit set nights to 0, hotel to null, pricePerNightUsd to 0, and hotelTotalUsd to 0. Only set a hotel name when booking an overnight stay. The userLocation is only the trip starting point — never list it in stops unless it is also in the shortlist. Use only exact destination and hotel names from the tool results and hotel list. Never invent places, hotels, amenities, or prices.`;
+    const systemContent = `You are Pathsnap's trip planning engine. First call query_travel_places with the provided form parameters to retrieve shortlisted place names and prices. Then return exactly ONE JSON object, never an array, with no markdown or extra text. Use exactly this shape: {"planTitle":"string","budgetIdr":number|null,"durationDays":number|null,"totalEstimatedHotelCostIdr":number,"withinBudget":boolean|null,"stops":[{"destination":"string","country":"string","nights":number,"hotel":string|null,"pricePerNightIdr":number,"hotelTotalIdr":number}],"notes":["string"]}. ${paceRule} ${radiusRule} Every place the traveler will visit MUST appear in stops — including day trips and places with no overnight stay. For a day visit set nights to 0, hotel to null, pricePerNightIdr to 0, and hotelTotalIdr to 0. Only set a hotel name when booking an overnight stay. The userLocation is only the trip starting point — never list it in stops unless it is also in the shortlist. Use only exact destination and hotel names from the tool results and hotel list. Never invent places, hotels, amenities, or prices.`;
 
     const routeLines = buildTripContext()
       .map(stop => `${stop.stop}. ${stop.destination ?? '?'}${stop.stayDurationDays != null ? ` (${stop.stayDurationDays}d)` : ''}`)
@@ -985,12 +985,12 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
             </p>
             <div className="grid grid-cols-2 gap-2">
               <label className="block text-xs text-gray-600">
-                Budget (USD)
+                Budget (IDR)
                 <input
                   type="number"
                   min="0"
-                  value={queryForm.budgetUsd}
-                  onChange={event => updateQueryForm('budgetUsd', event.target.value)}
+                  value={queryForm.budgetIdr}
+                  onChange={event => updateQueryForm('budgetIdr', event.target.value)}
                   className="mt-1 w-full rounded border border-gray-200 px-2 py-1 text-sm"
                   disabled={isLoading}
                 />
@@ -1058,8 +1058,8 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
                     <h3 className="mb-2 font-semibold text-gray-900">{message.plan.planTitle}</h3>
                     <div className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-600">
                       {message.plan.durationDays !== null && <span>{message.plan.durationDays} days</span>}
-                      {message.plan.budgetUsd !== null && <span>Budget: {formatUsd(message.plan.budgetUsd)}</span>}
-                      <span>Hotels: {formatUsd(message.plan.totalEstimatedHotelCostUsd)}</span>
+                      {message.plan.budgetIdr !== null && <span>Budget: {formatIdr(message.plan.budgetIdr)}</span>}
+                      <span>Hotels: {formatIdr(message.plan.totalEstimatedHotelCostIdr)}</span>
                       {message.plan.withinBudget !== null && (
                         <span className={message.plan.withinBudget ? 'font-medium text-green-700' : 'font-medium text-red-700'}>
                           {message.plan.withinBudget ? 'Within budget' : 'Over budget'}
@@ -1088,7 +1088,7 @@ const AITripAssistant: React.FC<AITripAssistantProps> = ({
                                   {stop.nights} {stop.nights === 1 ? 'night' : 'nights'} at {stop.hotel}
                                 </p>
                                 <p className="text-xs text-gray-600">
-                                  {formatUsd(stop.pricePerNightUsd)} / night, {formatUsd(stop.hotelTotalUsd)} total
+                                  {formatIdr(stop.pricePerNightIdr)} / night, {formatIdr(stop.hotelTotalIdr)} total
                                 </p>
                               </>
                             ) : (

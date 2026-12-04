@@ -150,6 +150,21 @@ function mapAccommodationType(t) {
   }
 }
 
+// Main category rollup: park | nature | culinary | accomodation | others.
+// park = recreational green spaces; nature = natural landscape features.
+const NATURE_SLUGS = new Set(['waterfall', 'viewpoint', 'cave', 'hot_spring', 'crater', 'nature_reserve', 'tea_plantation']);
+const PARK_SLUGS = new Set(['camp_site']);
+
+/** Roll a fine-grained category slug (+ place name) up to a MainCategory. */
+function resolveMainCategory(slug, name) {
+  if (slug === 'culinary') return 'culinary';
+  // "Taman …" / "park" names win over the catch-all buckets (usually 'other').
+  if (/\btaman\b|\bpark\b/i.test(name || '')) return 'park';
+  if (NATURE_SLUGS.has(slug)) return 'nature';
+  if (PARK_SLUGS.has(slug)) return 'park';
+  return 'others';
+}
+
 function mapPriceRange(level) {
   switch (level) {
     case 'free':
@@ -249,6 +264,7 @@ const destinations = places.map((p) => {
     climate: 'Tropical',
     priceRange: mapPriceRange(p.price_level),
     coordinates: [lat, lng],
+    category: resolveMainCategory(p.category_slug, p.name),
   };
 });
 
@@ -276,6 +292,7 @@ const accommodationOut = accRows.map((a) => {
     amenities: ['Wi-Fi', 'Parking', 'Air conditioning'],
     coordinates: [lat, lng],
     destinationId,
+    category: 'accomodation',
   };
 });
 
@@ -303,6 +320,7 @@ for (let i = 0; i < places.length; i++) {
       price: p.price_min ?? null,
       coordinates: [p.latitude, p.longitude],
       destinationId: destId,
+      category: resolveMainCategory(p.category_slug, p.name),
     });
   }
 }
@@ -332,6 +350,7 @@ const destLines = destinations.map((d) => `  {
     region: ${tsString(d.region)},
     climate: ${tsString(d.climate)},
     priceRange: ${d.priceRange} as const,
+    category: ${tsString(d.category)},
     coordinates: ${tsCoord(d.coordinates)}
   }`);
 
@@ -345,6 +364,7 @@ const accLines = accommodationOut.map((a) => `  {
     ratingCount: ${tsNumber(a.ratingCount)},
     type: ${tsString(a.type)},
     amenities: [${a.amenities.map((x) => tsString(x)).join(', ')}],
+    category: ${tsString(a.category)},
     coordinates: ${tsCoord(a.coordinates)},
     destinationId: ${tsString(a.destinationId)}
   }`);
@@ -358,6 +378,7 @@ const attrLines = attractions.map((a) => `  {
     rating: ${tsNumber(a.rating)},
     ratingCount: ${tsNumber(a.ratingCount)},
     price: ${a.price != null ? tsNumber(a.price) : 'null'},
+    category: ${tsString(a.category)},
     coordinates: ${tsCoord(a.coordinates)},
     destinationId: ${tsString(a.destinationId)}
   }`);

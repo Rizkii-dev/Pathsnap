@@ -1,3 +1,6 @@
+/** Rolled-up category used for map icons and filtering. */
+export type MainCategory = 'park' | 'nature' | 'culinary' | 'accomodation' | 'others';
+
 export interface Review {
   id: string;
   destinationId: string;
@@ -19,6 +22,7 @@ export interface Destination {
   climate: string;
   priceRange: 1 | 2 | 3; // 1 = Budget, 2 = Mid-range, 3 = Luxury
   coordinates: [number, number]; // [latitude, longitude]
+  category: MainCategory;
 }
 
 export interface Accommodation {
@@ -33,6 +37,7 @@ export interface Accommodation {
   amenities: string[];
   coordinates: [number, number];
   destinationId: string;
+  category: MainCategory;
 }
 
 export interface Attraction {
@@ -46,6 +51,7 @@ export interface Attraction {
   price: number | null; // null if free
   coordinates: [number, number];
   destinationId: string;
+  category: MainCategory;
 }
 
 export interface RoutePoint {

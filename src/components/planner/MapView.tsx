@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { MapContainer, TileLayer, Marker, Popup, useMap, Polyline, Circle, CircleMarker } from 'react-leaflet';
+import { MapContainer, TileLayer, Marker, Popup, useMap, Polyline, Circle } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { Destination, RoutePoint, UserLocation } from '../../types';
+import { Destination, MainCategory, RoutePoint, UserLocation } from '../../types';
 import { haversineMeters } from '../../utils/helpers';
 
 // Fix for Leaflet marker images
@@ -28,6 +28,74 @@ const userIcon = L.divIcon({
   iconSize: [18, 18],
   iconAnchor: [9, 9],
 });
+
+// —— category marker icons ————————————————————————————————————————————————
+
+const STROKE = 'fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
+
+const CATEGORY_META: Record<MainCategory, { label: string; color: string; svg: string }> = {
+  park: {
+    label: 'Park',
+    color: '#16a34a',
+    // tree
+    svg: `<path d="M12 3 7 10h3l-3 5h4v4h2v-4h4l-3-5h3z" ${STROKE}/><path d="M12 19v2" ${STROKE}/>`,
+  },
+  nature: {
+    label: 'Nature',
+    color: '#0d9488',
+    // mountain
+    svg: `<path d="m3 20 6-12 4 7 3-4 5 9z" ${STROKE}/>`,
+  },
+  culinary: {
+    label: 'Culinary',
+    color: '#ea580c',
+    // fork + knife
+    svg: `<path d="M5 3v5a2 2 0 0 0 4 0V3M7 10v11" ${STROKE}/><path d="M17 3c-1.5 2-2 4.5-2 6.5 0 1.5.7 2.5 2 2.5v9" ${STROKE}/>`,
+  },
+  accomodation: {
+    label: 'Accomodation',
+    color: '#2563eb',
+    // bed
+    svg: `<path d="M3 6v13M3 10h16a2 2 0 0 1 2 2v7M3 15h18M7 10V8" ${STROKE}/>`,
+  },
+  others: {
+    label: 'Other',
+    color: '#64748b',
+    // landmark
+    svg: `<path d="M4 21h16M6 18v-6M10 18v-6M14 18v-6M18 18v-6M12 3l8 5H4z" ${STROKE}/>`,
+  },
+};
+
+const categoryIconCache = new Map<string, L.DivIcon>();
+
+function categoryIcon(category: MainCategory, inRadius: boolean): L.DivIcon {
+  const key = `${category}|${inRadius}`;
+  const cached = categoryIconCache.get(key);
+  if (cached) return cached;
+
+  const meta = CATEGORY_META[category] ?? CATEGORY_META.others;
+  const size = inRadius ? 32 : 28;
+  const ring = inRadius
+    ? '0 0 0 3px rgba(16,185,129,.95), 0 2px 6px rgba(0,0,0,.4)'
+    : '0 0 0 2px rgba(255,255,255,.95), 0 2px 6px rgba(0,0,0,.35)';
+
+  const icon = L.divIcon({
+    className: 'pathsnap-category-marker',
+    html: `<div style="
+      width:${size}px;height:${size}px;border-radius:50%;
+      background:${meta.color};box-shadow:${ring};
+      display:flex;align-items:center;justify-content:center;
+    ">
+      <svg width="${size * 0.55}" height="${size * 0.55}" viewBox="0 0 24 24">${meta.svg}</svg>
+    </div>`,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
+    popupAnchor: [0, -size / 2],
+  });
+
+  categoryIconCache.set(key, icon);
+  return icon;
+}
 
 interface MapViewProps {
   destinations: Destination[];
@@ -171,20 +239,15 @@ const MapView: React.FC<MapViewProps> = ({
           </>
         )}
 
-        {/* All available destinations — teal when inside the radius */}
+        {/* All available places — category icon, emerald ring when inside the radius */}
         {destinations.map((destination) => {
           const inside = isInRadius(destination.coordinates);
+          const meta = CATEGORY_META[destination.category] ?? CATEGORY_META.others;
           return (
-            <CircleMarker
+            <Marker
               key={destination.id}
-              center={destination.coordinates}
-              radius={inside ? 9 : 7}
-              pathOptions={{
-                color: inside ? '#047857' : '#2563eb',
-                fillColor: inside ? '#10b981' : '#3b82f6',
-                fillOpacity: 0.9,
-                weight: 2,
-              }}
+              position={destination.coordinates}
+              icon={categoryIcon(destination.category, inside)}
               eventHandlers={{
                 click: () => {
                   onDestinationSelect(destination);
@@ -195,6 +258,9 @@ const MapView: React.FC<MapViewProps> = ({
                 <div>
                   <h3 className="font-semibold">{destination.name}</h3>
                   <p className="text-sm">{destination.country}</p>
+                  <p className="mt-1 text-xs font-medium" style={{ color: meta.color }}>
+                    {meta.label}
+                  </p>
                   {inside && (
                     <p className="mt-1 text-xs font-medium text-emerald-700">
                       Inside your priority radius
@@ -210,7 +276,7 @@ const MapView: React.FC<MapViewProps> = ({
                   </div>
                 </div>
               </Popup>
-            </CircleMarker>
+            </Marker>
           );
         })}
 
@@ -229,14 +295,22 @@ const MapView: React.FC<MapViewProps> = ({
       {/* Compact legend */}
       <div className="pointer-events-none absolute bottom-3 left-3 z-[1000] rounded-lg bg-white/95 px-3 py-2 text-xs shadow-md">
         <div className="mb-1 font-semibold text-gray-800">Map legend</div>
-        <div className="flex items-center gap-1.5 text-gray-700">
-          <span className="inline-block h-2.5 w-2.5 rounded-full bg-red-600" /> You
-        </div>
-        <div className="flex items-center gap-1.5 text-gray-700">
-          <span className="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500" /> In radius (AI prioritizes)
-        </div>
-        <div className="flex items-center gap-1.5 text-gray-700">
-          <span className="inline-block h-2.5 w-2.5 rounded-full bg-blue-500" /> Outside radius
+        {(Object.keys(CATEGORY_META) as MainCategory[]).map((key) => (
+          <div key={key} className="flex items-center gap-1.5 text-gray-700">
+            <span
+              className="inline-flex h-3.5 w-3.5 items-center justify-center rounded-full"
+              style={{ background: CATEGORY_META[key].color }}
+            />
+            {CATEGORY_META[key].label}
+          </div>
+        ))}
+        <div className="mt-1.5 border-t border-gray-200 pt-1.5">
+          <div className="flex items-center gap-1.5 text-gray-700">
+            <span className="inline-block h-2.5 w-2.5 rounded-full bg-red-600" /> You
+          </div>
+          <div className="flex items-center gap-1.5 text-gray-700">
+            <span className="inline-block h-3 w-3 rounded-full bg-emerald-500 ring-2 ring-emerald-400" /> In radius (AI prioritizes)
+          </div>
         </div>
       </div>
     </div>

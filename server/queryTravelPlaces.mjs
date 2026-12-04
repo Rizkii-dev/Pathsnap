@@ -6,7 +6,7 @@
  *
  * Usage: node server/queryTravelPlaces.mjs
  * POST /api/query-travel-places
- *   { budgetUsd, userLocation, travelArea, days, userCoords?, radiusMeters? }
+ *   { budgetIdr, userLocation, travelArea, days, userCoords?, radiusMeters? }
  */
 import pg from 'pg';
 import { createServer } from 'node:http';
@@ -383,8 +383,8 @@ async function resolveUserAnchor(userLocation, rows, { areaHint, userCoords } = 
   return { kind: 'text', label: userLocation, weakMatch: best.score > 0 ? best : undefined };
 }
 
-function rankPlaces(rows, { budgetUsd, userLocation, radiusMeters }, anchor) {
-  const budget = Number(budgetUsd);
+function rankPlaces(rows, { budgetIdr, userLocation, radiusMeters }, anchor) {
+  const budget = Number(budgetIdr);
   const hasBudget = Number.isFinite(budget) && budget > 0;
   const resolvedAnchor = anchor;
   const radiusM = Number.isFinite(Number(radiusMeters)) && Number(radiusMeters) > 0
@@ -464,7 +464,7 @@ function rankPlaces(rows, { budgetUsd, userLocation, radiusMeters }, anchor) {
   return enriched;
 }
 
-async function queryTravelPlaces({ budgetUsd, userLocation, travelArea, days, userCoords, radiusMeters }) {
+async function queryTravelPlaces({ budgetIdr, userLocation, travelArea, days, userCoords, radiusMeters }) {
   const area = String(travelArea || '').trim();
   const areaFilter = area
     ? `AND (
@@ -524,10 +524,10 @@ async function queryTravelPlaces({ budgetUsd, userLocation, travelArea, days, us
     areaHint: area || travelArea,
     userCoords,
   });
-  const ranked = rankPlaces(rows, { budgetUsd, userLocation, radiusMeters }, anchor);
+  const ranked = rankPlaces(rows, { budgetIdr, userLocation, radiusMeters }, anchor);
 
   return {
-    query: { budgetUsd, userLocation, travelArea, days, userCoords, radiusMeters },
+    query: { budgetIdr, userLocation, travelArea, days, userCoords, radiusMeters },
     count: ranked.length,
     anchor,
     places: ranked.slice(0, 15),

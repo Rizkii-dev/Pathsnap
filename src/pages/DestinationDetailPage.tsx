@@ -72,7 +72,7 @@ const DestinationDetailPage: React.FC = () => {
               </span>
               <span className="bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-medium inline-flex items-center">
                 <DollarSign size={14} className="mr-1" />
-                {Array(destination.priceRange).fill('$').join('')}
+                {'Rp' + '+'.repeat(Math.max(0, destination.priceRange - 1))}
               </span>
             </div>
           </div>
