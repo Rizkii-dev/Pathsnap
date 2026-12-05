@@ -6,6 +6,7 @@ import DestinationDetailPage from './pages/DestinationDetailPage';
 import PlanTripPage from './pages/PlanTripPage';
 import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
+import SubscribePage from './pages/SubscribePage';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
 
@@ -20,6 +21,7 @@ function App() {
             <Route path="/destinations" element={<DestinationsPage />} />
             <Route path="/destinations/:id" element={<DestinationDetailPage />} />
             <Route path="/plan" element={<PlanTripPage />} />
+            <Route path="/subscribe" element={<SubscribePage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>

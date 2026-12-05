@@ -32,10 +32,10 @@ const Hero: React.FC = () => {
               <Button 
                 variant="primary"
                 size="lg"
-                onClick={() => navigate('/plan')}
+                onClick={() => navigate('/subscribe')}
                 icon={<MapPin size={20} />}
               >
-                Start Planning
+                Berlangganan Rp20.000/bulan
               </Button>
               
               <Button 

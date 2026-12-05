@@ -69,9 +69,9 @@ const Header: React.FC = () => {
           <Button 
             variant="primary" 
             size="sm"
-            onClick={() => window.location.href = '/plan'}
+            onClick={() => window.location.href = '/subscribe'}
           >
-            Start Planning
+            Berlangganan
           </Button>
         </nav>
         
@@ -117,11 +117,11 @@ const Header: React.FC = () => {
                   variant="primary" 
                   fullWidth
                   onClick={() => {
-                    window.location.href = '/plan';
+                    window.location.href = '/subscribe';
                     setIsMobileMenuOpen(false);
                   }}
                 >
-                  Start Planning
+                  Berlangganan
                 </Button>
               </div>
             </nav>

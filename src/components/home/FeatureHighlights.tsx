@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, Hotel, Map, Compass } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const features = [
   {
@@ -26,6 +27,7 @@ const features = [
 ];
 
 const FeatureHighlights: React.FC = () => {
+  const navigate = useNavigate();
   return (
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
@@ -60,18 +62,18 @@ const FeatureHighlights: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.3 }}
-          className="mt-16 bg-gradient-to-r from-teal-600 to-teal-800 rounded-2xl p-8 md:p-12 text-white text-center"
+          id="subscription" className="mt-16 bg-gradient-to-r from-teal-600 to-teal-800 rounded-2xl p-8 md:p-12 text-white text-center"
         >
-          <h3 className="text-2xl md:text-3xl font-bold mb-4">Ready to Plan Your Dream Journey?</h3>
+          <p className="uppercase tracking-widest text-teal-100 text-sm font-semibold mb-3">Langganan Pathsnap</p>
+          <h3 className="text-2xl md:text-3xl font-bold mb-4">Perjalanan impian dimulai di sini</h3>
           <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
-            Start creating your personalized travel route today and discover amazing places along the way.
+            Nikmati alat perencanaan perjalanan lengkap dengan satu harga sederhana.
           </p>
-          <a 
-            href="/plan" 
-            className="inline-block bg-white text-teal-700 font-medium px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors"
-          >
-            Start Planning
-          </a>
+          <div className="text-4xl font-bold mb-1">Rp20.000<span className="text-lg font-medium text-teal-100"> / bulan</span></div>
+          <p className="text-teal-100 mb-7">Akses semua fitur Pathsnap. Batalkan kapan saja.</p>
+          <button onClick={() => navigate('/subscribe')} className="inline-block bg-white text-teal-700 font-semibold px-7 py-3 rounded-lg hover:bg-gray-100 transition-colors">
+            Pilih Langganan
+          </button>
         </motion.div>
       </div>
     </section>
